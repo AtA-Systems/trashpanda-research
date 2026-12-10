@@ -27,7 +27,7 @@
   },
   "durability_preflight": "2-update CUDA checkpoint downloaded, offline provenance verified, reuploaded and resumed in a fresh process; continuation weights/optimizer/sampler/RNG agree with uninterrupted run",
   "evidence": "preregistered_not_results",
-  "frozen_at": "2026-12-10T22:02:03.123554+00:00",
+  "frozen_at": "2026-12-10T22:04:21.999171+00:00",
   "hardware": {
     "cpu_threads": 1,
     "cuda": "13.0",
@@ -193,6 +193,6 @@
     }
   ],
   "schema": "trashpanda.cognition.colab-plan.v1",
-  "source_archive_sha256": "3d8e177c3ad18975b3466e5ef61bb5cfd66a388cb8d000e3057ec22d86a66518",
-  "source_commit": "7af8b148a62fab23848e75c8e039430909aa0cdb"
+  "source_archive_sha256": "3679dbace35fbd2c03d4c6110d259298835ac4f4469a4ca51c7234d90cb13eff",
+  "source_commit": "aae62d8177e7802cb9c67257e9db8e2dc1e18bcd"
 }
