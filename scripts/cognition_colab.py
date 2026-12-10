@@ -150,6 +150,18 @@ def unpack_verified(archive, destination, receipt):
     verified = verify_bundle(checkpoint)
     if not verified.ok or verified.artifact_id != receipt['artifact']:
         raise ValueError('Off-VM checkpoint provenance verification failed')
+    # Make payloads durable before publishing the acknowledgement that permits
+    # the worker to discard its older boundary.
+    for path in destination.rglob('*'):
+        if path.is_file():
+            with path.open('rb') as handle:
+                os.fsync(handle.fileno())
+    for path in [*sorted((p for p in destination.rglob('*') if p.is_dir()), reverse=True), destination, destination.parent]:
+        fd = os.open(path, os.O_DIRECTORY)
+        try:
+            os.fsync(fd)
+        finally:
+            os.close(fd)
     return checkpoint
 
 
