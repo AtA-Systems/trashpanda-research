@@ -1,0 +1,198 @@
+{
+  "amendment": "docs/experiments/latent-core-colab.md",
+  "budget": {
+    "compute_units_per_hour_at_launch": 1.32,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "session_hours": 12,
+    "total_updates": 66000,
+    "updates_per_stage": 2000
+  },
+  "dependencies": {
+    "cryptography": "51.0.0",
+    "numpy": "2.4.6",
+    "pytest": "9.2.0",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "transformers": "5.24.1"
+  },
+  "determinism": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "algorithms": "strict",
+    "resume_atol": 1e-06,
+    "resume_rtol": 1e-05
+  },
+  "durability_preflight": "2-update CUDA checkpoint downloaded, offline provenance verified, reuploaded and resumed in a fresh process; continuation weights/optimizer/sampler/RNG agree with uninterrupted run",
+  "evidence": "preregistered_not_results",
+  "frozen_at": "2026-12-10T21:59:43.846355+00:00",
+  "hardware": {
+    "cpu_threads": 1,
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "vram": 15637086208
+  },
+  "original_plan_sha256": "b0cbe6913d4268f69a96f63288ff6cff21f90421aa3e3cfc8ca48661848a8c08",
+  "persistence": "Verified local-machine copies at every 100-update boundary; no dependence on unauthorised Drive mount",
+  "remaining_comparisons": [
+    "matched causal-LM baselines",
+    "three-seed aggregate uncertainty",
+    "full FLOPs accounting"
+  ],
+  "runs": [
+    {
+      "config": {
+        "batch": 32,
+        "checkpoint_every": 100,
+        "data_identity": null,
+        "device": "cuda",
+        "ffn_width": 1024,
+        "grad_clip": 1.0,
+        "halt_threshold": 0.5,
+        "heads": 4,
+        "internal_width": 256,
+        "lr": 0.0003,
+        "max_steps": 8,
+        "memory_identity": null,
+        "memory_policy": "read_only",
+        "microbatch": 8,
+        "precision": "fp32",
+        "read_threshold": 0.5,
+        "recipe": "latent-core-research",
+        "replacement_width": 128,
+        "schema": "trashpanda.cognition.config.v1",
+        "seed": 0,
+        "stage": "anchor",
+        "trainable_modules": [
+          "anchor"
+        ],
+        "updates": 2000,
+        "validation_every": 100,
+        "weight_decay": 0.01,
+        "wire": {
+          "answer_slots": 32,
+          "input_slots": 32,
+          "memory_slots": 32,
+          "top_k": 4,
+          "version": "trashpanda.cognition.interface.v1",
+          "width": 256
+        },
+        "working_slots": 32
+      },
+      "data_identity": "fe95a5ba188b02e18ee043fd5773c142e8b8c13f54f240f826487343ffc3e3c0",
+      "generator": "b60fa39a15ca400caf96472571a3cf07bac37af833c43bcdbc690014f8b79adb",
+      "seed": 0,
+      "split_payloads": {
+        "test.jsonl": "377705ff3b90249055f5ce748ac3ffa6a429eaa5c8103ed55f3dcd09b4bbce40",
+        "tokenizers.json": "8baf9af56ed681ebd27a899522043a40f88f137cbbbab8076edb2950989528d2",
+        "train.jsonl": "a842603a7860664fcefd186aca0c814c77f14189f9b892f8ca0ad548b0e33f6a",
+        "validation.jsonl": "2cb36a151175a54a93c807c0fdd4ad03b2024df5a6bd43823b5b4b14e6104231"
+      }
+    },
+    {
+      "config": {
+        "batch": 32,
+        "checkpoint_every": 100,
+        "data_identity": null,
+        "device": "cuda",
+        "ffn_width": 1024,
+        "grad_clip": 1.0,
+        "halt_threshold": 0.5,
+        "heads": 4,
+        "internal_width": 256,
+        "lr": 0.0003,
+        "max_steps": 8,
+        "memory_identity": null,
+        "memory_policy": "read_only",
+        "microbatch": 8,
+        "precision": "fp32",
+        "read_threshold": 0.5,
+        "recipe": "latent-core-research",
+        "replacement_width": 128,
+        "schema": "trashpanda.cognition.config.v1",
+        "seed": 1,
+        "stage": "anchor",
+        "trainable_modules": [
+          "anchor"
+        ],
+        "updates": 2000,
+        "validation_every": 100,
+        "weight_decay": 0.01,
+        "wire": {
+          "answer_slots": 32,
+          "input_slots": 32,
+          "memory_slots": 32,
+          "top_k": 4,
+          "version": "trashpanda.cognition.interface.v1",
+          "width": 256
+        },
+        "working_slots": 32
+      },
+      "data_identity": "94df4fbfac9291d4323324be602c061c33bb0087bf6ef4be96db889cad62a8a0",
+      "generator": "b60fa39a15ca400caf96472571a3cf07bac37af833c43bcdbc690014f8b79adb",
+      "seed": 1,
+      "split_payloads": {
+        "test.jsonl": "98925344f50bcdbb055932d55685dfc3247e56d1d7c67fbc17b2ebebf4e4de7c",
+        "tokenizers.json": "8baf9af56ed681ebd27a899522043a40f88f137cbbbab8076edb2950989528d2",
+        "train.jsonl": "d1eed6d125904ef1a18abd042db319206a19f506050108d6633329e140abcc7e",
+        "validation.jsonl": "a1bf3167650284cea578d9364d1a61ec3fbc06363569805d12bb5a0fcc9a9253"
+      }
+    },
+    {
+      "config": {
+        "batch": 32,
+        "checkpoint_every": 100,
+        "data_identity": null,
+        "device": "cuda",
+        "ffn_width": 1024,
+        "grad_clip": 1.0,
+        "halt_threshold": 0.5,
+        "heads": 4,
+        "internal_width": 256,
+        "lr": 0.0003,
+        "max_steps": 8,
+        "memory_identity": null,
+        "memory_policy": "read_only",
+        "microbatch": 8,
+        "precision": "fp32",
+        "read_threshold": 0.5,
+        "recipe": "latent-core-research",
+        "replacement_width": 128,
+        "schema": "trashpanda.cognition.config.v1",
+        "seed": 2,
+        "stage": "anchor",
+        "trainable_modules": [
+          "anchor"
+        ],
+        "updates": 2000,
+        "validation_every": 100,
+        "weight_decay": 0.01,
+        "wire": {
+          "answer_slots": 32,
+          "input_slots": 32,
+          "memory_slots": 32,
+          "top_k": 4,
+          "version": "trashpanda.cognition.interface.v1",
+          "width": 256
+        },
+        "working_slots": 32
+      },
+      "data_identity": "4d9a34ebc3da1419d9f59d508e8b8e56c54f3a0203d8423df894d1a1cb5f15a0",
+      "generator": "b60fa39a15ca400caf96472571a3cf07bac37af833c43bcdbc690014f8b79adb",
+      "seed": 2,
+      "split_payloads": {
+        "test.jsonl": "8c3856bb50b8f4dafd8ce0ed2e1941a05a90b6dea377545eb8493fef61e563c9",
+        "tokenizers.json": "8baf9af56ed681ebd27a899522043a40f88f137cbbbab8076edb2950989528d2",
+        "train.jsonl": "a27397d18263ec802b0fdb5d90ccfc40d10ebec8cfc5e0f823f0ba00213693a4",
+        "validation.jsonl": "615d1984c6853484f07d7a6b491ab15f134b1ba6a96eee97cafad24aa32e7581"
+      }
+    }
+  ],
+  "schema": "trashpanda.cognition.colab-plan.v1",
+  "source_archive_sha256": "b251e55c6f11b0e4b928ba9802a3ff32168009d798a52eb1a75b263ecf7af35c",
+  "source_commit": "d05acbb587501860e2a8ff3efde9c5539f3fc6b7"
+}

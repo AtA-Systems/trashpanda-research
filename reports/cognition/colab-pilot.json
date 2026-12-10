@@ -1,0 +1,75 @@
+{
+  "data_identity": "fe95a5ba188b02e18ee043fd5773c142e8b8c13f54f240f826487343ffc3e3c0",
+  "estimated_three_seed_seconds": 18298.710052499497,
+  "gpu": "Tesla T4",
+  "python": "3.13.18",
+  "stages": [
+    {
+      "seconds_per_update": 0.2723188879999725,
+      "stage": "anchor",
+      "validation_loss": 6.230660438537598,
+      "validation_seconds": 0.085093304999873
+    },
+    {
+      "seconds_per_update": 0.8190223784999944,
+      "stage": "core",
+      "validation_loss": 5.7963104248046875,
+      "validation_seconds": 3.8777979889998733
+    },
+    {
+      "seconds_per_update": 0.0497615900000028,
+      "stage": "language.encoder.en",
+      "validation_loss": 4.782928466796875,
+      "validation_seconds": 0.07022784800005866
+    },
+    {
+      "seconds_per_update": 0.04042883850001999,
+      "stage": "language.decoder.en",
+      "validation_loss": 2.579241991043091,
+      "validation_seconds": 0.0771864219998406
+    },
+    {
+      "seconds_per_update": 0.04131359949997204,
+      "stage": "language.encoder.es",
+      "validation_loss": 4.775311470031738,
+      "validation_seconds": 0.07409269699996912
+    },
+    {
+      "seconds_per_update": 0.03662599549988954,
+      "stage": "language.decoder.es",
+      "validation_loss": 2.7550418376922607,
+      "validation_seconds": 0.0691963310000574
+    },
+    {
+      "seconds_per_update": 0.5814381630000298,
+      "stage": "retrieval",
+      "validation_loss": 2.586148977279663,
+      "validation_seconds": 8.370446251999965
+    },
+    {
+      "seconds_per_update": 0.45313781949994336,
+      "stage": "halting",
+      "validation_loss": 0.8125905990600586,
+      "validation_seconds": 3.7852933090000533
+    },
+    {
+      "seconds_per_update": 0.042857859000037024,
+      "stage": "replacement.encoder",
+      "validation_loss": 5.356961727142334,
+      "validation_seconds": 0.07137538400002086
+    },
+    {
+      "seconds_per_update": 0.03863116299999092,
+      "stage": "replacement.decoder",
+      "validation_loss": 3.1382319927215576,
+      "validation_seconds": 0.06505749899997681
+    },
+    {
+      "seconds_per_update": 0.4759406205000687,
+      "stage": "replacement.core",
+      "validation_loss": 6.415800094604492,
+      "validation_seconds": 3.2850423389998014
+    }
+  ],
+  "torch": "2.14.1+cu130"
+}
