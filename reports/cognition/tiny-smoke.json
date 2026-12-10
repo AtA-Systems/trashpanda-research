@@ -1,0 +1,1198 @@
+{
+    "checkpoint": "3d2da53744856d125f06ff71cce049b2e64c733b6a9583e9c3a3918cc66b0d72",
+    "data": "5630eb4bd7ba38eddc1277115390de86affb63ed46f73da472e7553a05a9ddf7",
+    "evidence": "execution_only",
+    "gates": {
+        "adaptive": null,
+        "causal_use": null,
+        "memory": null,
+        "swap": null,
+        "task": null
+    },
+    "missing_research_evidence": [],
+    "paired_intervals": {},
+    "parameters": 285077,
+    "protocol": "smoke",
+    "schema": "trashpanda.cognition.report.v1",
+    "seed": 0,
+    "seed_metrics": {},
+    "split": "test",
+    "variants": {
+        "en-en:1": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 1.0,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 1.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.2364344260422513
+        },
+        "en-en:2": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 1.0,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 2.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.2749977519852109
+        },
+        "en-en:4": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 0.8333333333333334,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 4.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.32768124499125406
+        },
+        "en-en:8": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 0.75,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 8.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.3796799089759588
+        },
+        "en-en:adaptive": {
+            "cap_exhaustion_rate": 0.9166666666666666,
+            "decode_failure_rate": 0.08333333333333333,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 7.5,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.33021194697357714
+        },
+        "en-es:1": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 1.0,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 1.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.2958245790214278
+        },
+        "en-es:2": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 1.0,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 2.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.4099132679984905
+        },
+        "en-es:4": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 0.9166666666666666,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 4.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.4453525230055675
+        },
+        "en-es:8": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 0.9166666666666666,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 8.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.5792385189561173
+        },
+        "en-es:adaptive": {
+            "cap_exhaustion_rate": 0.9166666666666666,
+            "decode_failure_rate": 0.08333333333333333,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 7.5,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.4311890550306998
+        },
+        "es-en:1": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 1.0,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 1.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.3470775450114161
+        },
+        "es-en:2": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 0.5833333333333334,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 2.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.280738587025553
+        },
+        "es-en:4": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 0.3333333333333333,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 4.0,
+            "raw_exact": 0.0,
+            "reads": 5,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.30618555599357933
+        },
+        "es-en:8": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 0.25,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 8.0,
+            "raw_exact": 0.0,
+            "reads": 7,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.5421320139430463
+        },
+        "es-en:adaptive": {
+            "cap_exhaustion_rate": 0.3333333333333333,
+            "decode_failure_rate": 0.5833333333333334,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 3.5,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 3.5833333333333335,
+            "raw_exact": 0.0,
+            "reads": 7,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.36977557104546577
+        },
+        "es-es:1": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 1.0,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 1.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.3506018000189215
+        },
+        "es-es:2": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 0.9166666666666666,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 2.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.3652257930370979
+        },
+        "es-es:4": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 0.9166666666666666,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 4.0,
+            "raw_exact": 0.0,
+            "reads": 5,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.4353397259837948
+        },
+        "es-es:8": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 1.0,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 8.0,
+            "raw_exact": 0.0,
+            "reads": 7,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.6238315560040064
+        },
+        "es-es:adaptive": {
+            "cap_exhaustion_rate": 0.3333333333333333,
+            "decode_failure_rate": 0.6666666666666666,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 3.5,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 3.5833333333333335,
+            "raw_exact": 0.0,
+            "reads": 7,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.3319516879855655
+        },
+        "structured-en:1": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 0.6666666666666666,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 1.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.2610000100103207
+        },
+        "structured-en:2": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 0.4166666666666667,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 2.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 2.0,
+            "raw_exact": 0.0,
+            "reads": 0,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.2507288290071301
+        },
+        "structured-en:4": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 0.4166666666666667,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 4.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 4.0,
+            "raw_exact": 0.0,
+            "reads": 2,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.38534397102193907
+        },
+        "structured-en:8": {
+            "cap_exhaustion_rate": 0.0,
+            "decode_failure_rate": 0.16666666666666666,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 8.0,
+            "raw_exact": 0.0,
+            "reads": 2,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.4468087159912102
+        },
+        "structured-en:adaptive": {
+            "cap_exhaustion_rate": 0.25,
+            "decode_failure_rate": 0.4166666666666667,
+            "difficulty": {
+                "graph:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 8.0,
+                    "semantic_accuracy": 0.0
+                },
+                "graph:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "memory:depth1": {
+                    "examples": 6,
+                    "mean_iterations": 3.3333333333333335,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth1": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth2": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                },
+                "variables:depth5": {
+                    "examples": 1,
+                    "mean_iterations": 1.0,
+                    "semantic_accuracy": 0.0
+                }
+            },
+            "examples": 12,
+            "mean_iterations": 2.75,
+            "raw_exact": 0.0,
+            "reads": 2,
+            "semantic_accuracy": 0.0,
+            "wall_seconds": 0.22431299899471924
+        }
+    },
+    "wall_seconds": 9.231689665990416
+}

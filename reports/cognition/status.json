@@ -1,0 +1,21 @@
+{
+  "schema": "trashpanda.cognition.research-status.v1",
+  "issue": 77,
+  "status": "blocked",
+  "protocol": "docs/experiments/latent-core-protocol.md",
+  "research_runs": [],
+  "missing_evidence": [
+    "Three completed research-scale seeds",
+    "Parameter-matched and wall-clock-matched causal-LM baselines",
+    "Training FLOPs accounting and aggregated uncertainty"
+  ],
+  "gates": {
+    "task": null,
+    "swap": null,
+    "memory": null,
+    "adaptive": null,
+    "causal_use": null
+  },
+  "smoke_report": "reports/cognition/tiny-smoke.json",
+  "frozen_seed_plan": "reports/cognition/research-plan.json"
+}
