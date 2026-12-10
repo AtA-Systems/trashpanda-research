@@ -69,7 +69,7 @@ def remote(args):
         trainer = Trainer(config, vocabulary, data)
         parent, snapshot, cursor = None, None, None
     segment_started = time.perf_counter()
-    paths = []
+    paths, selection = [], []
 
     def checkpoint(t):
         nonlocal parent, snapshot
@@ -80,6 +80,9 @@ def remote(args):
         parent = artifacts.save_checkpoint(path, t, data_path, manifest, parent=parent,
                                            snapshot=snapshot, episode_cursor=cursor)
         paths.append(path)
+        if t.best is not None:
+            selection.append(dict(stage=t.stage, checkpoint_update=t.update,
+                                  selected_update=t.best['update'], validation_loss=t.best['loss']))
         print(f'CHECKPOINT seed={args.seed} stage={t.stage} update={t.update} id={parent}', flush=True)
 
     ceiling = min(config.updates, trainer.update + config.checkpoint_every)
@@ -97,7 +100,7 @@ def remote(args):
     atomic_file(archive, pack)
     receipt = dict(seed=args.seed, artifact=parent, stage=trainer.stage, update=trainer.update,
                    checkpoint=str(path), archive=str(archive), sha256=digest(archive),
-                   counters=trainer.state()['counters'],
+                   counters=trainer.state()['counters'], selection=selection,
                    segment_seconds=time.perf_counter() - segment_started,
                    plan_sha256=digest(args.plan))
     write(receipt_path, receipt)
@@ -218,7 +221,7 @@ def supervise(args):
                 checkpoint = unpack_verified(archive, destination, receipt)
                 receipt['local_checkpoint'] = str(checkpoint.resolve())
                 state['seeds'][str(seed)] = receipt
-                state['segments'].append({k: receipt[k] for k in ('seed', 'artifact', 'stage', 'update', 'segment_seconds', 'counters')})
+                state['segments'].append({k: receipt[k] for k in ('seed', 'artifact', 'stage', 'update', 'segment_seconds', 'counters', 'selection')})
                 write(state_path, state)
                 archive.unlink()
                 if previous:
