@@ -178,6 +178,12 @@ def run_command(argv, timeout=1500):
     return result.stdout
 
 
+def transient_transport(error):
+    message = str(error).lower()
+    return isinstance(error, subprocess.TimeoutExpired) or any(token in message for token in (
+        'broken pipe', 'connection reset', 'connection closed', 'http 429', 'timed out'))
+
+
 def session_active(session, *, attempts=3):
     """Query ownership without treating a transient API timeout as VM loss."""
     last = None
@@ -294,8 +300,15 @@ def supervise(args):
             try:
                 restore_missing()
                 return run_command(argv, timeout=timeout)
-            except (RuntimeError, subprocess.TimeoutExpired):
-                if session_active(args.session) or attempt >= args.recovery_attempts:
+            except (RuntimeError, subprocess.TimeoutExpired) as exc:
+                active = session_active(args.session)
+                transient = transient_transport(exc)
+                # Remote training is receipt-idempotent: after a transport loss,
+                # an in-flight worker either still owns SSH (429) or publishes
+                # the same receipt. Retrying cannot authorize duplicate updates.
+                if active and (not transient or attempt >= args.recovery_attempts):
+                    raise
+                if not active and attempt >= args.recovery_attempts:
                     raise
                 time.sleep(2 ** attempt)
         raise AssertionError('unreachable')

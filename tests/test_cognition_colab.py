@@ -73,6 +73,16 @@ def test_recovery_archive_restores_original_remote_layout(tmp_path):
     assert (restored / 'seed-0' / 'restored-boundary-01-00800.tar.gz').exists()
 
 
+@pytest.mark.parametrize('error', [
+    RuntimeError('client_loop: send disconnect: Broken pipe'),
+    RuntimeError('Already-active SSH session (HTTP 429)'),
+    subprocess.TimeoutExpired(['colab'], 60),
+])
+def test_transport_failures_are_retryable(error):
+    assert runner.transient_transport(error)
+    assert not runner.transient_transport(RuntimeError('non-finite training loss'))
+
+
 def test_session_status_retries_transient_timeout(monkeypatch):
     calls = []
     def status(*args, **kwargs):
