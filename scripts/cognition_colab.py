@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import io
 import json
 import os
 from pathlib import Path
@@ -16,6 +17,7 @@ import shlex
 import shutil
 import subprocess
 import tarfile
+import tempfile
 import time
 
 from trashpanda._io import atomic_file
@@ -168,6 +170,86 @@ def unpack_verified(archive, destination, receipt):
     return checkpoint
 
 
+def run_command(argv, timeout=1500):
+    result = subprocess.run(argv, text=True, capture_output=True, timeout=timeout)
+    print(result.stdout, end='', flush=True)
+    if result.returncode:
+        raise RuntimeError(f'Command failed ({result.returncode}): {result.stderr[-4000:]}')
+    return result.stdout
+
+
+def session_active(session):
+    result = subprocess.run(['colab', 'status', '-s', session], text=True, capture_output=True, timeout=60)
+    return result.returncode == 0 and session in result.stdout
+
+
+def recovery_archive(state, destination):
+    """Build a replacement-VM payload from the latest acknowledged boundaries."""
+    with tarfile.open(destination, 'w:gz', compresslevel=1) as tar:
+        for seed, receipt in sorted(state['seeds'].items()):
+            local = Path(receipt['local_checkpoint']).parent.parent
+            boundary = Path(receipt['checkpoint']).name
+            restored = dict(receipt, checkpoint=f'/content/tp77/seed-{seed}/{boundary}',
+                            archive=f'/content/tp77/seed-{seed}/restored-{boundary}.tar.gz')
+            payload = canonical_bytes(restored) + b'\n'
+            member = tarfile.TarInfo(f'seed-{seed}/receipt.json')
+            member.size = len(payload)
+            member.mtime = 0
+            tar.addfile(member, io.BytesIO(payload))
+            tar.add(local / 'checkpoint' / boundary, arcname=f'seed-{seed}/{boundary}')
+            tar.add(local / 'data', arcname=f'seed-{seed}/data')
+            empty = tarfile.TarInfo(f'seed-{seed}/restored-{boundary}.tar.gz')
+            empty.size = 0
+            empty.mtime = 0
+            tar.addfile(empty, io.BytesIO())
+
+
+def recover_session(args, state):
+    """Provision the frozen GPU/software stack and restore acknowledged state."""
+    plan = json.loads(args.plan.read_bytes())
+    if digest(args.source_archive) != plan['source_archive_sha256']:
+        raise ValueError('Recovery source archive differs from the frozen plan')
+    print(f'RECOVERY provisioning {args.gpu} session {args.session}', flush=True)
+    run_command(['colab', 'new', '-s', args.session, '--gpu', args.gpu], timeout=300)
+    run_command(['colab', 'upload', '-s', args.session, str(args.source_archive), '/content/tp77-source.tar.gz'], timeout=300)
+    run_command(['colab', 'upload', '-s', args.session, str(args.plan), '/content/tp77-plan.json'], timeout=120)
+    with tempfile.TemporaryDirectory() as folder:
+        archive = Path(folder) / 'recovery.tar.gz'
+        recovery_archive(state, archive)
+        run_command(['colab', 'upload', '-s', args.session, str(archive), '/content/tp77-recovery.tar.gz'], timeout=300)
+    dependencies = plan['dependencies']
+    pins = ' '.join(shlex.quote(f'{name}=={version}') for name, version in dependencies.items())
+    expected_gpu = shlex.quote(plan['hardware']['gpu'])
+    expected_torch = shlex.quote(plan['hardware']['torch'])
+    shell = f'''set -euo pipefail
+rm -rf /content/trashpanda /content/tp77 /content/tp-venv
+mkdir -p /content/trashpanda /content/tp77
+tar -xzf /content/tp77-source.tar.gz -C /content/trashpanda
+tar -xzf /content/tp77-recovery.tar.gz -C /content/tp77
+python3 -m venv --system-site-packages /content/tp-venv
+/content/tp-venv/bin/python -m pip install --quiet --no-deps {pins}
+/content/tp-venv/bin/python -m pip install --quiet --no-deps -e /content/trashpanda
+/content/tp-venv/bin/python - <<'PY'
+import torch
+assert torch.cuda.get_device_name() == {expected_gpu}
+assert str(torch.__version__) == {expected_torch}
+print(torch.cuda.get_device_name(), torch.__version__)
+PY
+'''
+    base = ['colab', 'ssh', '-s', args.session, '-i', str(args.identity), '--']
+    run_command(base + ['bash', '-lc', shell], timeout=900)
+    state.setdefault('recoveries', []).append({'at': time.time(), 'session': args.session, 'gpu': args.gpu})
+    print('RECOVERY restored latest acknowledged checkpoints', flush=True)
+
+
+def ensure_session(args, state):
+    if session_active(args.session):
+        return
+    if not args.source_archive:
+        raise RuntimeError('Colab session is gone and --source-archive was not provided')
+    recover_session(args, state)
+
+
 def supervise(args):
     args.output.mkdir(parents=True, exist_ok=True)
     state_path = args.output / 'progress.json'
@@ -177,17 +259,36 @@ def supervise(args):
     if state.get('plan_sha256', plan_hash) != plan_hash:
         raise ValueError('Cannot change the plan during a run')
     state['plan_sha256'] = plan_hash
+    state['status'] = 'running'
+    state.pop('error', None)
     deadline = state['started'] + args.max_hours * 3600
     base = ['colab', 'ssh', '-s', args.session, '-i', str(args.identity), '--']
     worker = '/content/trashpanda/scripts/cognition_colab.py'
+    drive_helper = '/content/colab_drive_checkpoint.py'
     python = '/content/tp-venv/bin/python'
 
-    def command(argv, timeout=1500):
-        result = subprocess.run(argv, text=True, capture_output=True, timeout=timeout)
-        print(result.stdout, end='', flush=True)
-        if result.returncode:
-            raise RuntimeError(f'Command failed ({result.returncode}): {result.stderr[-4000:]}')
-        return result.stdout
+    def restore_missing():
+        for attempt in range(args.recovery_attempts + 1):
+            try:
+                ensure_session(args, state)
+                write(state_path, state)
+                return
+            except (RuntimeError, subprocess.TimeoutExpired):
+                if session_active(args.session) or attempt >= args.recovery_attempts:
+                    raise
+                time.sleep(2 ** attempt)
+        raise AssertionError('unreachable')
+
+    def recoverable(argv, timeout=1500):
+        for attempt in range(args.recovery_attempts + 1):
+            try:
+                restore_missing()
+                return run_command(argv, timeout=timeout)
+            except (RuntimeError, subprocess.TimeoutExpired):
+                if session_active(args.session) or attempt >= args.recovery_attempts:
+                    raise
+                time.sleep(2 ** attempt)
+        raise AssertionError('unreachable')
 
     try:
         while any(str(seed) not in state['seeds'] or state['seeds'][str(seed)]['stage'] is not None for seed in range(3)):
@@ -198,17 +299,22 @@ def supervise(args):
                 if time.time() >= deadline:
                     state['status'] = 'budget_paused'
                     return
-                if shutil.disk_usage(args.output).free < 700_000_000:
+                if not args.drive_root and shutil.disk_usage(args.output).free < 700_000_000:
                     raise RuntimeError('Insufficient disk for another durable checkpoint')
+                if previous and args.drive_root:
+                    if not previous.get('drive_archive'):
+                        raise ValueError('Previous checkpoint has not been migrated to Drive')
+                    verify = [python, drive_helper, 'verify', '--path', previous['drive_archive'],
+                              '--sha256', previous['sha256']]
+                    recoverable(base + verify, timeout=300)
                 argv = [python, worker, 'remote', '--root', '/content/tp77', '--seed', str(seed),
                         '--plan', '/content/tp77-plan.json']
                 if previous:
                     argv += ['--after', previous['artifact']]
-                # A watchdog requests canonical optimizer-boundary interruption.
                 remaining = max(1, min(1200, int(deadline - time.time())))
                 shell = ('export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 CUBLAS_WORKSPACE_CONFIG=:4096:8; '
                          f'timeout --preserve-status --signal=TERM --kill-after=120 {remaining} ' + shlex.join(argv))
-                stdout = command(base + ['bash', '-lc', shell])
+                stdout = recoverable(base + ['bash', '-lc', shell])
                 receipts = [line[8:] for line in stdout.splitlines() if line.startswith('RECEIPT ')]
                 if not receipts:
                     raise RuntimeError('Worker did not publish a complete boundary; inspect before retry')
@@ -216,35 +322,61 @@ def supervise(args):
                 if receipt['plan_sha256'] != plan_hash:
                     raise ValueError('Remote plan identity mismatch')
                 archive = args.output / f'seed-{seed}.tar.gz'
-                command(['colab', 'download', '-s', args.session, receipt['archive'], str(archive)], timeout=300)
-                destination = args.output / f'seed-{seed}' / Path(receipt['checkpoint']).name
-                checkpoint = unpack_verified(archive, destination, receipt)
-                receipt['local_checkpoint'] = str(checkpoint.resolve())
+                if args.drive_root:
+                    destination = Path(args.drive_root) / f'seed-{seed}' / Path(receipt['archive']).name
+                    publish = [python, drive_helper, 'publish', '--source', receipt['archive'],
+                               '--sha256', receipt['sha256'], '--destination', str(destination)]
+                    output = recoverable(base + publish, timeout=600)
+                    drive_receipt = json.loads(next(line[6:] for line in output.splitlines() if line.startswith('DRIVE ')))
+                    receipt['drive_archive'] = drive_receipt['archive']
+                    receipt['drive_bytes'] = drive_receipt['bytes']
+                else:
+                    try:
+                        run_command(['colab', 'download', '-s', args.session, receipt['archive'], str(archive)], timeout=300)
+                    except (RuntimeError, subprocess.TimeoutExpired):
+                        # A VM can disappear after publishing a receipt but before its
+                        # archive reaches us. Restore the last acknowledged boundary
+                        # and rerun this chunk; never acknowledge the lost receipt.
+                        if session_active(args.session):
+                            raise
+                        restore_missing()
+                        continue
+                    destination = args.output / f'seed-{seed}' / Path(receipt['checkpoint']).name
+                    checkpoint = unpack_verified(archive, destination, receipt)
+                    receipt['local_checkpoint'] = str(checkpoint.resolve())
                 state['seeds'][str(seed)] = receipt
                 state['segments'].append({k: receipt[k] for k in ('seed', 'artifact', 'stage', 'update', 'segment_seconds', 'counters', 'selection')})
                 write(state_path, state)
-                archive.unlink()
-                if previous:
+                archive.unlink(missing_ok=True)
+                if previous and previous.get('local_checkpoint'):
                     shutil.rmtree(Path(previous['local_checkpoint']).parent.parent)
                 print(f'DURABLE seed={seed} stage={receipt["stage"]} update={receipt["update"]}', flush=True)
         state['status'] = 'training_complete'
         for seed in range(3):
-            if time.time() >= deadline:
-                state['status'] = 'budget_paused'
-                return
-            argv = [python, worker, 'evaluate', '--root', '/content/tp77', '--seed', str(seed),
-                    '--plan', '/content/tp77-plan.json']
-            remaining = max(1, min(3600, int(deadline - time.time())))
-            shell = ('export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 CUBLAS_WORKSPACE_CONFIG=:4096:8; '
-                     f'timeout --signal=TERM --kill-after=30 {remaining} ' + shlex.join(argv))
-            stdout = command(base + ['bash', '-lc', shell], timeout=remaining + 120)
-            report = json.loads(next(line[7:] for line in stdout.splitlines() if line.startswith('REPORT ')))
-            path = args.output / f'seed-{seed}-report.json'
-            command(['colab', 'download', '-s', args.session, report['path'], str(path)], timeout=300)
-            if digest(path) != report['sha256']:
-                raise ValueError('Evaluation report hash mismatch')
-            state.setdefault('reports', {})[str(seed)] = {'path': str(path.resolve()), **report}
-            write(state_path, state)
+            while True:
+                if time.time() >= deadline:
+                    state['status'] = 'budget_paused'
+                    return
+                argv = [python, worker, 'evaluate', '--root', '/content/tp77', '--seed', str(seed),
+                        '--plan', '/content/tp77-plan.json']
+                remaining = max(1, min(3600, int(deadline - time.time())))
+                shell = ('export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 CUBLAS_WORKSPACE_CONFIG=:4096:8; '
+                         f'timeout --signal=TERM --kill-after=30 {remaining} ' + shlex.join(argv))
+                stdout = recoverable(base + ['bash', '-lc', shell], timeout=remaining + 120)
+                report = json.loads(next(line[7:] for line in stdout.splitlines() if line.startswith('REPORT ')))
+                path = args.output / f'seed-{seed}-report.json'
+                try:
+                    run_command(['colab', 'download', '-s', args.session, report['path'], str(path)], timeout=300)
+                except (RuntimeError, subprocess.TimeoutExpired):
+                    if session_active(args.session):
+                        raise
+                    restore_missing()
+                    continue
+                if digest(path) != report['sha256']:
+                    raise ValueError('Evaluation report hash mismatch')
+                state.setdefault('reports', {})[str(seed)] = {'path': str(path.resolve()), **report}
+                write(state_path, state)
+                break
         state['status'] = 'three_seed_reports_complete'
     except BaseException as exc:
         state['status'] = 'interrupted'
@@ -252,10 +384,39 @@ def supervise(args):
         raise
     finally:
         write(state_path, state)
-        # Checkpoints are off-VM after every successful chunk. Do not stop on an
-        # untransferred failure: the remote boundary may be the only latest copy.
-        if state['status'] in ('training_complete', 'three_seed_reports_complete', 'budget_paused'):
-            command(['colab', 'stop', '-s', args.session], timeout=120)
+        if state['status'] in ('training_complete', 'three_seed_reports_complete', 'budget_paused') and session_active(args.session):
+            run_command(['colab', 'stop', '-s', args.session], timeout=120)
+
+
+def progress_report(state, session, supervisor_alive):
+    seeds = {seed: {'stage': value['stage'], 'update': value['update'],
+                    'updates': value.get('counters', {}).get('updates')}
+             for seed, value in state.get('seeds', {}).items()}
+    return {'at': time.time(), 'status': state.get('status', 'not_started'),
+            'session': session, 'session_active': session_active(session),
+            'supervisor_alive': supervisor_alive, 'segments': len(state.get('segments', [])),
+            'recoveries': len(state.get('recoveries', [])), 'seeds': seeds}
+
+
+def monitor(args):
+    """Report every interval and take ownership if the adopted supervisor exits."""
+    state_path = args.output / 'progress.json'
+    report_path = args.output / 'monitor.jsonl'
+    while True:
+        alive = bool(args.adopt_pid and Path(f'/proc/{args.adopt_pid}').exists())
+        state = json.loads(state_path.read_bytes()) if state_path.exists() else {}
+        report = progress_report(state, args.session, alive)
+        with report_path.open('ab') as handle:
+            handle.write(canonical_bytes(report) + b'\n')
+            handle.flush()
+            os.fsync(handle.fileno())
+        print('MONITOR ' + json.dumps(report, sort_keys=True), flush=True)
+        if state.get('status') in ('three_seed_reports_complete', 'budget_paused'):
+            return
+        if not alive:
+            supervise(args)
+            return
+        time.sleep(args.interval)
 
 
 def main():
@@ -267,12 +428,20 @@ def main():
         remote_parser.add_argument('--plan', type=Path, required=True)
         remote_parser.add_argument('--seed', type=int, choices=range(3), required=True)
         remote_parser.add_argument('--after')
-    local = subs.add_parser('supervise')
-    local.add_argument('--session', required=True)
-    local.add_argument('--identity', type=Path, required=True)
-    local.add_argument('--plan', type=Path, required=True)
-    local.add_argument('--output', type=Path, required=True)
-    local.add_argument('--max-hours', type=float, default=12)
+    for mode in ('supervise', 'monitor'):
+        local = subs.add_parser(mode)
+        local.add_argument('--session', required=True)
+        local.add_argument('--identity', type=Path, required=True)
+        local.add_argument('--plan', type=Path, required=True)
+        local.add_argument('--output', type=Path, required=True)
+        local.add_argument('--source-archive', type=Path)
+        local.add_argument('--drive-root', help='mounted Drive directory for immutable checkpoint archives')
+        local.add_argument('--gpu', default='T4')
+        local.add_argument('--max-hours', type=float, default=12)
+        local.add_argument('--recovery-attempts', type=int, default=3)
+        if mode == 'monitor':
+            local.add_argument('--interval', type=float, default=300)
+            local.add_argument('--adopt-pid', type=int)
     args = p.parse_args()
     if args.mode == 'remote':
         remote(args)
@@ -281,7 +450,14 @@ def main():
     else:
         if not 0 < args.max_hours <= 12:
             p.error('--max-hours must be in (0, 12]')
-        supervise(args)
+        if args.recovery_attempts not in range(4):
+            p.error('--recovery-attempts must be between 0 and 3')
+        if args.mode == 'monitor':
+            if args.interval <= 0:
+                p.error('--interval must be positive')
+            monitor(args)
+        else:
+            supervise(args)
 
 
 if __name__ == '__main__':
