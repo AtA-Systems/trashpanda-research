@@ -71,3 +71,14 @@ Do not adjust these thresholds after seeing held-out results. Once a complete
 report exists, publish each task/language/seed, all failed gates and uncertainty,
 commands, configs, hardware and artifact hashes. A gate measures this controlled
 system only, not general intelligence or unrestricted linguistic independence.
+
+## Follow-on comparative preregistration
+
+The [comparison amendment](latent-core-comparisons.md) and
+[frozen comparison plan](../../reports/cognition/comparison-plan.json) define the
+native-LM retrieval/no-retrieval controls, parameter and observed wall-clock
+budgets, source hashes, mandatory CUDA/Drive preflight, sampled dense/attention
+FLOPs accounting and separate world-grouped/between-seed uncertainty. This plan
+was made after the M1 modular outcomes were known but before baseline training;
+it does not retroactively preregister the initial study or alter its results.
+The study remains open until execution and comparative evidence are verified.
