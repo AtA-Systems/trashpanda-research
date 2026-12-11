@@ -1,0 +1,244 @@
+{
+  "amends": {
+    "path": "reports/cognition/comparison-plan.json",
+    "reason": "Pre-training pilot exposed warning-only native CUDA determinism; enforce strict deterministic kernels and verify flag in the preflight gate; no research runs started.",
+    "sha256": "42bdffb9d2176d20af1056c13d4498fba9af76280c8c954043cb867399d4df08"
+  },
+  "bootstrap": {
+    "between_seed": "separate seed-mean bootstrap, not a joint hierarchical interval",
+    "draws": 1000,
+    "seed": 0,
+    "world_groups": "(seed, world/session)"
+  },
+  "dependencies": {
+    "cryptography": "51.0.0",
+    "datasets": "5.2.0",
+    "numpy": "2.4.6",
+    "pytest": "9.2.0",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.3",
+    "transformers": "5.24.1"
+  },
+  "determinism": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "algorithms": "strict",
+    "resume_atol": 1e-06,
+    "resume_rtol": 1e-05
+  },
+  "document_order": "Independent deterministic corpus-seed shuffle of complete examples before native packing; world/episode metadata never tokenized.",
+  "evidence": "preregistered_not_results",
+  "flops_inference_worlds": 64,
+  "flops_samples_per_stage": 32,
+  "frozen_at": "2026-12-11T19:33:16.673524+00:00",
+  "hardware": {
+    "cpu_threads": 1,
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "vram": 15637086208
+  },
+  "historical_training_function_compatibility": {
+    "System": "f0aaf7fe10ad9c2070409cd05e84c1acd6a4f4272bf99ae7adbf8dc5e194f798",
+    "objective": "246497bca6d9f0f65f5fc3c4a39382dbe63a2db46b9d0f7fa5b1d60b45e16bf3",
+    "pad_fields": "f212bec779cf3af88ba1f1b4a8fd04641c1bddffe0250a850a470726ee4eca4b",
+    "stage_parameters": "b6c9a42f816b81b197a856708eb01271d94609b6a94cbf765d13faa09643e29f"
+  },
+  "ledger_sha256": "9ebb604d241cea1ea6a14408befbbad5e240b982de47b32925313d0e94f41399",
+  "max_updates": 1000000,
+  "model": {
+    "architecture": "llama",
+    "context_length": 192,
+    "hidden_size": 256,
+    "intermediate_size": 1024,
+    "num_attention_heads": 4,
+    "num_key_value_heads": null,
+    "num_layers": 6,
+    "rms_norm_eps": 1e-05,
+    "tie_embeddings": true,
+    "vocab_size": 68
+  },
+  "modular_inference_parameters": {
+    "en_en": 4056623,
+    "modules": {
+      "anchor.input_projection": 46336,
+      "core": 1703426,
+      "decoder_en": 1143852,
+      "decoder_es": 1143852,
+      "encoder_en": 1163009,
+      "encoder_es": 1163009
+    },
+    "total": 6363484
+  },
+  "optimizer": {
+    "batch": 32,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "grad_clip": 1.0,
+    "lr": 0.0003,
+    "microbatch": 8,
+    "name": "AdamW",
+    "precision": "fp32",
+    "scheduler": "constant",
+    "weight_decay": 0.01
+  },
+  "parameter_target": 6363484,
+  "parameter_updates": 22000,
+  "persist_every": 1000,
+  "preflight": {
+    "determinism_required": {
+      "enabled": true,
+      "warn_only": false
+    },
+    "procedure": "4 updates versus 2/Drive/fresh-process/2; 100-update timing pilot",
+    "seed": 97,
+    "status": "required_before_research"
+  },
+  "protocol": "docs/experiments/latent-core-comparisons.md",
+  "qualifications": [
+    "Bilingual-union parameter match, not EN-to-EN-only path matching.",
+    "Packed native-LM next-token objective differs from staged modular objectives.",
+    "Budget clock excludes Drive, selected exports and test evaluation; baseline includes optimizer restore while original modular clock excludes trainer setup.",
+    "FLOPs exclude unregistered/non-matmul costs and historical modular values are sampled estimates.",
+    "Preserve arbitrary historical targets and all outcomes; no required quality pass."
+  ],
+  "runs": [
+    {
+      "checkpoint_id": "0c3e99346240cbaf364da7a3fd79c9fb9889cc4f7009479fc4647493fcdff6a4",
+      "checkpoint_sha256": "318bf49c66effb77b73ebbd27f936ab450cf0df8199ee50fcfaceeb5043860f1",
+      "counters": {
+        "examples": 704000,
+        "iterations": 1245600,
+        "linguistic_tokens": 2755558,
+        "peak_memory_bytes": 238895104,
+        "reads": 215126,
+        "updates": 22000,
+        "wall_seconds": 5079.615181965935,
+        "writes": 0
+      },
+      "data_identity": "fe95a5ba188b02e18ee043fd5773c142e8b8c13f54f240f826487343ffc3e3c0",
+      "drive_archive": "/content/drive/MyDrive/trashpanda/pr-79/seed-0/boundary-11-00000.tar.gz",
+      "execution_seconds": 6481.390080362009,
+      "report": "reports/cognition/milestone-1/seed-0-report.json",
+      "report_sha256": "23cdd62fa2e1a1b45a020daa861588e2171eb59e13492f3e8061a49da803747f",
+      "seed": 0
+    },
+    {
+      "checkpoint_id": "8b14be9f90a4358da08283a5c4cd7315874ec623bceffb0f57f1946d875abb5f",
+      "checkpoint_sha256": "41dcc7ab086be81c08424c1493c1342d0523ae2b51eb316de3993f852ea5e597",
+      "counters": {
+        "examples": 704000,
+        "iterations": 1247232,
+        "linguistic_tokens": 2764179,
+        "peak_memory_bytes": 238895104,
+        "reads": 218817,
+        "updates": 22000,
+        "wall_seconds": 5111.307260063938,
+        "writes": 0
+      },
+      "data_identity": "94df4fbfac9291d4323324be602c061c33bb0087bf6ef4be96db889cad62a8a0",
+      "drive_archive": "/content/drive/MyDrive/trashpanda/pr-79/seed-1/boundary-11-00000.tar.gz",
+      "execution_seconds": 6514.643239342013,
+      "report": "reports/cognition/milestone-1/seed-1-report.json",
+      "report_sha256": "651c70a2ee04bb45db03f797cad19ef10cb6a32a59ad2317f0f614869ad61921",
+      "seed": 1
+    },
+    {
+      "checkpoint_id": "f6b3dca805d1765225ed1d266d1e717f93d8e4552b1857704878fa87dcd19c7a",
+      "checkpoint_sha256": "3a1471d92e2f2a2427bbb13c96f07392bbba1e5eed8c87c7f079a01d84255ca2",
+      "counters": {
+        "examples": 704000,
+        "iterations": 1254624,
+        "linguistic_tokens": 2755292,
+        "peak_memory_bytes": 238895104,
+        "reads": 217964,
+        "updates": 22000,
+        "wall_seconds": 5106.026756685042,
+        "writes": 0
+      },
+      "data_identity": "4d9a34ebc3da1419d9f59d508e8b8e56c54f3a0203d8423df894d1a1cb5f15a0",
+      "drive_archive": "/content/drive/MyDrive/trashpanda/pr-79/seed-2/boundary-11-00000.tar.gz",
+      "execution_seconds": 6507.735164758002,
+      "report": "reports/cognition/milestone-1/seed-2-report.json",
+      "report_sha256": "f4c0eb3f0f98e3c4c239c0cccf362407ecfcbaa6f515aa43aadf590e8f0b32fa",
+      "seed": 2
+    }
+  ],
+  "schema": "trashpanda.cognition.comparison-plan.v1",
+  "seed_order": [
+    0,
+    1,
+    2
+  ],
+  "selection": "validation answer NLL, all four directions, earliest update on ties; no baseline test evaluation until all six trajectories complete",
+  "session_hours": 12,
+  "setup_grace_hours": 1,
+  "source_base_commit": "8bf2a06c5d586693cec63367c500fba3744b18f8",
+  "source_files": {
+    "scripts/cognition_baseline_preflight.py": "9359ee54d91e9cdf4a01b16591eddd63e4be1e97706e0a350639086efbaba231",
+    "scripts/cognition_baselines.py": "c59bf0a0ee0fed75724c23f6fa1a482b644fc0f8bb9bdb4235e2f8c0fd9195bc",
+    "scripts/colab_drive_checkpoint.py": "73a5f15c899b09e65ef29b7dbb82e1ccba0b37aac0900fda647f3d5b47796b75",
+    "src/trashpanda/__init__.py": "24b0825d16ebec22207334f08daf5691dfa18a4ab195b322eec58342a03f1954",
+    "src/trashpanda/__main__.py": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7",
+    "src/trashpanda/_io.py": "763ca47daa259336eeb92be64588b05e042da6857a5e36dfe70335488c3388d7",
+    "src/trashpanda/bench/__init__.py": "0e411fde00af6d2c5b19b8884f92514b9cb28b34399ffca06c4da26246321322",
+    "src/trashpanda/bench/code_pairs.py": "18d59b73e144fc81f3bb99499084b55d584fb22b0d14b443c8313449e0688115",
+    "src/trashpanda/bench/runner.py": "7e68fdb74412f2c616a31d91a7bc23f32eb8e7137d2c16b578180e2d6c2ee316",
+    "src/trashpanda/bench/scoring.py": "1c4a022743a8566f6bcdd00e6e55bd67c7428d713e20380cccc84d07799db7be",
+    "src/trashpanda/bench/stats.py": "55b696da2c3e925992005266a96474969a555b5d219c783a23a97f2e6ac86b1e",
+    "src/trashpanda/bench/tasks.py": "993b874cc31d1e2179f0c2fc6e8d0449fdac39286880991a498a2a1116ca56cc",
+    "src/trashpanda/checkpoint.py": "363c5efb62f7b26a96f166c3b8135e980a458e0fbcd35b188cce8b8ca5b8381b",
+    "src/trashpanda/cli.py": "b929145ed479c09726b6a26885e717217c25b2e59541d65cc928e24173bf236f",
+    "src/trashpanda/cognition/__init__.py": "51995f136290ded9b6c6d4ebbbc389085f169d2ca4708a93ebececfcbb59ddd1",
+    "src/trashpanda/cognition/artifacts.py": "4a366e441ef0f6030d4f4d37435ea7afe98be4386bbb7dbc8bc1753b25abac37",
+    "src/trashpanda/cognition/baseline.py": "13ebeb152ede15a161698b0b30d08321ce1aca22a1599f9922c52df411413331",
+    "src/trashpanda/cognition/cli.py": "1ec5c2ec9529695621c27b8422c288e07ac1b9ec3ba3cf0a238c6e867f194c71",
+    "src/trashpanda/cognition/comparison.py": "ff53df81be4172919826058246237ce4d275af6552a79413b1cb1b8d6cc755e0",
+    "src/trashpanda/cognition/config.py": "c656caaa732e5cb26cd401aec8f629b5cce2ee4ceceeb4724904eb221265d24d",
+    "src/trashpanda/cognition/costs.py": "14fb117350157d3443d2bba3bd1778c453336f99ee46b1368349cb4d0f9e66b3",
+    "src/trashpanda/cognition/data.py": "5dcbcf0804ace049a9707c9112ed618ca50017542c24894661c598cb92076200",
+    "src/trashpanda/cognition/evaluate.py": "49447f4d74855ea8a06d2e556daeb2ddd72b78e8b1cd7c23daba59867a82045e",
+    "src/trashpanda/cognition/interfaces.py": "bfdb9bea89a139412088eabc14dad2e8acba6eb427caeb7f6c9efb166193008d",
+    "src/trashpanda/cognition/language.py": "1cda2a0698360e9367bcfa0b94d5069dd7c5c8140a13fa168b591a8459563e49",
+    "src/trashpanda/cognition/memory.py": "a1f01a229a2df08c9cc630fefe7464d46ec5190f9272467967a2fe0d0191259c",
+    "src/trashpanda/cognition/model.py": "69c5c78c5a3d1d56410ec66a30a7e2999eec9c18b76811150b45345c620e55ef",
+    "src/trashpanda/cognition/objectives.py": "7a345e7093ddffd420cad0130f3438dfcf68ca567d6eb137db37daa52b16207a",
+    "src/trashpanda/cognition/runtime.py": "f07c90e40b38dae89b5ca03c966b291b9e160342eeba499249ea8cb2711c7f3c",
+    "src/trashpanda/cognition/tasks.py": "4ba619ff79e28b637aa37d25e6b1904c36659ecd85004173e669affe9d783fbf",
+    "src/trashpanda/cognition/training.py": "e7ca1745d7e38e4f5256eaea400d40eb04b07730a0c99de120382390d534334d",
+    "src/trashpanda/config.py": "25428f59a49ac6f9a3c8233974f8d09b71838a526825cc243f32113e0996dd49",
+    "src/trashpanda/data.py": "438e5554cf92e154b2436ac486d553c540601fb5442c17733c14e78ec47bf66e",
+    "src/trashpanda/evaluate.py": "b2c0f00aef3183294b860706c8f1a020bc1dab66f5457b2edb2f5b61e493af3a",
+    "src/trashpanda/export.py": "b0662dfc1baf7c9a5ac2125a5e4a4bc44e94dd5e7278e6d5ac99650d051d725c",
+    "src/trashpanda/federation/__init__.py": "06e95dc7b10d1e76bd5a9ddf3b46108ea50b53694bac200298cf39d6a8817275",
+    "src/trashpanda/federation/aggregate.py": "3484db15c7a1f28e0bcac0dc400cc757727ddcc4cf2fe50aa13c2894ff1bd6d5",
+    "src/trashpanda/federation/bundles.py": "4a0f2bddd4edc6c472c287ccbefce17ca054abbed68b4596ec7687fa95f51583",
+    "src/trashpanda/federation/config.py": "153be6e17c8ca6f245b649af5e1a31e734af115b46ac2805b3cc2fc53de773dc",
+    "src/trashpanda/federation/coordinator.py": "737bb731a6f0f42a4a36dda5fc4726af6363f73fed71fe4cf18c040ce646d699",
+    "src/trashpanda/federation/eval_worker.py": "76d9588f25d1ef95f4b2abde49dd5dda823782a6de0a932970292d4dc701852a",
+    "src/trashpanda/federation/evaluate.py": "5e068693d07dec5d79f209d5dfb2b26aa9f48046db552ea2ae174891b5d0c67d",
+    "src/trashpanda/federation/participant.py": "bc602ada16b2cdd9b129bd6521437ccb5c845e6ca21c2f4ae9d32f19d60f50ee",
+    "src/trashpanda/federation/provenance.py": "f03b34d2476935245bb3160d35a1201958482fd985a74cd5225059b468819155",
+    "src/trashpanda/federation/runner.py": "8912d4b7b8445c3c8c6261b1f6914234ddd021f906823a479f3c3901356c1c7e",
+    "src/trashpanda/federation/worker.py": "dc5c2784fbcf020178b9fe965aa51755350435b3215cefc636b04afa4c4f0c4f",
+    "src/trashpanda/model.py": "68b0cb5092279dfe8ed6e18025dd1ff12727675a24f5ca35facc937432f5d554",
+    "src/trashpanda/parallel.py": "764c9abc4635a229f0dc0fa99700cdbb91cc3463364a766846528593ef4d31ca",
+    "src/trashpanda/prepare.py": "a6b92113fc2a84c14d060f3c8cdbd32d9c3c244561ad0bb9efc903bf569dd848",
+    "src/trashpanda/provenance/__init__.py": "d37b98f9d6cb3232bc8cdc8826e1442bb061166c148c1ecf6138dd0f0616b0c0",
+    "src/trashpanda/provenance/core.py": "74b99f1eca9c2bb211abe3744aacf44d87525d62adea525ec79d7f8264e8ea82",
+    "src/trashpanda/provenance/exchange.py": "57219962348b8f015a912b2963d6e5fb1c7d3666bd47092d03e223d3bf120b7f",
+    "src/trashpanda/provenance/policy.py": "d23ea63790e1ed455add629703bbd554977fe436c7bd7ac360657b8e7757b612",
+    "src/trashpanda/provenance/signing.py": "738acb64d24d33ae5ec47290e6e374b1f8ba8e0b755586500084a2cc892a7584",
+    "src/trashpanda/recipes.py": "7d0f1ef4d93de2ca0b524fb504fd43491b88d37c1f195287c4415369f8c4cf7d",
+    "src/trashpanda/tokenizer.py": "06ba11e714105c7043c9de56fa958f9c78a543fa62fdcf0dbe09282a3ae548c8",
+    "src/trashpanda/train.py": "83d8150c08891f2856b6fd1aeab4c577d6acc318efb0e19629e72cce11abd996"
+  },
+  "source_identity": "Source file hashes are authoritative; base commit is the parent of this preregistration. Actual execution commit is also captured by native provenance.",
+  "treatments": [
+    true,
+    false
+  ],
+  "validation_every": 100
+}

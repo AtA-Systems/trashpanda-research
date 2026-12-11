@@ -146,3 +146,21 @@ aggregation, failed historical gates and non-mutating FLOPs instrumentation.
 Publish actual commands, source/config/data/export/report hashes, CUDA preflight,
 seed outcomes, uncertainty and cost qualifications before closing #77. Keep
 PR #79 draft and epic #69 open for their separate review/completion decisions.
+
+## Pre-training amendment: strict deterministic native kernels
+
+The first seed-97 T4 pilot verified Drive recovery within the declared tolerance,
+but exposed that native `seed_everything(deterministic=True)` enabled warning-only
+CUDA determinism. That did not enforce the protocol's deterministic-kernel promise.
+Before any research trajectories, the shared seeding implementation was made
+strict, the redundant cognition-only override removed, and preflight reports and
+the launch gate now require `enabled=true, warn_only=false`. This can reject an
+unsupported nondeterministic operation instead of silently executing it; callers
+already have the explicit nondeterministic runtime option where appropriate.
+
+[Plan v2](../../reports/cognition/comparison-plan-v2.json) records only this
+reproducibility/source amendment; treatments, budgets, architecture, data and
+selection rules are unchanged. The original plan and first pilot remain preserved.
+The complete Drive/native resume and throughput pilot must run again in a separate
+`preflight-v2` directory before research launch. No baseline test data was evaluated
+and no hyperparameter was chosen from pilot quality.

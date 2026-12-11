@@ -109,7 +109,11 @@ def main():
         baseline.validation_loss(model, tok, data['validation'], retrieval=True)
         torch.cuda.synchronize()
         validation_seconds = time.perf_counter() - clock
-        report = dict(status='cuda_drive_resume_verified', plan=identity(plan), seed=97,
+        determinism = dict(enabled=torch.are_deterministic_algorithms_enabled(),
+                           warn_only=torch.is_deterministic_algorithms_warn_only_enabled())
+        if determinism != dict(enabled=True, warn_only=False):
+            raise ValueError('Strict deterministic kernels are required for the pilot')
+        report = dict(status='cuda_drive_resume_verified', determinism=determinism, plan=identity(plan), seed=97,
                       research_result=False, training_updates=100, training_seconds=train_seconds,
                       validation_seconds=validation_seconds, flops=flop,
                       gpu=torch.cuda.get_device_name(), torch=str(torch.__version__),

@@ -319,6 +319,7 @@ def main():
     verify(args.preflight, digest(args.preflight))
     pilot = read(args.preflight)
     if (pilot.get('status') != 'cuda_drive_resume_verified' or pilot.get('plan') != identity(plan)
+            or pilot.get('determinism') != dict(enabled=True, warn_only=False)
             or pilot.get('gpu') != plan['hardware']['gpu'] or pilot.get('torch') != plan['hardware']['torch']):
         raise ValueError('Verified CUDA/Drive preflight for this plan is required')
     if not time.time() + 180 < args.deadline <= time.time() + plan['session_hours'] * 3600:
