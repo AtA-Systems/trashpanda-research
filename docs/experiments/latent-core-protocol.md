@@ -1,10 +1,22 @@
 # Latent core research protocol
 
-**Status: blocked for research completion.** The offline workflow supports
-mechanical smoke runs. This round does not contain a matched causal-LM baseline,
-a three-seed quality run, or full training FLOPs measurements. No research
-threshold is marked passed. See the [machine-readable status](../../reports/cognition/status.json)
-and the [execution-only tiny smoke report](../../reports/cognition/tiny-smoke.json).
+**Status: Research Milestone 1 evidence available; comparative research ongoing.**
+The functioning modular prototype completed three research seeds and their
+intervention evaluations. See the [milestone summary](../../reports/cognition/milestone-1/README.md),
+[engineering audit](../implementation/cognition-milestone-1-audit.md), and
+[machine-readable status](../../reports/cognition/status.json).
+Matched causal-LM baselines, cross-seed uncertainty and full FLOPs accounting
+remain outstanding; PR #79 remains draft and is not ready for `main`.
+
+The original numerical targets below are preserved as **historical, provisional
+heuristics**, not validated benchmarks or milestone acceptance criteria. In
+particular, 80% was an arbitrary LLM-proposed starting point, not calibrated
+against a baseline. An unmet target is not architectural disproof and does not
+block closure of verified engineering deliverables. Do not retroactively change
+results or call an unmet historical target met. Ground future comparisons and
+any new targets in explicit baselines and freeze new plans before new runs.
+The original CPU plan below was amended for the actual GPU execution in the
+[Colab plan](latent-core-colab.md); the three original seed reports remain unchanged.
 
 ## Frozen plan before research training
 

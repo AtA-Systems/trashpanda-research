@@ -1,11 +1,35 @@
 {
   "schema": "trashpanda.cognition.research-status.v1",
   "issue": 77,
-  "status": "blocked",
+  "status": "milestone_1_evidence_available",
   "protocol": "docs/experiments/latent-core-protocol.md",
-  "research_runs": [],
+  "research_runs": [
+    {
+      "seed": 0,
+      "report": "reports/cognition/milestone-1/seed-0-report.json",
+      "report_sha256": "23cdd62fa2e1a1b45a020daa861588e2171eb59e13492f3e8061a49da803747f",
+      "checkpoint_id": "0c3e99346240cbaf364da7a3fd79c9fb9889cc4f7009479fc4647493fcdff6a4",
+      "checkpoint_sha256": "318bf49c66effb77b73ebbd27f936ab450cf0df8199ee50fcfaceeb5043860f1",
+      "drive_archive": "/content/drive/MyDrive/trashpanda/pr-79/seed-0/boundary-11-00000.tar.gz"
+    },
+    {
+      "seed": 1,
+      "report": "reports/cognition/milestone-1/seed-1-report.json",
+      "report_sha256": "651c70a2ee04bb45db03f797cad19ef10cb6a32a59ad2317f0f614869ad61921",
+      "checkpoint_id": "8b14be9f90a4358da08283a5c4cd7315874ec623bceffb0f57f1946d875abb5f",
+      "checkpoint_sha256": "41dcc7ab086be81c08424c1493c1342d0523ae2b51eb316de3993f852ea5e597",
+      "drive_archive": "/content/drive/MyDrive/trashpanda/pr-79/seed-1/boundary-11-00000.tar.gz"
+    },
+    {
+      "seed": 2,
+      "report": "reports/cognition/milestone-1/seed-2-report.json",
+      "report_sha256": "f4c0eb3f0f98e3c4c239c0cccf362407ecfcbaa6f515aa43aadf590e8f0b32fa",
+      "checkpoint_id": "f6b3dca805d1765225ed1d266d1e717f93d8e4552b1857704878fa87dcd19c7a",
+      "checkpoint_sha256": "3a1471d92e2f2a2427bbb13c96f07392bbba1e5eed8c87c7f079a01d84255ca2",
+      "drive_archive": "/content/drive/MyDrive/trashpanda/pr-79/seed-2/boundary-11-00000.tar.gz"
+    }
+  ],
   "missing_evidence": [
-    "Three completed research-scale seeds",
     "Parameter-matched and wall-clock-matched causal-LM baselines",
     "Training FLOPs accounting and aggregated uncertainty"
   ],
@@ -17,5 +41,10 @@
     "causal_use": null
   },
   "smoke_report": "reports/cognition/tiny-smoke.json",
-  "frozen_seed_plan": "reports/cognition/research-plan.json"
+  "frozen_seed_plan": "reports/cognition/research-plan.json",
+  "milestone": "https://github.com/AtA-Systems/trashpanda/milestone/1",
+  "summary": "reports/cognition/milestone-1/summary.json",
+  "engineering_audit": "docs/implementation/cognition-milestone-1-audit.md",
+  "historical_targets": "Provisional heuristic reference points, including arbitrary 80%; not milestone or engineering-closure requirements.",
+  "frozen_gpu_plan": "reports/cognition/colab-plan.json"
 }

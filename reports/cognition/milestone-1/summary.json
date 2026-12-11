@@ -1,0 +1,5366 @@
+{
+  "descriptive_seed_means": {
+    "adaptive_accuracy_drop": 0.0816666666666667,
+    "adaptive_iteration_reduction": 0.6896875,
+    "answer_shuffle_drop": 0.5533333333333335,
+    "core_swap_drop": 0.011666666666666678,
+    "decoder_swap_drop": 0.0025000000000000577,
+    "en-en:adaptive_drop": 0.0816666666666667,
+    "encoder_swap_drop": 0.02666666666666669,
+    "episodic_gain": 0.0,
+    "fact_update_accuracy": 0.0,
+    "input_shuffle_drop": 0.5533333333333335,
+    "missing_unknown_accuracy": 1.0,
+    "swap_drop": 0.02666666666666669,
+    "task_accuracy": 0.6655555555555556
+  },
+  "interpretation": "Historical numerical targets were provisional heuristics, not baseline-calibrated milestone acceptance criteria. Original per-seed reports are unmodified. No comparative superiority claim.",
+  "milestone": "Research Milestone 1",
+  "runs": [
+    {
+      "checkpoint_id": "0c3e99346240cbaf364da7a3fd79c9fb9889cc4f7009479fc4647493fcdff6a4",
+      "checkpoint_sha256": "318bf49c66effb77b73ebbd27f936ab450cf0df8199ee50fcfaceeb5043860f1",
+      "counters": {
+        "examples": 704000,
+        "iterations": 1245600,
+        "linguistic_tokens": 2755558,
+        "peak_memory_bytes": 238895104,
+        "reads": 215126,
+        "updates": 22000,
+        "wall_seconds": 5079.615181965935,
+        "writes": 0
+      },
+      "drive_archive": "/content/drive/MyDrive/trashpanda/pr-79/seed-0/boundary-11-00000.tar.gz",
+      "report": "reports/cognition/milestone-1/seed-0-report.json",
+      "report_sha256": "23cdd62fa2e1a1b45a020daa861588e2171eb59e13492f3e8061a49da803747f",
+      "seed": 0,
+      "selection": [
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "anchor",
+            "validation_loss": 0.31812694668769836
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "anchor",
+            "validation_loss": 0.054692719131708145
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "anchor",
+            "validation_loss": 0.02637600526213646
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "anchor",
+            "validation_loss": 0.016436289995908737
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "anchor",
+            "validation_loss": 0.011506219394505024
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "anchor",
+            "validation_loss": 0.008551094681024551
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "anchor",
+            "validation_loss": 0.006645908113569021
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "anchor",
+            "validation_loss": 0.005369291175156832
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "anchor",
+            "validation_loss": 0.004404542502015829
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "anchor",
+            "validation_loss": 0.0036863996647298336
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "anchor",
+            "validation_loss": 0.003147134790197015
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "anchor",
+            "validation_loss": 0.002713699359446764
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "anchor",
+            "validation_loss": 0.002367467852309346
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "anchor",
+            "validation_loss": 0.002083943923935294
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "anchor",
+            "validation_loss": 0.001843468751758337
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "anchor",
+            "validation_loss": 0.001644945121370256
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "anchor",
+            "validation_loss": 0.0014758022734895349
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "anchor",
+            "validation_loss": 0.001328516285866499
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "anchor",
+            "validation_loss": 0.0012054189573973417
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "anchor",
+            "validation_loss": 0.0010961575899273157
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "core",
+            "validation_loss": 1.4896835088729858
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "core",
+            "validation_loss": 1.1438418626785278
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "core",
+            "validation_loss": 0.88608318567276
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "core",
+            "validation_loss": 0.7457581758499146
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "core",
+            "validation_loss": 0.6694725155830383
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "core",
+            "validation_loss": 0.5654561519622803
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 600,
+            "stage": "core",
+            "validation_loss": 0.5654561519622803
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 600,
+            "stage": "core",
+            "validation_loss": 0.5654561519622803
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "core",
+            "validation_loss": 0.554648756980896
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "core",
+            "validation_loss": 0.5182632803916931
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "core",
+            "validation_loss": 0.5061796307563782
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1100,
+            "stage": "core",
+            "validation_loss": 0.5061796307563782
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1100,
+            "stage": "core",
+            "validation_loss": 0.5061796307563782
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1100,
+            "stage": "core",
+            "validation_loss": 0.5061796307563782
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "core",
+            "validation_loss": 0.415917307138443
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1500,
+            "stage": "core",
+            "validation_loss": 0.415917307138443
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "core",
+            "validation_loss": 0.38720792531967163
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1700,
+            "stage": "core",
+            "validation_loss": 0.38720792531967163
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "core",
+            "validation_loss": 0.38407182693481445
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "core",
+            "validation_loss": 0.3223130702972412
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.7688337564468384
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.6604031324386597
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.6099083423614502
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.5569953918457031
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.5239809155464172
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.5012293457984924
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.42277655005455017
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.3667725920677185
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.34439581632614136
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.3035929501056671
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.25741642713546753
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.21749700605869293
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.17075541615486145
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.12842822074890137
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.10442523658275604
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.07854051142930984
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.06592947989702225
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.0505448617041111
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.0377718023955822
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.02732514962553978
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "language.decoder.en",
+            "validation_loss": 0.0005509365000762045
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "language.decoder.en",
+            "validation_loss": 0.00026055911439470947
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "language.decoder.en",
+            "validation_loss": 0.00015342906408477575
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "language.decoder.en",
+            "validation_loss": 0.00010219252726528794
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "language.decoder.en",
+            "validation_loss": 7.222527347039431e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "language.decoder.en",
+            "validation_loss": 5.3894382290309295e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "language.decoder.en",
+            "validation_loss": 4.169845851720311e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "language.decoder.en",
+            "validation_loss": 3.328096863697283e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "language.decoder.en",
+            "validation_loss": 2.6915375201497227e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "language.decoder.en",
+            "validation_loss": 2.2160853404784575e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.8610679035191424e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.580610296514351e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.3531819604395423e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.1658949915727135e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.0158293662243523e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "language.decoder.en",
+            "validation_loss": 8.885465831554029e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "language.decoder.en",
+            "validation_loss": 7.854177965782583e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "language.decoder.en",
+            "validation_loss": 6.956399829505244e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "language.decoder.en",
+            "validation_loss": 6.210757419466972e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "language.decoder.en",
+            "validation_loss": 5.526505447051022e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.7700380682945251
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.6667078137397766
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.6257795095443726
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.5729047060012817
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.5361199975013733
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.492980420589447
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.44387903809547424
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.39503225684165955
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.3657434284687042
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.32211655378341675
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.27836835384368896
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.22589971125125885
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.17605754733085632
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.13799934089183807
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.11800910532474518
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.09401369094848633
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.06888697296380997
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.05626966431736946
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.0461096353828907
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.0384209007024765
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "language.decoder.es",
+            "validation_loss": 0.0004913387238048017
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "language.decoder.es",
+            "validation_loss": 0.0002313619916094467
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "language.decoder.es",
+            "validation_loss": 0.0001336908753728494
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "language.decoder.es",
+            "validation_loss": 8.651951793581247e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "language.decoder.es",
+            "validation_loss": 6.025145557941869e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "language.decoder.es",
+            "validation_loss": 4.378830999485217e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "language.decoder.es",
+            "validation_loss": 3.3411266485927626e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "language.decoder.es",
+            "validation_loss": 2.6213130695396103e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "language.decoder.es",
+            "validation_loss": 2.1049194401712157e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "language.decoder.es",
+            "validation_loss": 1.7306227164226584e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "language.decoder.es",
+            "validation_loss": 1.4396607184608001e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "language.decoder.es",
+            "validation_loss": 1.2162267012172379e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "language.decoder.es",
+            "validation_loss": 1.0434681826154701e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "language.decoder.es",
+            "validation_loss": 9.004506864584982e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "language.decoder.es",
+            "validation_loss": 7.89916612120578e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "language.decoder.es",
+            "validation_loss": 6.928077709744684e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "language.decoder.es",
+            "validation_loss": 6.1526357058028225e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "language.decoder.es",
+            "validation_loss": 5.451547622215003e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "language.decoder.es",
+            "validation_loss": 4.874284968536813e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "language.decoder.es",
+            "validation_loss": 4.3481318243721034e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "retrieval",
+            "validation_loss": 0.6562139987945557
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "retrieval",
+            "validation_loss": 0.5076836347579956
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "retrieval",
+            "validation_loss": 0.4554416239261627
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "retrieval",
+            "validation_loss": 0.36272117495536804
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "retrieval",
+            "validation_loss": 0.3358743190765381
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "retrieval",
+            "validation_loss": 0.29688718914985657
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "retrieval",
+            "validation_loss": 0.2842177748680115
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.28296229243278503
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "retrieval",
+            "validation_loss": 0.28036150336265564
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "retrieval",
+            "validation_loss": 0.2776074707508087
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "retrieval",
+            "validation_loss": 0.26988422870635986
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "retrieval",
+            "validation_loss": 0.2632700800895691
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1200,
+            "stage": "retrieval",
+            "validation_loss": 0.2632700800895691
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1200,
+            "stage": "retrieval",
+            "validation_loss": 0.2632700800895691
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1200,
+            "stage": "retrieval",
+            "validation_loss": 0.2632700800895691
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1200,
+            "stage": "retrieval",
+            "validation_loss": 0.2632700800895691
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1200,
+            "stage": "retrieval",
+            "validation_loss": 0.2632700800895691
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "retrieval",
+            "validation_loss": 0.2624841332435608
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "retrieval",
+            "validation_loss": 0.2611551284790039
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 1900,
+            "stage": "retrieval",
+            "validation_loss": 0.2611551284790039
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "halting",
+            "validation_loss": 0.3638787865638733
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "halting",
+            "validation_loss": 0.33017832040786743
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "halting",
+            "validation_loss": 0.32522743940353394
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "halting",
+            "validation_loss": 0.3203335106372833
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "halting",
+            "validation_loss": 0.31452327966690063
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "halting",
+            "validation_loss": 0.3120037913322449
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 600,
+            "stage": "halting",
+            "validation_loss": 0.3120037913322449
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "halting",
+            "validation_loss": 0.3025256395339966
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "halting",
+            "validation_loss": 0.301394522190094
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "halting",
+            "validation_loss": 0.30078035593032837
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "halting",
+            "validation_loss": 0.29348447918891907
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1100,
+            "stage": "halting",
+            "validation_loss": 0.29348447918891907
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1100,
+            "stage": "halting",
+            "validation_loss": 0.29348447918891907
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1100,
+            "stage": "halting",
+            "validation_loss": 0.29348447918891907
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "halting",
+            "validation_loss": 0.29282698035240173
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1500,
+            "stage": "halting",
+            "validation_loss": 0.29282698035240173
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "halting",
+            "validation_loss": 0.29116731882095337
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1700,
+            "stage": "halting",
+            "validation_loss": 0.29116731882095337
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1700,
+            "stage": "halting",
+            "validation_loss": 0.29116731882095337
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 1700,
+            "stage": "halting",
+            "validation_loss": 0.29116731882095337
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.9826889634132385
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.795547604560852
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.7102552652359009
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.6622704863548279
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.6301655173301697
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.5986526608467102
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.5627872943878174
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.5296586751937866
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.49152296781539917
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.45182812213897705
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.41278505325317383
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.3835652768611908
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.3448788523674011
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.3105509877204895
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.2725367248058319
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.2399550974369049
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.20620091259479523
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.17504024505615234
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.14013560116291046
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.1230376809835434
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.002798496512696147
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.0009634948801249266
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.0005111774080432951
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.00031804884201847017
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.0002158075658371672
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.00015574191638734192
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.00011798692867159843
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "replacement.decoder",
+            "validation_loss": 9.243618842447177e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "replacement.decoder",
+            "validation_loss": 7.448346877936274e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "replacement.decoder",
+            "validation_loss": 6.117994053056464e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "replacement.decoder",
+            "validation_loss": 5.0993869081139565e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "replacement.decoder",
+            "validation_loss": 4.3198604544159025e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "replacement.decoder",
+            "validation_loss": 3.689900040626526e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "replacement.decoder",
+            "validation_loss": 3.209272836102173e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "replacement.decoder",
+            "validation_loss": 2.8034093702444807e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "replacement.decoder",
+            "validation_loss": 2.4528229914722033e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "replacement.decoder",
+            "validation_loss": 2.1658574041794054e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "replacement.decoder",
+            "validation_loss": 1.9233675629948266e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "replacement.decoder",
+            "validation_loss": 1.7187687262776308e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "replacement.decoder",
+            "validation_loss": 1.543061080155894e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "replacement.core",
+            "validation_loss": 1.891040325164795
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "replacement.core",
+            "validation_loss": 1.3938043117523193
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "replacement.core",
+            "validation_loss": 1.1307367086410522
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "replacement.core",
+            "validation_loss": 1.0388240814208984
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "replacement.core",
+            "validation_loss": 0.7904543280601501
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "replacement.core",
+            "validation_loss": 0.7852376103401184
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "replacement.core",
+            "validation_loss": 0.717326819896698
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "replacement.core",
+            "validation_loss": 0.673478364944458
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 800,
+            "stage": "replacement.core",
+            "validation_loss": 0.673478364944458
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "replacement.core",
+            "validation_loss": 0.6017493009567261
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1000,
+            "stage": "replacement.core",
+            "validation_loss": 0.6017493009567261
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "replacement.core",
+            "validation_loss": 0.5722997188568115
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1200,
+            "stage": "replacement.core",
+            "validation_loss": 0.5722997188568115
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "replacement.core",
+            "validation_loss": 0.5567880272865295
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "replacement.core",
+            "validation_loss": 0.5211793780326843
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1500,
+            "stage": "replacement.core",
+            "validation_loss": 0.5211793780326843
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1500,
+            "stage": "replacement.core",
+            "validation_loss": 0.5211793780326843
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "replacement.core",
+            "validation_loss": 0.4990096986293793
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1800,
+            "stage": "replacement.core",
+            "validation_loss": 0.4990096986293793
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 1800,
+            "stage": "replacement.core",
+            "validation_loss": 0.4990096986293793
+          }
+        ]
+      ]
+    },
+    {
+      "checkpoint_id": "8b14be9f90a4358da08283a5c4cd7315874ec623bceffb0f57f1946d875abb5f",
+      "checkpoint_sha256": "41dcc7ab086be81c08424c1493c1342d0523ae2b51eb316de3993f852ea5e597",
+      "counters": {
+        "examples": 704000,
+        "iterations": 1247232,
+        "linguistic_tokens": 2764179,
+        "peak_memory_bytes": 238895104,
+        "reads": 218817,
+        "updates": 22000,
+        "wall_seconds": 5111.307260063938,
+        "writes": 0
+      },
+      "drive_archive": "/content/drive/MyDrive/trashpanda/pr-79/seed-1/boundary-11-00000.tar.gz",
+      "report": "reports/cognition/milestone-1/seed-1-report.json",
+      "report_sha256": "651c70a2ee04bb45db03f797cad19ef10cb6a32a59ad2317f0f614869ad61921",
+      "seed": 1,
+      "selection": [
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "anchor",
+            "validation_loss": 0.3192034661769867
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "anchor",
+            "validation_loss": 0.05435577780008316
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "anchor",
+            "validation_loss": 0.02629055455327034
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "anchor",
+            "validation_loss": 0.016308367252349854
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "anchor",
+            "validation_loss": 0.011202169582247734
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "anchor",
+            "validation_loss": 0.008316145278513432
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "anchor",
+            "validation_loss": 0.006442443002015352
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "anchor",
+            "validation_loss": 0.005176599137485027
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "anchor",
+            "validation_loss": 0.004263648763298988
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "anchor",
+            "validation_loss": 0.0035692774690687656
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "anchor",
+            "validation_loss": 0.00303542404435575
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "anchor",
+            "validation_loss": 0.00261307624168694
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "anchor",
+            "validation_loss": 0.0022797693964093924
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "anchor",
+            "validation_loss": 0.0020052038598805666
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "anchor",
+            "validation_loss": 0.0017778751207515597
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "anchor",
+            "validation_loss": 0.001586612081155181
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "anchor",
+            "validation_loss": 0.00142136390786618
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "anchor",
+            "validation_loss": 0.0012787127634510398
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "anchor",
+            "validation_loss": 0.0011548432521522045
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "anchor",
+            "validation_loss": 0.0010471572168171406
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "core",
+            "validation_loss": 1.5763702392578125
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "core",
+            "validation_loss": 1.2165508270263672
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "core",
+            "validation_loss": 0.9764028191566467
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "core",
+            "validation_loss": 0.8152047395706177
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "core",
+            "validation_loss": 0.7877131700515747
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "core",
+            "validation_loss": 0.7441433668136597
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "core",
+            "validation_loss": 0.6684298515319824
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "core",
+            "validation_loss": 0.6542295813560486
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "core",
+            "validation_loss": 0.592333972454071
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 900,
+            "stage": "core",
+            "validation_loss": 0.592333972454071
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 900,
+            "stage": "core",
+            "validation_loss": 0.592333972454071
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "core",
+            "validation_loss": 0.5390833020210266
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "core",
+            "validation_loss": 0.466754674911499
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1300,
+            "stage": "core",
+            "validation_loss": 0.466754674911499
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1300,
+            "stage": "core",
+            "validation_loss": 0.466754674911499
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1300,
+            "stage": "core",
+            "validation_loss": 0.466754674911499
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1300,
+            "stage": "core",
+            "validation_loss": 0.466754674911499
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1300,
+            "stage": "core",
+            "validation_loss": 0.466754674911499
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1300,
+            "stage": "core",
+            "validation_loss": 0.466754674911499
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 1300,
+            "stage": "core",
+            "validation_loss": 0.466754674911499
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.7838285565376282
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.678098201751709
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.617774248123169
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.5693215727806091
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.5383629202842712
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.5013623833656311
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.4525175392627716
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.38551345467567444
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.336169958114624
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.2861289381980896
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.2369229644536972
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.17935225367546082
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.1426297277212143
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.11327037215232849
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.09817162156105042
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.08191663771867752
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.07111416012048721
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.05635525658726692
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.04684876278042793
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.040904998779296875
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "language.decoder.en",
+            "validation_loss": 0.000565467809792608
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "language.decoder.en",
+            "validation_loss": 0.0002630513336043805
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "language.decoder.en",
+            "validation_loss": 0.00015573117707390338
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "language.decoder.en",
+            "validation_loss": 0.00010279453999828547
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "language.decoder.en",
+            "validation_loss": 7.397973968181759e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "language.decoder.en",
+            "validation_loss": 5.489523391588591e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "language.decoder.en",
+            "validation_loss": 4.218968388158828e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "language.decoder.en",
+            "validation_loss": 3.364920848980546e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "language.decoder.en",
+            "validation_loss": 2.720543125178665e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "language.decoder.en",
+            "validation_loss": 2.2426942450692877e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.890866769826971e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.5967760191415437e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.3631049114337657e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.183387666969793e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.0315789950254839e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "language.decoder.en",
+            "validation_loss": 9.033426977111958e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "language.decoder.en",
+            "validation_loss": 7.98187556938501e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "language.decoder.en",
+            "validation_loss": 7.0434184635814745e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "language.decoder.en",
+            "validation_loss": 6.287792984949192e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "language.decoder.en",
+            "validation_loss": 5.6176972975663375e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.7531082630157471
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.656926155090332
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.619705319404602
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.5815813541412354
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.5397743582725525
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.49362432956695557
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.42624956369400024
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.38204851746559143
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.34802907705307007
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.3321244716644287
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.31497249007225037
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.28225216269493103
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.2674480676651001
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.2352261245250702
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.19181497395038605
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.1566462516784668
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.11918998509645462
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.09384489059448242
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.06811706721782684
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.0480111725628376
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "language.decoder.es",
+            "validation_loss": 0.0005302587524056435
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "language.decoder.es",
+            "validation_loss": 0.00025446704239584506
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "language.decoder.es",
+            "validation_loss": 0.0001530691224616021
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "language.decoder.es",
+            "validation_loss": 9.990365651901811e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "language.decoder.es",
+            "validation_loss": 7.09268861101009e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "language.decoder.es",
+            "validation_loss": 5.350352148525417e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "language.decoder.es",
+            "validation_loss": 4.138212534599006e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "language.decoder.es",
+            "validation_loss": 3.2977655791910365e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "language.decoder.es",
+            "validation_loss": 2.693035094125662e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "language.decoder.es",
+            "validation_loss": 2.2284477381617762e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "language.decoder.es",
+            "validation_loss": 1.8685595932765864e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "language.decoder.es",
+            "validation_loss": 1.581219294166658e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "language.decoder.es",
+            "validation_loss": 1.3629107343149371e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "language.decoder.es",
+            "validation_loss": 1.177859212475596e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "language.decoder.es",
+            "validation_loss": 1.0251714229525533e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "language.decoder.es",
+            "validation_loss": 9.055182090378366e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "language.decoder.es",
+            "validation_loss": 8.013016667973716e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "language.decoder.es",
+            "validation_loss": 7.1214981289813295e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "language.decoder.es",
+            "validation_loss": 6.329216830636142e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "language.decoder.es",
+            "validation_loss": 5.682069968315773e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "retrieval",
+            "validation_loss": 0.6711989641189575
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "retrieval",
+            "validation_loss": 0.591986894607544
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "retrieval",
+            "validation_loss": 0.46913862228393555
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "retrieval",
+            "validation_loss": 0.38867858052253723
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "retrieval",
+            "validation_loss": 0.35480397939682007
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "retrieval",
+            "validation_loss": 0.34814491868019104
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 600,
+            "stage": "retrieval",
+            "validation_loss": 0.34814491868019104
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.3222351372241974
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.3222351372241974
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.3222351372241974
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "retrieval",
+            "validation_loss": 0.31565433740615845
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1100,
+            "stage": "retrieval",
+            "validation_loss": 0.31565433740615845
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "retrieval",
+            "validation_loss": 0.31409963965415955
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "retrieval",
+            "validation_loss": 0.30515190958976746
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1400,
+            "stage": "retrieval",
+            "validation_loss": 0.30515190958976746
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "retrieval",
+            "validation_loss": 0.2983807325363159
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1600,
+            "stage": "retrieval",
+            "validation_loss": 0.2983807325363159
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1600,
+            "stage": "retrieval",
+            "validation_loss": 0.2983807325363159
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1600,
+            "stage": "retrieval",
+            "validation_loss": 0.2983807325363159
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 1600,
+            "stage": "retrieval",
+            "validation_loss": 0.2983807325363159
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "halting",
+            "validation_loss": 0.37623733282089233
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "halting",
+            "validation_loss": 0.3387170433998108
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "halting",
+            "validation_loss": 0.3290216624736786
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "halting",
+            "validation_loss": 0.3285943269729614
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "halting",
+            "validation_loss": 0.3264584243297577
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 500,
+            "stage": "halting",
+            "validation_loss": 0.3264584243297577
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "halting",
+            "validation_loss": 0.3188883066177368
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "halting",
+            "validation_loss": 0.3142189383506775
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 800,
+            "stage": "halting",
+            "validation_loss": 0.3142189383506775
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "halting",
+            "validation_loss": 0.31170380115509033
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "halting",
+            "validation_loss": 0.30696001648902893
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1100,
+            "stage": "halting",
+            "validation_loss": 0.30696001648902893
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1100,
+            "stage": "halting",
+            "validation_loss": 0.30696001648902893
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1100,
+            "stage": "halting",
+            "validation_loss": 0.30696001648902893
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1100,
+            "stage": "halting",
+            "validation_loss": 0.30696001648902893
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1100,
+            "stage": "halting",
+            "validation_loss": 0.30696001648902893
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "halting",
+            "validation_loss": 0.2997798025608063
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1700,
+            "stage": "halting",
+            "validation_loss": 0.2997798025608063
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1700,
+            "stage": "halting",
+            "validation_loss": 0.2997798025608063
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 1700,
+            "stage": "halting",
+            "validation_loss": 0.2997798025608063
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.9677526354789734
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.7706766128540039
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.6968061923980713
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.6607588529586792
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.625325083732605
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.6083472371101379
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.5724347829818726
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.5424003005027771
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.5216623544692993
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.4641834795475006
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.415292888879776
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.3636690080165863
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.3281068205833435
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.29916736483573914
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.26470285654067993
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.2375684231519699
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.20618979632854462
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.17457035183906555
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.15809355676174164
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.12801724672317505
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.0030030759517103434
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.0010233382927253842
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.0005269634420983493
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.0003238459466956556
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.00021906937763560563
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.00015682887169532478
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.00011855937191285193
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "replacement.decoder",
+            "validation_loss": 9.20744423638098e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "replacement.decoder",
+            "validation_loss": 7.354468834819272e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "replacement.decoder",
+            "validation_loss": 5.9797785070259124e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "replacement.decoder",
+            "validation_loss": 4.9837650294648483e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "replacement.decoder",
+            "validation_loss": 4.193570202914998e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "replacement.decoder",
+            "validation_loss": 3.5810109693557024e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "replacement.decoder",
+            "validation_loss": 3.081698378082365e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "replacement.decoder",
+            "validation_loss": 2.676668736967258e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "replacement.decoder",
+            "validation_loss": 2.3403104933095165e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "replacement.decoder",
+            "validation_loss": 2.0690495148301125e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "replacement.decoder",
+            "validation_loss": 1.8322361938771792e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "replacement.decoder",
+            "validation_loss": 1.6337908164132386e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "replacement.decoder",
+            "validation_loss": 1.4637006643170025e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "replacement.core",
+            "validation_loss": 1.8127566576004028
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "replacement.core",
+            "validation_loss": 1.4116088151931763
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "replacement.core",
+            "validation_loss": 1.2953203916549683
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "replacement.core",
+            "validation_loss": 1.0819991827011108
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "replacement.core",
+            "validation_loss": 0.9394069314002991
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "replacement.core",
+            "validation_loss": 0.9269949197769165
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "replacement.core",
+            "validation_loss": 0.798395037651062
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 700,
+            "stage": "replacement.core",
+            "validation_loss": 0.798395037651062
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "replacement.core",
+            "validation_loss": 0.7076292037963867
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 900,
+            "stage": "replacement.core",
+            "validation_loss": 0.7076292037963867
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 900,
+            "stage": "replacement.core",
+            "validation_loss": 0.7076292037963867
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "replacement.core",
+            "validation_loss": 0.6372331976890564
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1200,
+            "stage": "replacement.core",
+            "validation_loss": 0.6372331976890564
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "replacement.core",
+            "validation_loss": 0.6133759021759033
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1400,
+            "stage": "replacement.core",
+            "validation_loss": 0.6133759021759033
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1400,
+            "stage": "replacement.core",
+            "validation_loss": 0.6133759021759033
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1400,
+            "stage": "replacement.core",
+            "validation_loss": 0.6133759021759033
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1400,
+            "stage": "replacement.core",
+            "validation_loss": 0.6133759021759033
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "replacement.core",
+            "validation_loss": 0.5873305201530457
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 1900,
+            "stage": "replacement.core",
+            "validation_loss": 0.5873305201530457
+          }
+        ]
+      ]
+    },
+    {
+      "checkpoint_id": "f6b3dca805d1765225ed1d266d1e717f93d8e4552b1857704878fa87dcd19c7a",
+      "checkpoint_sha256": "3a1471d92e2f2a2427bbb13c96f07392bbba1e5eed8c87c7f079a01d84255ca2",
+      "counters": {
+        "examples": 704000,
+        "iterations": 1254624,
+        "linguistic_tokens": 2755292,
+        "peak_memory_bytes": 238895104,
+        "reads": 217964,
+        "updates": 22000,
+        "wall_seconds": 5106.026756685042,
+        "writes": 0
+      },
+      "drive_archive": "/content/drive/MyDrive/trashpanda/pr-79/seed-2/boundary-11-00000.tar.gz",
+      "report": "reports/cognition/milestone-1/seed-2-report.json",
+      "report_sha256": "f4c0eb3f0f98e3c4c239c0cccf362407ecfcbaa6f515aa43aadf590e8f0b32fa",
+      "seed": 2,
+      "selection": [
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "anchor",
+            "validation_loss": 0.3109741806983948
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "anchor",
+            "validation_loss": 0.054382819682359695
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "anchor",
+            "validation_loss": 0.026824340224266052
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "anchor",
+            "validation_loss": 0.016527367755770683
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "anchor",
+            "validation_loss": 0.01148943416774273
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "anchor",
+            "validation_loss": 0.008529417216777802
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "anchor",
+            "validation_loss": 0.00664158072322607
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "anchor",
+            "validation_loss": 0.00533996382728219
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "anchor",
+            "validation_loss": 0.004389248322695494
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "anchor",
+            "validation_loss": 0.003663396229967475
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "anchor",
+            "validation_loss": 0.003130437107756734
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "anchor",
+            "validation_loss": 0.002696236362680793
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "anchor",
+            "validation_loss": 0.002348503330722451
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "anchor",
+            "validation_loss": 0.002072107745334506
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "anchor",
+            "validation_loss": 0.001835046918131411
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "anchor",
+            "validation_loss": 0.0016340201254934072
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "anchor",
+            "validation_loss": 0.001465499633923173
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "anchor",
+            "validation_loss": 0.0013205219293013215
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "anchor",
+            "validation_loss": 0.0011958954855799675
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "anchor",
+            "validation_loss": 0.0010864933719858527
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "core",
+            "validation_loss": 1.5976394414901733
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "core",
+            "validation_loss": 1.222505807876587
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "core",
+            "validation_loss": 0.9582949876785278
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "core",
+            "validation_loss": 0.8047440648078918
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "core",
+            "validation_loss": 0.7327316999435425
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "core",
+            "validation_loss": 0.7261880040168762
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "core",
+            "validation_loss": 0.6158692240715027
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 700,
+            "stage": "core",
+            "validation_loss": 0.6158692240715027
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 700,
+            "stage": "core",
+            "validation_loss": 0.6158692240715027
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "core",
+            "validation_loss": 0.6052945852279663
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "core",
+            "validation_loss": 0.5883972644805908
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "core",
+            "validation_loss": 0.5151295065879822
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1200,
+            "stage": "core",
+            "validation_loss": 0.5151295065879822
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "core",
+            "validation_loss": 0.4691561758518219
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1400,
+            "stage": "core",
+            "validation_loss": 0.4691561758518219
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1400,
+            "stage": "core",
+            "validation_loss": 0.4691561758518219
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1400,
+            "stage": "core",
+            "validation_loss": 0.4691561758518219
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1400,
+            "stage": "core",
+            "validation_loss": 0.4691561758518219
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1400,
+            "stage": "core",
+            "validation_loss": 0.4691561758518219
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 1400,
+            "stage": "core",
+            "validation_loss": 0.4691561758518219
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.7818920612335205
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.6709974408149719
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.6182166934013367
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.5748220086097717
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.5525327920913696
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.5230070948600769
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.49058812856674194
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.4055602550506592
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.3651074171066284
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.3400627076625824
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.2968655824661255
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.2388882040977478
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.17745280265808105
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.13355745375156403
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.09055060893297195
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.06745406985282898
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.05384771153330803
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.042200591415166855
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.038475923240184784
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "language.encoder.en",
+            "validation_loss": 0.03140030801296234
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "language.decoder.en",
+            "validation_loss": 0.0005687348893843591
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "language.decoder.en",
+            "validation_loss": 0.00025745239690877497
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "language.decoder.en",
+            "validation_loss": 0.00014779536286368966
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "language.decoder.en",
+            "validation_loss": 9.664620301919058e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "language.decoder.en",
+            "validation_loss": 6.780695548513904e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "language.decoder.en",
+            "validation_loss": 5.060815965407528e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "language.decoder.en",
+            "validation_loss": 3.9180762541946024e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "language.decoder.en",
+            "validation_loss": 3.141947672702372e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "language.decoder.en",
+            "validation_loss": 2.5361110601807013e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "language.decoder.en",
+            "validation_loss": 2.1054189346614294e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.7601909348741174e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.5000125131336972e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.292371962335892e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "language.decoder.en",
+            "validation_loss": 1.11904691948439e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "language.decoder.en",
+            "validation_loss": 9.778917956282385e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "language.decoder.en",
+            "validation_loss": 8.566439646529034e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "language.decoder.en",
+            "validation_loss": 7.545133030362194e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "language.decoder.en",
+            "validation_loss": 6.749127351213247e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "language.decoder.en",
+            "validation_loss": 6.049976036592852e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "language.decoder.en",
+            "validation_loss": 5.387330929806922e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.7730969190597534
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.6747583746910095
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.6314723491668701
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.5703980922698975
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.5626498460769653
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.5149366855621338
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.4715123772621155
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.43060553073883057
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.3855879604816437
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.3501257300376892
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.3161763548851013
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.2717774212360382
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.23123995959758759
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.2037450671195984
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.15692567825317383
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.11479780822992325
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.09051364660263062
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.07107911258935928
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.05259140953421593
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "language.encoder.es",
+            "validation_loss": 0.03313543647527695
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "language.decoder.es",
+            "validation_loss": 0.00048950215568766
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "language.decoder.es",
+            "validation_loss": 0.00023686335771344602
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "language.decoder.es",
+            "validation_loss": 0.00014422344975173473
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "language.decoder.es",
+            "validation_loss": 9.660072100814432e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "language.decoder.es",
+            "validation_loss": 6.88203945173882e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "language.decoder.es",
+            "validation_loss": 5.082820280222222e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "language.decoder.es",
+            "validation_loss": 3.9001955883577466e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "language.decoder.es",
+            "validation_loss": 3.09429487970192e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "language.decoder.es",
+            "validation_loss": 2.5020464818226174e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "language.decoder.es",
+            "validation_loss": 2.063412466668524e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "language.decoder.es",
+            "validation_loss": 1.7316993762506172e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "language.decoder.es",
+            "validation_loss": 1.4691667274746578e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "language.decoder.es",
+            "validation_loss": 1.2618990695045795e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "language.decoder.es",
+            "validation_loss": 1.095845436793752e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "language.decoder.es",
+            "validation_loss": 9.601889360055793e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "language.decoder.es",
+            "validation_loss": 8.447375876130536e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "language.decoder.es",
+            "validation_loss": 7.4412705544091295e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "language.decoder.es",
+            "validation_loss": 6.624702109547798e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "language.decoder.es",
+            "validation_loss": 5.944772510702023e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "language.decoder.es",
+            "validation_loss": 5.342178610590054e-06
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "retrieval",
+            "validation_loss": 0.6628735065460205
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "retrieval",
+            "validation_loss": 0.48793551325798035
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "retrieval",
+            "validation_loss": 0.384418249130249
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "retrieval",
+            "validation_loss": 0.34620100259780884
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "retrieval",
+            "validation_loss": 0.3407624065876007
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "retrieval",
+            "validation_loss": 0.3325561583042145
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 600,
+            "stage": "retrieval",
+            "validation_loss": 0.3325561583042145
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.31579044461250305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.31579044461250305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.31579044461250305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.31579044461250305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.31579044461250305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.31579044461250305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.31579044461250305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.31579044461250305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.31579044461250305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.31579044461250305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.31579044461250305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.31579044461250305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 800,
+            "stage": "retrieval",
+            "validation_loss": 0.31579044461250305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "halting",
+            "validation_loss": 0.3996591567993164
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 100,
+            "stage": "halting",
+            "validation_loss": 0.3996591567993164
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "halting",
+            "validation_loss": 0.38565170764923096
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "halting",
+            "validation_loss": 0.3773169219493866
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "halting",
+            "validation_loss": 0.3621610999107361
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 500,
+            "stage": "halting",
+            "validation_loss": 0.3621610999107361
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "halting",
+            "validation_loss": 0.3608815670013428
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 700,
+            "stage": "halting",
+            "validation_loss": 0.3608815670013428
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 700,
+            "stage": "halting",
+            "validation_loss": 0.3608815670013428
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 700,
+            "stage": "halting",
+            "validation_loss": 0.3608815670013428
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 700,
+            "stage": "halting",
+            "validation_loss": 0.3608815670013428
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 700,
+            "stage": "halting",
+            "validation_loss": 0.3608815670013428
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "halting",
+            "validation_loss": 0.35389748215675354
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "halting",
+            "validation_loss": 0.34606945514678955
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1400,
+            "stage": "halting",
+            "validation_loss": 0.34606945514678955
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1400,
+            "stage": "halting",
+            "validation_loss": 0.34606945514678955
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1400,
+            "stage": "halting",
+            "validation_loss": 0.34606945514678955
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "halting",
+            "validation_loss": 0.3414725065231323
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1800,
+            "stage": "halting",
+            "validation_loss": 0.3414725065231323
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 1800,
+            "stage": "halting",
+            "validation_loss": 0.3414725065231323
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.9984129071235657
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.7904437780380249
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.7179377675056458
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.6726830005645752
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.6437323093414307
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.614371657371521
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.5919517874717712
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.5549379587173462
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.5332920551300049
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.48557403683662415
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.4438329339027405
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.41812169551849365
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.39304104447364807
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.35241809487342834
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.3075685501098633
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.26376891136169434
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.22191447019577026
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.2000579833984375
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.17648562788963318
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "replacement.encoder",
+            "validation_loss": 0.156171053647995
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.003235244657844305
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.0010317247360944748
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.0005207826616242528
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.00031327581382356584
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.00020810843852814287
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.00014711460971739143
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 700,
+            "stage": "replacement.decoder",
+            "validation_loss": 0.00010998664220096543
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "replacement.decoder",
+            "validation_loss": 8.523367432644591e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "replacement.decoder",
+            "validation_loss": 6.792489148210734e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "replacement.decoder",
+            "validation_loss": 5.5320284445770085e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1100,
+            "stage": "replacement.decoder",
+            "validation_loss": 4.603365232469514e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "replacement.decoder",
+            "validation_loss": 3.883923636749387e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "replacement.decoder",
+            "validation_loss": 3.29922440869268e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "replacement.decoder",
+            "validation_loss": 2.84121124423109e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1500,
+            "stage": "replacement.decoder",
+            "validation_loss": 2.470613799232524e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1600,
+            "stage": "replacement.decoder",
+            "validation_loss": 2.1629666662192903e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1700,
+            "stage": "replacement.decoder",
+            "validation_loss": 1.9077968318015337e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1800,
+            "stage": "replacement.decoder",
+            "validation_loss": 1.6838272131280974e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "replacement.decoder",
+            "validation_loss": 1.4993729564594105e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 2000,
+            "stage": "replacement.decoder",
+            "validation_loss": 1.3419474271358922e-05
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 100,
+            "selected_update": 100,
+            "stage": "replacement.core",
+            "validation_loss": 1.7706092596054077
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 200,
+            "selected_update": 200,
+            "stage": "replacement.core",
+            "validation_loss": 1.329316258430481
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 300,
+            "selected_update": 300,
+            "stage": "replacement.core",
+            "validation_loss": 1.0812362432479858
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 400,
+            "selected_update": 400,
+            "stage": "replacement.core",
+            "validation_loss": 0.9793328642845154
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 500,
+            "selected_update": 500,
+            "stage": "replacement.core",
+            "validation_loss": 0.8815376162528992
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 600,
+            "selected_update": 600,
+            "stage": "replacement.core",
+            "validation_loss": 0.8153289556503296
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 700,
+            "selected_update": 600,
+            "stage": "replacement.core",
+            "validation_loss": 0.8153289556503296
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 800,
+            "selected_update": 800,
+            "stage": "replacement.core",
+            "validation_loss": 0.7940340042114258
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 900,
+            "selected_update": 900,
+            "stage": "replacement.core",
+            "validation_loss": 0.7003735303878784
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1000,
+            "selected_update": 1000,
+            "stage": "replacement.core",
+            "validation_loss": 0.6843708753585815
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1100,
+            "selected_update": 1000,
+            "stage": "replacement.core",
+            "validation_loss": 0.6843708753585815
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1200,
+            "selected_update": 1200,
+            "stage": "replacement.core",
+            "validation_loss": 0.6447824239730835
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1300,
+            "selected_update": 1300,
+            "stage": "replacement.core",
+            "validation_loss": 0.6060901284217834
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1400,
+            "selected_update": 1400,
+            "stage": "replacement.core",
+            "validation_loss": 0.5659986138343811
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1500,
+            "selected_update": 1400,
+            "stage": "replacement.core",
+            "validation_loss": 0.5659986138343811
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1600,
+            "selected_update": 1400,
+            "stage": "replacement.core",
+            "validation_loss": 0.5659986138343811
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1700,
+            "selected_update": 1400,
+            "stage": "replacement.core",
+            "validation_loss": 0.5659986138343811
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1800,
+            "selected_update": 1400,
+            "stage": "replacement.core",
+            "validation_loss": 0.5659986138343811
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 1900,
+            "selected_update": 1900,
+            "stage": "replacement.core",
+            "validation_loss": 0.5408475995063782
+          }
+        ],
+        [
+          {
+            "checkpoint_update": 2000,
+            "selected_update": 1900,
+            "stage": "replacement.core",
+            "validation_loss": 0.5408475995063782
+          }
+        ]
+      ]
+    }
+  ],
+  "schema": "trashpanda.cognition.milestone-evidence.v1",
+  "scope": "functioning modular prototype and initial three-seed evidence",
+  "total_evaluation_seconds": 1285.0618847139995,
+  "total_training_step_seconds": 15296.949198714916,
+  "uncertainty": "not yet aggregated across seeds/world groups"
+}
