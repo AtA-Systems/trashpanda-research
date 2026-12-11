@@ -178,9 +178,19 @@ def run_command(argv, timeout=1500):
     return result.stdout
 
 
-def session_active(session):
-    result = subprocess.run(['colab', 'status', '-s', session], text=True, capture_output=True, timeout=60)
-    return result.returncode == 0 and session in result.stdout
+def session_active(session, *, attempts=3):
+    """Query ownership without treating a transient API timeout as VM loss."""
+    last = None
+    for attempt in range(attempts):
+        try:
+            result = subprocess.run(['colab', 'status', '-s', session], text=True,
+                                    capture_output=True, timeout=60)
+            return result.returncode == 0 and session in result.stdout
+        except subprocess.TimeoutExpired as exc:
+            last = exc
+            if attempt + 1 < attempts:
+                time.sleep(2 ** attempt)
+    raise RuntimeError(f'Colab status timed out {attempts} times for {session}') from last
 
 
 def recovery_archive(state, destination):
