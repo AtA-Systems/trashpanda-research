@@ -2,6 +2,12 @@
 
 The research comparison is **in progress**, not a completed result.
 
+**2026-12-12 recovery update:** all six training trajectories are complete and
+verified on Drive. Evaluation is incomplete: one report was recovered, and a
+subsequent run exposed an oversized-FLOPs JSON serialization failure. See
+[evaluation recovery](evaluation-recovery.md) for verified evidence and the
+exact-number serialization repair. The launch details below are historical.
+
 - Frozen initial plan: [`../comparison-plan.json`](../comparison-plan.json).
 - Active amendment: [`../comparison-plan-v2.json`](../comparison-plan-v2.json),
   SHA-256 `2f046021bb7d0cb16548536aa1999bafa89ee2b83b68cab125c29187acb30e5c`.
