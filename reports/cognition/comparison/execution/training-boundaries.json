@@ -1,0 +1,72 @@
+{
+  "checked_at": 1797088928.9262598,
+  "complete_manifest": false,
+  "boundaries": [
+    {
+      "name": "seed-0-no-retrieval",
+      "archive": "/content/drive/MyDrive/trashpanda/pr-79-comparisons/study-v2/seed-0-no-retrieval/boundary-00043800.tar.gz",
+      "complete": true,
+      "publication_seconds": 291.49431629500396,
+      "sha256": "75da570acf4cbb3a2e42e416170db8e4c13ca0e240fa31f1e90f42f43f59d7ad",
+      "updates": 43800,
+      "bytes": 93853636,
+      "state_sha256": "f0a89a969e084a037390a689a0512a1bd93641b3d7ac8aa0c752600d221a0591"
+    },
+    {
+      "name": "seed-0-retrieval",
+      "archive": "/content/drive/MyDrive/trashpanda/pr-79-comparisons/study-v2/seed-0-retrieval/boundary-00043200.tar.gz",
+      "complete": true,
+      "publication_seconds": 294.5530472010014,
+      "sha256": "64926313b7696bf0b0d9d00afc5ebf55f37bd73c6f299836b37aba1453a8150d",
+      "updates": 43200,
+      "bytes": 94141002,
+      "state_sha256": "5814127a086e94e3acff31cedcf31925232943602ce40f90c22d6a57fa264186"
+    },
+    {
+      "name": "seed-1-no-retrieval",
+      "archive": "/content/drive/MyDrive/trashpanda/pr-79-comparisons/study-v2/seed-1-no-retrieval/boundary-00044000.tar.gz",
+      "complete": true,
+      "publication_seconds": 292.4684066350128,
+      "sha256": "193cde3048bb324658a6ae9aa0d87d7cf64aa85033f9cd5634e3cf14ebf580a7",
+      "updates": 44000,
+      "bytes": 93897984,
+      "state_sha256": "744b3f022c7308a8744d942e11552eb6b0333fd34f32ac584377470b196d092e"
+    },
+    {
+      "name": "seed-1-retrieval",
+      "archive": "/content/drive/MyDrive/trashpanda/pr-79-comparisons/study-v2/seed-1-retrieval/boundary-00044100.tar.gz",
+      "complete": true,
+      "publication_seconds": 299.12816284101064,
+      "sha256": "6f6bc51e0b97aaf50cc9628696b11425da3407ea729c67922e6d41c3e7b73645",
+      "updates": 44100,
+      "bytes": 94061012,
+      "state_sha256": "6e838764a9b7fa0a7c0c1e6c4280b6d86b8b707473095be31c5d05ce8e34847c"
+    },
+    {
+      "name": "seed-2-no-retrieval",
+      "archive": "/content/drive/MyDrive/trashpanda/pr-79-comparisons/study-v2/seed-2-no-retrieval/boundary-00044100.tar.gz",
+      "complete": true,
+      "publication_seconds": 309.7497335369844,
+      "sha256": "664b295e895157e459a64f69448f116c7aac3d7b610be52dc39ce1403e944421",
+      "updates": 44100,
+      "bytes": 93927449,
+      "state_sha256": "f36589e21c415a9b0399201424ad4554bb5c905f8b37ef92a6da5c1cb2758edd"
+    },
+    {
+      "name": "seed-2-retrieval",
+      "archive": "/content/drive/MyDrive/trashpanda/pr-79-comparisons/study-v2/seed-2-retrieval/boundary-00044000.tar.gz",
+      "complete": true,
+      "publication_seconds": 300.1151003930063,
+      "sha256": "9c071ab806f38ed39a4bc7f9efb3c6fd08c22b6289aa048b2a9512cd4ac091c5",
+      "updates": 44000,
+      "bytes": 94021662,
+      "state_sha256": "5989bb81a1c982e6194927292437dac5a96fb8f5680b2cc721090ee1fb6503d4"
+    }
+  ],
+  "reports": [
+    {
+      "name": "seed-0-True-parameter.json",
+      "sha256": "49bad19da3783869be7fef34ad39176705175011824549e4ac260f1657f0b927"
+    }
+  ]
+}

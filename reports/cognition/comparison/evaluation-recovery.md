@@ -1,5 +1,9 @@
 # Evaluation recovery: exact FLOPs serialization
 
+**Resolved:** the repaired GPU run completed all 15 reports and exited0; collection
+and hashes were verified before release. See [completed results](RESULTS.md).
+The account below preserves the state and diagnosis at the time of repair.
+
 ## Verified state (2026-12-12)
 
 All six training trajectories completed. An inspection-only CPU session verified

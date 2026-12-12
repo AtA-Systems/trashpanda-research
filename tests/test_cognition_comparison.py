@@ -53,9 +53,12 @@ def test_world_grouped_and_seed_uncertainty_are_distinct_reproducible():
         comparison.uncertainty(rows[:4])
 
 
-def test_complete_comparison_honors_pairing_and_failed_historical_gates():
+def test_complete_comparison_honors_pairing_and_failed_historical_gates(tmp_path):
     modular, baselines, measurements = fixtures()
     report = comparison.aggregate(modular, baselines, measurements)
+    # Exercise the CLI's strict output writer, not just the in-memory metrics.
+    artifacts.write_json(tmp_path / 'comparison.json', report)
+    assert set(report['modular']['en-en:8']['seed_values']) == {'0', '1', '2'}
     assert report['historical_gates']['task'] is False
     assert report['historical_gates']['memory'] is False
     assert report['modular_interventions']['adaptive_iteration_reduction']['seed_mean'] == .5

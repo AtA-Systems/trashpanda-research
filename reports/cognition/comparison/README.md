@@ -1,12 +1,15 @@
 # Comparison execution evidence
 
-The research comparison is **in progress**, not a completed result.
+The three-seed research comparison is **complete**. Read the
+[comparative results and limitations](RESULTS.md),
+[machine-readable aggregate](aggregate/report.json), and
+[verified completion manifest](execution/complete.json).
 
-**2026-12-12 recovery update:** all six training trajectories are complete and
-verified on Drive. Evaluation is incomplete: one report was recovered, and a
-subsequent run exposed an oversized-FLOPs JSON serialization failure. See
-[evaluation recovery](evaluation-recovery.md) for verified evidence and the
-exact-number serialization repair. The launch details below are historical.
+All six trajectories, 12 baseline reports and 3 modular cost reports completed;
+GPU release was verified. Evaluation and aggregation needed JSON-only repairs,
+not retraining or methodological changes. The modular model did not outperform
+the retrieval-enabled causal LM on this benchmark. The launch details below and
+[evaluation recovery notes](evaluation-recovery.md) are historical.
 
 - Frozen initial plan: [`../comparison-plan.json`](../comparison-plan.json).
 - Active amendment: [`../comparison-plan-v2.json`](../comparison-plan-v2.json),

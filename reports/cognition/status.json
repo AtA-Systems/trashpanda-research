@@ -1,7 +1,11 @@
 {
   "schema": "trashpanda.cognition.research-status.v1",
   "issue": 77,
-  "status": "milestone_1_evidence_available",
+  "status": "comparative_evidence_complete",
+  "comparison_report": "reports/cognition/comparison/aggregate/report.json",
+  "comparison_summary": "reports/cognition/comparison/RESULTS.md",
+  "comparison_completion": "reports/cognition/comparison/execution/complete.json",
+  "main_readiness": "separate_review_required",
   "protocol": "docs/experiments/latent-core-protocol.md",
   "research_runs": [
     {
@@ -29,16 +33,13 @@
       "drive_archive": "/content/drive/MyDrive/trashpanda/pr-79/seed-2/boundary-11-00000.tar.gz"
     }
   ],
-  "missing_evidence": [
-    "Parameter-matched and wall-clock-matched causal-LM baselines",
-    "Training FLOPs accounting and aggregated uncertainty"
-  ],
+  "missing_evidence": [],
   "gates": {
-    "task": null,
-    "swap": null,
-    "memory": null,
-    "adaptive": null,
-    "causal_use": null
+    "task": false,
+    "swap": false,
+    "memory": false,
+    "adaptive": false,
+    "causal_use": true
   },
   "smoke_report": "reports/cognition/tiny-smoke.json",
   "frozen_seed_plan": "reports/cognition/research-plan.json",

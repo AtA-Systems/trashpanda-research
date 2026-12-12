@@ -1,0 +1,1 @@
+{"pid": 8363, "started": 1797097800.8214352, "deadline": 1797103231.0, "source_commit": "f41c4f693963c9da1c1afbafb27983ab080ca980", "mode": "evaluation_only", "serialization": "exact_binary64_for_oversized_training_flops"}

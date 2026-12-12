@@ -1,0 +1,16 @@
+{
+  "session": "tp77-evaluation",
+  "endpoint": "gpu-t4-s-usw1b1-v1fe4mkospn0",
+  "purpose": "evaluation only; training prohibited",
+  "deadline_utc": "2026-12-12T19:20:31Z",
+  "release_task": "task-q58o3s",
+  "status": "released_after_verified_completion",
+  "worker_pid": 8363,
+  "started": 1797097800.8214352,
+  "source_commit": "f41c4f693963c9da1c1afbafb27983ab080ca980",
+  "regression": "286 passed, 2 hardware skips",
+  "released": 1797100038.0080786,
+  "active_assignments_after_release": 0,
+  "usage_rate_after_release": 0,
+  "balance_after_release": 869.47
+}
