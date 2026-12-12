@@ -1,0 +1,63 @@
+REUSED_VERIFIED_REPORT seed-0-True-parameter.json
+RESTORED_COMPLETE seed-0-retrieval 43200
+RESTORED_COMPLETE seed-0-no-retrieval 43800
+RESTORED_COMPLETE seed-1-retrieval 44100
+RESTORED_COMPLETE seed-1-no-retrieval 44000
+RESTORED_COMPLETE seed-2-retrieval 44000
+RESTORED_COMPLETE seed-2-no-retrieval 44100
+Loading weights:   0%|          | 0/56 [00:00<?, ?it/s]Loading weights: 100%|██████████| 56/56 [00:00<00:00, 7527.76it/s]
+REPORT /content/tp77-comparisons/study-v2/reports/seed-0-True-wall.json
+Loading weights:   0%|          | 0/56 [00:00<?, ?it/s]Loading weights: 100%|██████████| 56/56 [00:00<00:00, 4172.25it/s]
+REPORT /content/tp77-comparisons/study-v2/reports/seed-0-False-parameter.json
+Loading weights:   0%|          | 0/56 [00:00<?, ?it/s]Loading weights: 100%|██████████| 56/56 [00:00<00:00, 4275.15it/s]
+REPORT /content/tp77-comparisons/study-v2/reports/seed-0-False-wall.json
+Loading weights:   0%|          | 0/56 [00:00<?, ?it/s]Loading weights: 100%|██████████| 56/56 [00:00<00:00, 4421.96it/s]
+REPORT /content/tp77-comparisons/study-v2/reports/seed-1-True-parameter.json
+Loading weights:   0%|          | 0/56 [00:00<?, ?it/s]Loading weights: 100%|██████████| 56/56 [00:00<00:00, 4011.22it/s]
+REPORT /content/tp77-comparisons/study-v2/reports/seed-1-True-wall.json
+Loading weights:   0%|          | 0/56 [00:00<?, ?it/s]Loading weights: 100%|██████████| 56/56 [00:00<00:00, 4368.25it/s]
+REPORT /content/tp77-comparisons/study-v2/reports/seed-1-False-parameter.json
+Loading weights:   0%|          | 0/56 [00:00<?, ?it/s]Loading weights: 100%|██████████| 56/56 [00:00<00:00, 4283.10it/s]
+REPORT /content/tp77-comparisons/study-v2/reports/seed-1-False-wall.json
+Loading weights:   0%|          | 0/56 [00:00<?, ?it/s]Loading weights: 100%|██████████| 56/56 [00:00<00:00, 6300.29it/s]
+REPORT /content/tp77-comparisons/study-v2/reports/seed-2-True-parameter.json
+Loading weights:   0%|          | 0/56 [00:00<?, ?it/s]Loading weights: 100%|██████████| 56/56 [00:00<00:00, 17794.02it/s]
+REPORT /content/tp77-comparisons/study-v2/reports/seed-2-True-wall.json
+Loading weights:   0%|          | 0/56 [00:00<?, ?it/s]Loading weights: 100%|██████████| 56/56 [00:00<00:00, 4477.34it/s]
+REPORT /content/tp77-comparisons/study-v2/reports/seed-2-False-parameter.json
+Loading weights:   0%|          | 0/56 [00:00<?, ?it/s]Loading weights: 100%|██████████| 56/56 [00:00<00:00, 16661.77it/s]
+REPORT /content/tp77-comparisons/study-v2/reports/seed-2-False-wall.json
+FLOPS stage=anchor training=946667520000
+FLOPS stage=core training=108764110848000
+FLOPS stage=language.encoder.en training=11047409152000
+FLOPS stage=language.decoder.en training=3065708544000
+FLOPS stage=language.encoder.es training=10852145664000
+FLOPS stage=language.decoder.es training=3065708544000
+FLOPS stage=retrieval training=75715710976000
+FLOPS stage=halting training=77480742912000
+FLOPS stage=replacement.encoder training=4511256448000
+FLOPS stage=replacement.decoder training=1149370368000
+FLOPS stage=replacement.core training=41073324032000
+FLOPS stage=anchor training=946667520000
+FLOPS stage=core training=107882418176000
+FLOPS stage=language.encoder.en training=11111265280000
+FLOPS stage=language.decoder.en training=3065708544000
+FLOPS stage=language.encoder.es training=11111494656000
+FLOPS stage=language.decoder.es training=3065708544000
+FLOPS stage=retrieval training=76946358272000
+FLOPS stage=halting training=77440929792000
+FLOPS stage=replacement.encoder training=4568970368000
+FLOPS stage=replacement.decoder training=1149370368000
+FLOPS stage=replacement.core training=41376821248000
+FLOPS stage=anchor training=946667520000
+FLOPS stage=core training=81918058496000
+FLOPS stage=language.encoder.en training=10963771136000
+FLOPS stage=language.decoder.en training=3065708544000
+FLOPS stage=language.encoder.es training=11018841088000
+FLOPS stage=language.decoder.es training=3065708544000
+FLOPS stage=retrieval training=86650716160000
+FLOPS stage=halting training=77459177472000
+FLOPS stage=replacement.encoder training=4521675776000
+FLOPS stage=replacement.decoder training=1149370368000
+FLOPS stage=replacement.core training=37989691392000
+COMPLETE reports verified on Drive
