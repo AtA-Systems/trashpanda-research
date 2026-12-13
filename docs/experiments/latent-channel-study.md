@@ -1,6 +1,9 @@
 # Memory-free, single-boundary communication study
 
-Status: **design draft; not frozen and no research runs started**.
+Status: **superseded, unexecuted design draft**. The user clarified that
+interchangeability and its measured deltas—not communication-format advantage—are
+the goal. The active study is [interchangeable bits](interchangeable-bits.md).
+No GPU research runs were performed under this draft.
 
 ## Authorization and resource ceiling
 

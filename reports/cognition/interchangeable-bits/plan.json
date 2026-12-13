@@ -1,0 +1,196 @@
+{
+  "budget_seconds": 14400,
+  "components": [
+    {
+      "basis": "shared",
+      "id": "E0",
+      "role": "encoder",
+      "seed": 0,
+      "width": 64
+    },
+    {
+      "basis": "shared",
+      "id": "E1",
+      "role": "encoder",
+      "seed": 1,
+      "width": 32
+    },
+    {
+      "basis": "shared",
+      "id": "E2",
+      "role": "encoder",
+      "seed": 2,
+      "width": 48
+    },
+    {
+      "basis": "shared",
+      "id": "E3",
+      "role": "encoder",
+      "seed": 3,
+      "width": 80
+    },
+    {
+      "basis": "shared",
+      "id": "E4",
+      "role": "encoder",
+      "seed": 4,
+      "width": 96
+    },
+    {
+      "basis": "private",
+      "id": "Eprivate",
+      "role": "encoder",
+      "seed": 900,
+      "width": 64
+    },
+    {
+      "basis": "shared",
+      "id": "D0",
+      "role": "decoder",
+      "seed": 100,
+      "width": 64
+    },
+    {
+      "basis": "shared",
+      "id": "D1",
+      "role": "decoder",
+      "seed": 101,
+      "width": 32
+    },
+    {
+      "basis": "shared",
+      "id": "D2",
+      "role": "decoder",
+      "seed": 102,
+      "width": 48
+    },
+    {
+      "basis": "shared",
+      "id": "D3",
+      "role": "decoder",
+      "seed": 103,
+      "width": 80
+    },
+    {
+      "basis": "shared",
+      "id": "D4",
+      "role": "decoder",
+      "seed": 104,
+      "width": 96
+    },
+    {
+      "basis": "private",
+      "id": "Dprivate",
+      "role": "decoder",
+      "seed": 1000,
+      "width": 64
+    }
+  ],
+  "data_hashes": {
+    "D0/train": "d58c4f065669fea54ef4226090da755b1a6878444c48a4ccf9fc7103809a9779",
+    "D0/validation": "ed6561697a0ac31e320142b084e284a293937502346fb02357902fb58a17d301",
+    "D1/train": "3641fe4621844bd71afe80c7638eb73091d17af7dded198ed73e04d51331e262",
+    "D1/validation": "d7a329269f9c07d34e41e0eefbb509212227cad940aaed14584464b20a4fc7e8",
+    "D2/train": "370e0ead3c3dc8999f37fe1dbb85431121dee062d8a527aef45383efad2a12bd",
+    "D2/validation": "e06473526ff1a3ab203db0f26dfe725e7856e62737b151b33d195a1f62c42c5c",
+    "D3/train": "261e2e052f6c1bdc9663913f673412db2ca771afcf41fbb8eb3077ce5157a0a6",
+    "D3/validation": "310e6029677460845f42495fef5e1324ba2e8444ed83b06ad598e341e6d87c88",
+    "D4/train": "b19f02d1cacf638711fcef8880968f821fc5c77184c45ed0106a16923a4405fc",
+    "D4/validation": "5a1d3fed64687155725dbf4ccd36d949cd81c94b8331973629fb59f160d2d795",
+    "Dprivate/train": "0af9e5419fcc4da7efcf2df4d216a23a9b895e252a34bca872e9f33f3fbba12b",
+    "Dprivate/validation": "ed10c96721c944b586f31a4c62b68d35d9d6655f3a5c4bc1ced214b2b5f0a720",
+    "E0/train": "dcfe28162c3d786e76fb77f94c592a0d3d3a5c742a3be2bc8c1a1368ca99e3d1",
+    "E0/validation": "13cac1f41e59999e3070c87c76d41cd02c58e7dff604cd99aed83905694bed56",
+    "E1/train": "488e1ed3b201d781e2aba9488cd9cae07838960ca6c40481adc338dfa441e30c",
+    "E1/validation": "52ca35362460c7a28b89c749f305433ddeb9aa5b4c8b035329ea6393c8970da5",
+    "E2/train": "d0803ef8919f5045312ac91a1941723e7a69fb31c825d1def00195ff8291c7fc",
+    "E2/validation": "d6866c0e241ac250d54a8cb97d0c96da2456c46a3e061e9ea182cc87ca7892fe",
+    "E3/train": "e1b96dc39fb95cc2416c4b01e80cfe97aad40f25fede1a028ec5dea08731111f",
+    "E3/validation": "75b78d9a357ccd46a3ce8e611def9e2a37374ce40064bda7fe18ac28ae837606",
+    "E4/train": "147d0495f7792f08dd7032f1cc6ca7ab2c832eb1858b98198993d12df2a3c252",
+    "E4/validation": "a658a1a1522fa769d7f486376dc63b5c813edcfcafabcecfac6357978b102ea2",
+    "Eprivate/train": "006058ac254f03e10ff7eaf496b0bdf9d5d62e13e3129c92392b38ca62ac8bcf",
+    "Eprivate/validation": "17930d15dc1309d71c3ccf524085e8d5180626206c879040fca232024fa70c33",
+    "test": "55a1ca0b9eb30cde9ea665fa123b625af0ab8766feec045649c0db3ec8a43e01"
+  },
+  "gpu": "Tesla T4",
+  "noise": {
+    "decoder_training": "sum of 2 integer uniforms [-2,2] divided by64",
+    "sensory": "sum of 4 integer uniforms [-3,3] divided by64"
+  },
+  "primary": "one-component replacement of E0/D0; report deltas, no quality pass threshold",
+  "private_interface": {
+    "anchor_sha256": "b1ae87433efa965795e9924c3af2defb3c1a07ff85648cd0b9e88b6b167c62f5",
+    "dtype": "float32",
+    "schema": "interchangeable-bits.wire.v1",
+    "semantics": "ordered pair of values 0..7",
+    "slots": 2,
+    "width": 16
+  },
+  "reference": "E0/D0",
+  "schema": "interchangeable-bits.plan.v1",
+  "selection": "independent validation loss only; earliest tie; no partner outputs or task-test selection",
+  "shared_interface": {
+    "anchor_sha256": "82a7f8904d7eb03ee8c0151e8e780a3769b25130a6182ac999ed29092e27ed74",
+    "dtype": "float32",
+    "schema": "interchangeable-bits.wire.v1",
+    "semantics": "ordered pair of values 0..7",
+    "slots": 2,
+    "width": 16
+  },
+  "source_files": {
+    "scripts/colab_drive_checkpoint.py": "73a5f15c899b09e65ef29b7dbb82e1ccba0b37aac0900fda647f3d5b47796b75",
+    "scripts/interchangeable_bits.py": "9ba87d2823d03ae652337e89a90db3b91ac5910f6291ed1fa80e547066219661",
+    "scripts/interchangeable_bits_pilot.py": "937da672f2bbb68e98eafcd9eaec4572b7456aa8e1f1b45daab7c694bebfc683",
+    "scripts/interchangeable_bits_summary.py": "66be132fb10123366033f90178e35f0a7a9947d7dafdfde7c3cebac423a9f430",
+    "src/trashpanda/bench/stats.py": "55b696da2c3e925992005266a96474969a555b5d219c783a23a97f2e6ac86b1e",
+    "src/trashpanda/train.py": "83d8150c08891f2856b6fd1aeab4c577d6acc318efb0e19629e72cce11abd996"
+  },
+  "task": {
+    "class_sampling": "balanced",
+    "labels": [
+      "less",
+      "equal",
+      "greater"
+    ],
+    "name": "compare two values",
+    "sensory_codebook_sha256": "670690af5822e68e4b2ef3f548f49c07d348bf5af9411440abb1dedbc5f10c60",
+    "test_scope": "fresh noisy instances; all semantic pairs may occur in training",
+    "values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "test_examples": 4096,
+  "test_seed": 88001,
+  "timing": {
+    "batch": 128,
+    "statistic": "median; same-device forward only",
+    "trials": 7,
+    "warmups": 2
+  },
+  "torch": "2.14.1+cu130",
+  "train_examples": 2048,
+  "training": {
+    "batch": 128,
+    "lr": 0.003,
+    "steps": {
+      "decoder": 1200,
+      "encoder": 800
+    },
+    "validate_every": 100
+  },
+  "uncertainty": {
+    "bootstrap_seed": 0,
+    "draws": 1000,
+    "interpretation": "pointwise descriptive; pairings share trained components",
+    "unit": "whole test instance"
+  },
+  "validation_examples": 512
+}
