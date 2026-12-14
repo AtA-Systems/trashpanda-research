@@ -1,6 +1,6 @@
 # First interchangeable-bits experiment
 
-[Completed v2 results and comparison matrix](../../reports/cognition/interchangeable-bits/RESULTS.md)
+[Completed v2 results and comparison matrix](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-001)
 
 ## Scope and question
 

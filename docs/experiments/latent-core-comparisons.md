@@ -1,7 +1,7 @@
 # M1 comparative study amendment (#77)
 
 **Status: executed and complete.** See the
-[verified comparative results](../../reports/cognition/comparison/RESULTS.md),
+[verified comparative results](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Comparison),
 including negative outcomes, separate uncertainty intervals and compute limitations.
 This is a follow-on comparison, not a change to the completed M1 runs or their
 historical heuristic targets. The frozen design below was not tuned on test results.

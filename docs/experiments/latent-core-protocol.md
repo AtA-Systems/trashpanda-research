@@ -2,7 +2,7 @@
 
 **Status: Research Milestone 1 evidence available; comparative research ongoing.**
 The functioning modular prototype completed three research seeds and their
-intervention evaluations. See the [milestone summary](../../reports/cognition/milestone-1/README.md),
+intervention evaluations. See the [milestone summary](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Results),
 [engineering audit](../implementation/cognition-milestone-1-audit.md), and
 [machine-readable status](../../reports/cognition/status.json).
 Matched causal-LM baselines, cross-seed uncertainty and full FLOPs accounting

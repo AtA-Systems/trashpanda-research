@@ -79,4 +79,4 @@ Replace the analysis command with:
 python -m scripts.reasoning.planning_stats --raw "$out/results.json" --output "$out/summary.json"
 ```
 
-[Results and recorded trajectories](../../reports/cognition/reasoning/planning/RESULTS.md)
+[Results and recorded trajectories](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-010C)

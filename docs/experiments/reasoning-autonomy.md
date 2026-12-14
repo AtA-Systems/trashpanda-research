@@ -77,6 +77,6 @@ and the one-hour deadline. Replace the summary command with:
 python -m scripts.reasoning.autonomy_stats --raw "$out/results.json" --output "$out/summary.json"
 ```
 
-[Results and recorded traces](../../reports/cognition/reasoning/autonomy/RESULTS.md).
+[Results and recorded traces](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-010B).
 The summary also includes a post-hoc `posthoc` section comparing perturbed
 predictions with an independent scalar replay of the perturbed expert rule.

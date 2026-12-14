@@ -1,6 +1,6 @@
 # 10D — Can predicted consequences prevent repeated actions?
 
-The [10C policies](../../reports/cognition/reasoning/planning/RESULTS.md) failed
+The [10C policies](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-010C) failed
 by repeating a swap with period one or two. Freeze all nine trained policies.
 **Primary comparison:** per training arm, count clean failures rescued and new
 failures introduced by two-step learned forecasts versus unchanged reactive
@@ -74,4 +74,4 @@ returned coordinates, checks the digest of each full 10C-format trace list and
 compares reactive trajectories to 10C. `predictor.forecast` stores predicted
 coordinate pairs ordered by x, y, then tool (fastest varying).
 
-[Results and forecast tables](../../reports/cognition/reasoning/lookahead/RESULTS.md)
+[Results and forecast tables](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-010D)

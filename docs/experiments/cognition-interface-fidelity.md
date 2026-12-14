@@ -1,6 +1,6 @@
 # COG-EXP-012 · Language interface fidelity (proposal)
 
-[Question COG-RQ-006](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [Issue #81](https://github.com/AtA-Systems/trashpanda/issues/81) · [M1 evidence](../../reports/cognition/milestone-1/README.md)
+[Question COG-RQ-006](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · [Issue #81](https://github.com/AtA-Systems/trashpanda/issues/81) · [M1 evidence](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Results)
 
 **Status: design for review.** Not a frozen protocol or training authorization.
 This is the opening study for COG-MS-002, not an amendment to the M1 results.

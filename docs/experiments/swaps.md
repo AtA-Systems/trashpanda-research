@@ -75,4 +75,4 @@ identity are distinct. The runner verifies the source and data digests; never
 edit a frozen plan in place. For a new study revision use `python -m scripts.swaps.run
 freeze STUDY --plan NEW_PATH` before any research training.
 
-[Completed reports and primary results](../../reports/cognition/swaps/README.md)
+[Completed reports and primary results](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Component-Studies)

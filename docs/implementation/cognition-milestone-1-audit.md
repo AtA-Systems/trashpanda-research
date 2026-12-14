@@ -3,7 +3,7 @@
 [Milestone board](https://github.com/AtA-Systems/trashpanda/milestone/1) ·
 [PR #79](https://github.com/AtA-Systems/trashpanda/pull/79) ·
 [epic #69](https://github.com/AtA-Systems/trashpanda/issues/69) ·
-[initial research evidence](../../reports/cognition/milestone-1/README.md).
+[initial research evidence](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-001-Results).
 
 ## Completion policy
 

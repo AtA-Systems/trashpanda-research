@@ -145,4 +145,4 @@ done
 python -m scripts.reasoning.stats --raw "$out/results.json" --output "$out/summary.json"
 ```
 
-[Measurements and raw artifacts for all five studies](../../reports/cognition/reasoning/README.md)
+[Measurements and raw artifacts for all five studies](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Reasoning-Studies)
