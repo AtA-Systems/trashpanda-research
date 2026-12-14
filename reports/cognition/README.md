@@ -4,7 +4,11 @@
 
 The Wiki links below explain the findings. Each evidence directory holds raw results, statistics, plans and run metadata. The original comparison report is retained here because its digest is part of the publication manifest.
 
-**COG-MS-001 is complete** (prototype and comparison). The studies below are supplementary research, not evidence of readiness for `main`. [COG-MS-002 starts with a proposed interface study](../../docs/experiments/cognition-interface-fidelity.md).
+**COG-MS-001 is complete** (prototype and comparison). The studies below are supplementary research, not evidence of readiness for `main`. COG-MS-002 opened with an evaluation of the original M1 checkpoints.
+
+## Integrated language proof of concept
+
+- [12 · Language interface fidelity](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012) · [Protocol and execution](../../docs/experiments/cognition-interface-execution.md) · [Evidence and replay](interface-fidelity/)
 
 ## Interchangeable components
 
