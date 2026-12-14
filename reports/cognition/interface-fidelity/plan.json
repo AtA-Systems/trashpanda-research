@@ -1,0 +1,18 @@
+{
+  "environment": {
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "python": "3.13",
+    "torch": "2.14.1+cu130"
+  },
+  "files": {
+    "docs/experiments/cognition-interface-execution.md": "ab76bf0073cf19b6cbac14944cf5577c20aca297b6ac9b5c51034fe0abb596f3",
+    "reports/cognition/interface-fidelity/candidate.json": "140c75b102a7d9e1bd01f52e3d40ee465bd1f3b9319871761fcc8e778cc287b3",
+    "scripts/cognition_colab.py": "15ca29964b7addac3ac646f504bdddf14840f26cccb3892822044f24b573a21c",
+    "scripts/run_fidelity.py": "546b13136999eb547bdd71409c4757f8fdc7140dd196d65dfb1e93d9b913930f"
+  },
+  "release_reserve_seconds": 300,
+  "schema": "cog-exp-012.execution.v1",
+  "session_seconds": 3600,
+  "training_updates": 0
+}

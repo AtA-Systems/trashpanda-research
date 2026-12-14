@@ -51,5 +51,5 @@ project. Use `AtA-Systems/trashpanda#81` rather than a bare issue number here.
 Open research pull requests here, and reusable software changes upstream.
 Pin software revisions per study; don't advance a historical dependency in place.
 Publish new findings and limitations on the Wiki with commit links back to the
-raw evidence. [Experiment 12](docs/experiments/cognition-interface-fidelity.md)
-is a proposal, not authorization to train.
+raw evidence. [Experiment 12](reports/cognition/interface-fidelity) is a completed evaluation
+of the original M1 checkpoints. No training was performed.

@@ -1,0 +1,121 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint_id": "0c3e99346240cbaf364da7a3fd79c9fb9889cc4f7009479fc4647493fcdff6a4",
+      "checkpoint_sha256": "318bf49c66effb77b73ebbd27f936ab450cf0df8199ee50fcfaceeb5043860f1",
+      "seed": 0
+    },
+    {
+      "checkpoint_id": "8b14be9f90a4358da08283a5c4cd7315874ec623bceffb0f57f1946d875abb5f",
+      "checkpoint_sha256": "41dcc7ab086be81c08424c1493c1342d0523ae2b51eb316de3993f852ea5e597",
+      "seed": 1
+    },
+    {
+      "checkpoint_id": "f6b3dca805d1765225ed1d266d1e717f93d8e4552b1857704878fa87dcd19c7a",
+      "checkpoint_sha256": "3a1471d92e2f2a2427bbb13c96f07392bbba1e5eed8c87c7f079a01d84255ca2",
+      "seed": 2
+    }
+  ],
+  "generation_seed": 12001,
+  "inputs": {
+    "docs/experiments/cognition-interface-fidelity.md": "5dcdd82df3ca23a81c3a6218be317446c9fdc079b2bb2d5d89e6b5e52d887f18",
+    "reports/cognition/colab-plan.json": "a868e8fe63f128ab2d1e99c83448a5a362d787e220e245520461608499334f7a",
+    "reports/cognition/milestone-1/summary.json": "bb98cd0bf36cb5c99ef5a03a2f05757a3c1b406b4dfa0252f6c12d5bf49452cb",
+    "scripts/fidelity/controls.py": "b8ec82fcdc5d64e7ec4743b326f2e352f9f95da0436cc738e428ba99b9a28912",
+    "scripts/fidelity/preflight.py": "46aacc752a07f4e09aacd1ac235e7307069d48a8f2e70866f3e2873b64ff0320",
+    "scripts/fidelity/stats.py": "06cf321c3a0979584efbcb1004177f5c5f7c5da2c90e0b8a2b7fd14d60fdcc9c",
+    "scripts/fidelity/study.py": "510511bef02c9b24d79ed010ab2abc8e8ee3c020867d95157d159743e3e0d78f",
+    "scripts/fidelity/worlds.py": "3e3a3e347549dbae6b45d4786cd6b68f2a24809c3f73f1845b33c44ac88eb29a"
+  },
+  "schema": "cog-exp-012.candidate.v1",
+  "splits": {
+    "test": {
+      "counts": {
+        "graph:follow:2:0": 256,
+        "graph:follow:2:1": 256,
+        "graph:follow:3:0": 256,
+        "graph:follow:3:1": 256,
+        "graph:follow:4:0": 256,
+        "graph:follow:4:1": 256,
+        "graph:follow:5:0": 256,
+        "graph:follow:5:1": 256,
+        "graph:follow:6:0": 256,
+        "graph:follow:6:1": 256,
+        "graph:follow:7:0": 256,
+        "graph:follow:7:1": 256,
+        "variables:copy:2:0": 128,
+        "variables:copy:2:1": 128,
+        "variables:copy:3:0": 128,
+        "variables:copy:3:1": 128,
+        "variables:copy:4:0": 128,
+        "variables:copy:4:1": 128,
+        "variables:copy:5:0": 128,
+        "variables:copy:5:1": 128,
+        "variables:copy:6:0": 128,
+        "variables:copy:6:1": 128,
+        "variables:copy:7:0": 128,
+        "variables:copy:7:1": 128,
+        "variables:set:2:0": 128,
+        "variables:set:2:1": 128,
+        "variables:set:3:0": 128,
+        "variables:set:3:1": 128,
+        "variables:set:4:0": 128,
+        "variables:set:4:1": 128,
+        "variables:set:5:0": 128,
+        "variables:set:5:1": 128,
+        "variables:set:6:0": 128,
+        "variables:set:6:1": 128,
+        "variables:set:7:0": 128,
+        "variables:set:7:1": 128
+      },
+      "rows": 6144,
+      "sha256": "a2059e576e53575c7be15cefb85e28cd6ea7d92d5fe61105704fe43c3b0431d7",
+      "worlds": 3072
+    },
+    "validation": {
+      "counts": {
+        "graph:follow:2:0": 32,
+        "graph:follow:2:1": 32,
+        "graph:follow:3:0": 32,
+        "graph:follow:3:1": 32,
+        "graph:follow:4:0": 32,
+        "graph:follow:4:1": 32,
+        "graph:follow:5:0": 32,
+        "graph:follow:5:1": 32,
+        "graph:follow:6:0": 32,
+        "graph:follow:6:1": 32,
+        "graph:follow:7:0": 32,
+        "graph:follow:7:1": 32,
+        "variables:copy:2:0": 16,
+        "variables:copy:2:1": 16,
+        "variables:copy:3:0": 16,
+        "variables:copy:3:1": 16,
+        "variables:copy:4:0": 16,
+        "variables:copy:4:1": 16,
+        "variables:copy:5:0": 16,
+        "variables:copy:5:1": 16,
+        "variables:copy:6:0": 16,
+        "variables:copy:6:1": 16,
+        "variables:copy:7:0": 16,
+        "variables:copy:7:1": 16,
+        "variables:set:2:0": 16,
+        "variables:set:2:1": 16,
+        "variables:set:3:0": 16,
+        "variables:set:3:1": 16,
+        "variables:set:4:0": 16,
+        "variables:set:4:1": 16,
+        "variables:set:5:0": 16,
+        "variables:set:5:1": 16,
+        "variables:set:6:0": 16,
+        "variables:set:6:1": 16,
+        "variables:set:7:0": 16,
+        "variables:set:7:1": 16
+      },
+      "rows": 768,
+      "sha256": "85d3a490c3149baefb97c536bbd88ce914cc2e037328309f39642dfcb439daa7",
+      "worlds": 384
+    }
+  },
+  "status": "review_only",
+  "upstream": "f90a4261c8c8f9723967ab5fec7432af5340a151"
+}

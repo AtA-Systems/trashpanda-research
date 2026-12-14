@@ -1,0 +1,41 @@
+{
+  "schema": "cog-exp-012.execution-receipt.v1",
+  "source": "3e212f49d6a514da051e37ce8cadb2394bd58331",
+  "status": "complete",
+  "exit_code": 0,
+  "training_updates": 0,
+  "hardware": {
+    "gpu": "Tesla T4",
+    "vram_bytes": 15637086208,
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "python": "3.13.18",
+    "safetensors": "0.8.0"
+  },
+  "allocation": {
+    "start_epoch": 1797275075,
+    "release_epoch": 1797275725,
+    "elapsed_seconds": 650,
+    "limit_seconds": 3600,
+    "active_assignments_after_release": 0,
+    "displayed_rate_units_per_hour": 1.32,
+    "displayed_balance_before": 868.65,
+    "displayed_balance_after": 868.49,
+    "displayed_change_units": 0.16,
+    "nominal_units_at_rate": 0.23833,
+    "qualification": "Displayed balance change and rate-based estimate are different. Neither establishes final billing."
+  },
+  "measured_seconds": {
+    "validation": [
+      20.951402769000026,
+      19.25344402600001,
+      19.768772125999988
+    ],
+    "test": [
+      154.97592691200003,
+      154.86704356300004,
+      157.41698826899994
+    ]
+  },
+  "transport_tar_gz_sha256": "991062b11be67d87f59e33fc9d229b44072bcc214a6bc707499b2c12c2a34d5a"
+}
