@@ -1,4 +1,9 @@
+import base64
 from copy import deepcopy
+import hashlib
+import io
+import json
+import sys
 from types import SimpleNamespace
 import time
 
@@ -6,6 +11,8 @@ import pytest
 import torch
 
 from scripts import interchangeable_bits as bits
+from scripts import interchangeable_bits_pilot as pilot
+from scripts import interchangeable_bits_store as store
 
 pytestmark = pytest.mark.unit
 
@@ -112,14 +119,60 @@ def test_swap_evaluation_contracts_and_wire_size():
         assert abs(row['accuracy_delta_pp'] - 100 * (row['beneficial_cases']-row['harmful_cases'])/12) < 1e-12
 
 
+class Controller:
+    def __init__(self, monkeypatch):
+        self.output = io.StringIO()
+        self.objects = {}
+        self.puts = []
+        self.interrupt = None
+        monkeypatch.setattr(sys, 'stdout', self.output)
+        monkeypatch.setattr(sys, 'stdin', self)
+
+    def readline(self):
+        line = self.output.getvalue()
+        self.output.seek(0)
+        self.output.truncate()
+        assert line.startswith('STORE ')
+        req = json.loads(line[6:])
+        assert line == 'STORE ' + json.dumps(req, separators=(',', ':')) + '\n'
+        key = req['component']
+        if req['op'] == 'get':
+            assert set(req) == {'op', 'component'}
+            reply = self.objects.get(key, {'data': None})
+        else:
+            assert req['op'] == 'put'
+            assert set(req) == {'op', 'component', 'generation', 'sha256', 'data'}
+            sha = hashlib.sha256(base64.b64decode(req['data'], validate=True)).hexdigest()
+            assert sha == req['sha256']
+            self.objects[key] = dict(data=req['data'], sha256=sha)
+            self.puts.append((key, req['generation']))
+            if self.puts[-1] == self.interrupt:
+                return ''  # durable write, lost acknowledgement
+            reply = dict(sha256=sha)
+        return json.dumps(dict(ok=True, **reply)) + '\n'
+
+
+@pytest.mark.parametrize('reply', [None, {'ok': False}, {'ok': True}, {'ok': 1, 'data': None},
+                                   {'ok': True, 'data': '!', 'sha256': hashlib.sha256(b'').hexdigest()},
+                                   {'ok': True, 'data': 'YQ==', 'sha256': '0' * 64}])
+def test_storage_fails_closed(monkeypatch, reply):
+    monkeypatch.setattr(sys, 'stdin', io.StringIO(json.dumps(reply)+'\n'))
+    with pytest.raises(ValueError):
+        store.get('E0')
+    monkeypatch.setattr(sys, 'stdin', io.StringIO(json.dumps(reply)+'\n'))
+    with pytest.raises(ValueError):
+        store.put('E0', 2, b'a')
+
+
 def test_end_to_end_publication_and_completed_recovery_do_not_retrain(tmp_path, monkeypatch):
     torch.set_num_threads(1)
     components = bits.specs()
     for i, component in enumerate(components):
         component.update(seed=9700+i, width=8)
     plan = dict(components=components, training=config(), train_examples=16, validation_examples=8,
-                test_examples=12, test_seed=9799, source_files={}, gpu='test-fixture', torch='test-fixture',
-                budget_seconds=14400, data_hashes={})
+                test_examples=12, test_seed=9799, gpu='test-fixture', torch=str(torch.__version__),
+                source_files={p: bits.digest(bits.ROOT / p) for p in bits.SOURCES},
+                schema='interchangeable-bits.plan.v2', budget_seconds=7200, data_hashes={})
     for component in components:
         for split, offset, count in [('train', 10000, 16), ('validation', 20000, 8)]:
             plan['data_hashes'][component['id']+'/'+split] = bits.data_digest(bits.make_data(
@@ -127,21 +180,39 @@ def test_end_to_end_publication_and_completed_recovery_do_not_retrain(tmp_path, 
     plan['data_hashes']['test'] = bits.data_digest(bits.make_data('test', 9799, 12))
     path = tmp_path/'plan.json'
     bits.write(path, plan)
-    # A deliberately synthetic CPU fixture, never used as real CUDA evidence.
-    pilot = dict(status='cuda_drive_resume_verified', plan=bits.identity(plan), research_result=False,
-                 deterministic=True, warn_only=False, gpu='test-fixture', torch='test-fixture',
-                 timing={role: {'elapsed': 1.} for role in ('encoder', 'decoder')})
-    pilot_path = tmp_path/'pilot.json'
-    bits.publish_json(tmp_path/'source-pilot.json', pilot_path, pilot)
-    args = SimpleNamespace(plan=path, plan_sha256=bits.digest(path), pilot=pilot_path, device='cpu',
-                           root=tmp_path/'local', drive=tmp_path/'durable', deadline=time.time()+8000)
-    bits.run(args)
-    result = bits.read(args.root/'results.json')
-    assert bits.read(args.drive/'complete.json')['status'] == 'complete'
-    bits.verify(args.drive/'results.json', bits.digest(args.root/'results.json'))
+    controller = Controller(monkeypatch)
+    args = SimpleNamespace(plan=path, plan_sha256=bits.digest(path), device='cpu',
+                           root=tmp_path/'work', deadline=time.time()+7000)
+    with pytest.raises(ValueError, match='Missing pilot'):
+        bits.run(args)
+    # Exercise both pilot phases on CPU with the same simulated controller.
+    train = bits.train_part
+    with monkeypatch.context() as patch:
+        patch.setattr(torch.cuda, 'get_device_name', lambda index: 'test-fixture')
+        patch.setattr(bits, 'train_part', lambda s, t, v, cfg, device, **kw: train(s, t, v, cfg, 'cpu', **kw))
+        for phase in ('initial', 'resume'):
+            patch.setattr(sys, 'argv', ['pilot', '--phase', phase, '--plan', str(path),
+                                        '--plan-sha256', args.plan_sha256, '--root', str(tmp_path/phase)])
+            pilot.main()
+    assert controller.puts == [(f'pilot-{role}-{part}', 1) for role in ('encoder', 'decoder')
+                               for part in ('full', 'half')] + [('pilot', 1)]
+    controller.interrupt = ('E0', 2)
+    with pytest.raises(EOFError):
+        bits.run(args)
+    controller.interrupt = ('results', 1)
+    with pytest.raises(EOFError):
+        bits.run(args)
+    assert controller.puts[5:-1] == [(s['id'], step) for s in components for step in (2, 4)]
+    assert 'complete' not in controller.objects
+    result = store.get('results')
+    assert len(json.loads(result)['pairs']) == 30
     def forbidden(*args, **kwargs):
         raise AssertionError('Completed recovery attempted to train again')
     monkeypatch.setattr(bits, 'train_part', forbidden)
+    monkeypatch.setattr(bits, 'evaluate', forbidden)
     bits.run(args)
-    assert {k: v['predictions'] for k, v in result['pairs'].items()} == {
-        k: v['predictions'] for k, v in bits.read(args.root/'results.json')['pairs'].items()}
+    bits.run(args)
+    assert controller.puts[-2:] == [('results', 1), ('complete', 1)]
+    assert json.loads(store.get('complete')) == dict(status='complete', plan=bits.identity(plan),
+                                                     results_sha256=hashlib.sha256(result).hexdigest())
+    assert not list(tmp_path.rglob('*.pt'))

@@ -1,0 +1,1 @@
+{"hardware":{"cuda":"13.0","deterministic":true,"gpu":"Tesla T4","python":"3.13.18","torch":"2.14.1+cu130","vram":15637086208,"warn_only":false},"models":["in-symbol","out-symbol","reader"],"plan":"9085a4926831dc2f8dfe9244199b86ce7ba428799d647bcea5f4d65050a56cba","seed":97,"status":"verified","study":"isolation"}

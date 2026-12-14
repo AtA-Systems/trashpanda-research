@@ -1,0 +1,379 @@
+{
+  "plan": "ce084519f3c10bfd83bf4061c58293032224b8914b02510f5de9a527b9557c94",
+  "raw_identity": "54ad6bc97b535c71b597732f218dd9920767b8e4e2ae654e0be19c7fc525cda2",
+  "reference": "modular",
+  "strata": {
+    "all": {
+      "continuous": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 12288,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "joint": {
+        "accuracy_pct": 10.734049479166666,
+        "beneficial_cases": 0,
+        "delta_pp": -89.26595052083333,
+        "errors": 10969,
+        "harmful_cases": 10969,
+        "n": 12288,
+        "paired_ci_pp": [
+          -89.81119791666667,
+          -88.720703125
+        ],
+        "seed_accuracy_pct": [
+          9.716796875,
+          10.4736328125,
+          12.01171875
+        ]
+      },
+      "modular": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 12288,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      }
+    },
+    "hop-1": {
+      "continuous": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2049,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "joint": {
+        "accuracy_pct": 13.177159590043923,
+        "beneficial_cases": 0,
+        "delta_pp": -86.82284040995607,
+        "errors": 1779,
+        "harmful_cases": 1779,
+        "n": 2049,
+        "paired_ci_pp": [
+          -88.33577354807223,
+          -85.30990727183992
+        ],
+        "seed_accuracy_pct": [
+          12.152269399707174,
+          11.273792093704246,
+          16.105417276720353
+        ]
+      },
+      "modular": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2049,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      }
+    },
+    "hop-2": {
+      "continuous": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2049,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "joint": {
+        "accuracy_pct": 9.565641776476332,
+        "beneficial_cases": 0,
+        "delta_pp": -90.43435822352366,
+        "errors": 1853,
+        "harmful_cases": 1853,
+        "n": 2049,
+        "paired_ci_pp": [
+          -91.75207418252806,
+          -89.16544655929722
+        ],
+        "seed_accuracy_pct": [
+          8.052708638360176,
+          9.956076134699854,
+          10.68814055636896
+        ]
+      },
+      "modular": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2049,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      }
+    },
+    "hop-3": {
+      "continuous": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2049,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "joint": {
+        "accuracy_pct": 9.224011713030746,
+        "beneficial_cases": 0,
+        "delta_pp": -90.77598828696925,
+        "errors": 1860,
+        "harmful_cases": 1860,
+        "n": 2049,
+        "paired_ci_pp": [
+          -91.99609565641776,
+          -89.50707662274279
+        ],
+        "seed_accuracy_pct": [
+          7.174231332357247,
+          10.395314787701318,
+          10.102489019033674
+        ]
+      },
+      "modular": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2049,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      }
+    },
+    "hop-4": {
+      "continuous": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2049,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "joint": {
+        "accuracy_pct": 10.004880429477794,
+        "beneficial_cases": 0,
+        "delta_pp": -89.9951195705222,
+        "errors": 1844,
+        "harmful_cases": 1844,
+        "n": 2049,
+        "paired_ci_pp": [
+          -91.26403123474866,
+          -88.62859931673988
+        ],
+        "seed_accuracy_pct": [
+          9.809663250366032,
+          8.63836017569546,
+          11.566617862371888
+        ]
+      },
+      "modular": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2049,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      }
+    },
+    "hop-5": {
+      "continuous": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2046,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "joint": {
+        "accuracy_pct": 10.997067448680353,
+        "beneficial_cases": 0,
+        "delta_pp": -89.00293255131965,
+        "errors": 1821,
+        "harmful_cases": 1821,
+        "n": 2046,
+        "paired_ci_pp": [
+          -90.32258064516128,
+          -87.58553274682306
+        ],
+        "seed_accuracy_pct": [
+          9.970674486803519,
+          11.143695014662757,
+          11.87683284457478
+        ]
+      },
+      "modular": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2046,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      }
+    },
+    "hop-6": {
+      "continuous": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2046,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "joint": {
+        "accuracy_pct": 11.436950146627566,
+        "beneficial_cases": 0,
+        "delta_pp": -88.56304985337243,
+        "errors": 1812,
+        "harmful_cases": 1812,
+        "n": 2046,
+        "paired_ci_pp": [
+          -89.93157380254155,
+          -87.14565004887585
+        ],
+        "seed_accuracy_pct": [
+          11.143695014662757,
+          11.436950146627566,
+          11.730205278592376
+        ]
+      },
+      "modular": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2046,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      }
+    }
+  },
+  "study": "monolith"
+}

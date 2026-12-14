@@ -1,0 +1,340 @@
+{
+  "design": {
+    "controls": "Clean, zero and roll by one at each boundary; clean pairs to core to nearest anchor",
+    "examples": {
+      "test": 4096,
+      "train": 2048,
+      "validation": 512
+    },
+    "interfaces": [
+      "bits shared ordered pair [2,16]",
+      "bits.book(59)[:3] answer [16]"
+    ],
+    "matrix": "All 2x2x2 assemblies; no partner selection or cross-task comparisons",
+    "primary": "Paired accuracy delta E0/C1/D0 minus E0/C0/D0 within replicate",
+    "protocol": "Two independent 64x64 tanh fits per role; own validation loss only, earliest tie",
+    "reference": "E0/C0/D0",
+    "secondary": [
+      "E1/C0/D0",
+      "E0/C0/D1",
+      "C1 minus C0 within each remaining E/D pair"
+    ],
+    "task": "Compare two noisy values 0..7 (less/equal/greater); all pairs allowed in every split",
+    "training": [
+      "slotwise sensory to pair MSE",
+      "jittered pair to answer MSE",
+      "jittered answer to class CE"
+    ]
+  },
+  "gpu": "Tesla T4",
+  "optimizer": "AdamW, no decay, norm clip 1, batch 128",
+  "pilot": "seed 97: 4 versus 2/save/fresh-process/2; rtol=1e-5, atol=1e-6",
+  "reference": "E0/C0/D0",
+  "runs": {
+    "0": {
+      "inputs": {
+        "C0": {
+          "train": "845bbfbf8d4d23c6aa4540a463ca22e59e4acdaf4efac92e21e63a1a38ae9997",
+          "validation": "4991eef5e5ef183aca84da05825803833182e53b1c2ae5b065d257d64631f724"
+        },
+        "C1": {
+          "train": "591f9f91365ebd2b9d899a903e579af9710a6ffb9ea60d5934aa45b87001b59c",
+          "validation": "da3aad9c7ecbd49d63220cbaaa8976fc9f0fa465380bc320f523ab6465397d4f"
+        },
+        "D0": {
+          "train": "31419a5414ae926cdbb63dfc2d43531b4d2007767789a87ce3a4bc99571dfd9c",
+          "validation": "11baa95a64ccdca984b013b0474e275592459c02e3fc9a30eef62753542536eb"
+        },
+        "D1": {
+          "train": "64c0f3ad30c3543cdf3fb31160afd69b68702dbdba53ef8255ca854c63b8539b",
+          "validation": "e285d06870a481fad22c7d627cc3d4f5532d017d7247018af96546b9749c6949"
+        },
+        "E0": {
+          "train": "33d888fdab4cc3e5e5707e8ebef9e88f3e6c2797b2ca2b29509c955c5178ea41",
+          "validation": "72f5aa1f0b6faa7de68f54ecbbfb21288d53014a90e946944dc48051f6d3934d"
+        },
+        "E1": {
+          "train": "ddbd1d19ee0e3f936e30884f7df2769ee6d0747354ba47bf9aeb958592072243",
+          "validation": "2fa79891cbd7d933272a5ea7833addb019b62d9334168969812aec8616214915"
+        }
+      },
+      "specs": [
+        {
+          "id": "E0",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 300000,
+          "steps": 800
+        },
+        {
+          "id": "E1",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 300001,
+          "steps": 800
+        },
+        {
+          "id": "C0",
+          "lr": 0.003,
+          "role": "core",
+          "seed": 300002,
+          "steps": 1200
+        },
+        {
+          "id": "C1",
+          "lr": 0.003,
+          "role": "core",
+          "seed": 300003,
+          "steps": 1200
+        },
+        {
+          "id": "D0",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 300004,
+          "steps": 800
+        },
+        {
+          "id": "D1",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 300005,
+          "steps": 800
+        }
+      ],
+      "test": "1860af609678005275b711fc725a110e67ef7c13f2cf6c35d95054ca8bb3fde1"
+    },
+    "1": {
+      "inputs": {
+        "C0": {
+          "train": "aae77d896a11296e34ed08c9c6dffca6ae1c6a93ea03aef3153d0bba934dad96",
+          "validation": "3fcb49507b19f829cbd323a56db81c867df43173de2ffa1c72fe4d0943866f9a"
+        },
+        "C1": {
+          "train": "d3d2b99e2b54fed013b4aa9cf7ff97691c9a366971a7a6325d9f46db6af4a3d6",
+          "validation": "98ced3f975a0b3bd2ca1840ff53cc937d97ae4a75d7837efebc6824568b16e8d"
+        },
+        "D0": {
+          "train": "21faaa7b302878df3017dff85b79a72b412fbd81fe3ccc1f7046c2519eaf4e34",
+          "validation": "3544927c63740bee0538ec51fb8b5c18344ad4b7103e102371eb0a9f792c04d3"
+        },
+        "D1": {
+          "train": "1446343179e7ef3a6303a9820e94c53d8a496760eeaca43feef0d222fb97406b",
+          "validation": "e9014ea8846f2b95d2f31510f777c458136e03022e0004a007a1327c39500d65"
+        },
+        "E0": {
+          "train": "b98f3ff6324da9b3c162045f5fa9763703a494001d07ad7c85fffc30a80177e1",
+          "validation": "1f5876415cf4dc938ceb3f59880c6fc10bd37b1cf8f9f956b849564b5bc70ddb"
+        },
+        "E1": {
+          "train": "d54c19ffa7981076476449b965fb141e743472aa810d69fafb91acd796102d77",
+          "validation": "b84a1ffd5d168f1a1793462c866ba763a25a0814bf1f6eac36cf955bd2c648b8"
+        }
+      },
+      "specs": [
+        {
+          "id": "E0",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 300100,
+          "steps": 800
+        },
+        {
+          "id": "E1",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 300101,
+          "steps": 800
+        },
+        {
+          "id": "C0",
+          "lr": 0.003,
+          "role": "core",
+          "seed": 300102,
+          "steps": 1200
+        },
+        {
+          "id": "C1",
+          "lr": 0.003,
+          "role": "core",
+          "seed": 300103,
+          "steps": 1200
+        },
+        {
+          "id": "D0",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 300104,
+          "steps": 800
+        },
+        {
+          "id": "D1",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 300105,
+          "steps": 800
+        }
+      ],
+      "test": "ab974ceeaebd04f2d44463a1b05e9aad55a7af223b5f5f3aeb0bdc3446a6b1dd"
+    },
+    "2": {
+      "inputs": {
+        "C0": {
+          "train": "4d88e609fc08e4b884e9eb9df158dd507688beac8b96f683f66c243cdb0c690e",
+          "validation": "e08e69aff48217466e01c2be3bf4b3d31d2727a608d3fe6646bce4c758096c6a"
+        },
+        "C1": {
+          "train": "a9646d69fd43b29caa6cbd9f78cbee5fe0398c3493b65b4eefdfdb3697c49167",
+          "validation": "2d8d89d06ee4194f1ded21d02c7a281d3a182c46e7dd145c52f6a07fabc6510f"
+        },
+        "D0": {
+          "train": "9d64e28eb3ee93352912a68a18e55e72246c1989c0790ea981a1dad21bbd5cf2",
+          "validation": "784d5bfc35df27c1fda899085ee2cb411f00edebf7095df5cf285df91cd80e0d"
+        },
+        "D1": {
+          "train": "cda3b6535e27c528fdc84580c384c4737596660417d5874d132561f61c3081a9",
+          "validation": "3124cf7e1a572e7884d29413ced12264c7b8ddfedddbf0e3e316ad1f5a318331"
+        },
+        "E0": {
+          "train": "d8539164eef51ce0605ca9f79d1da4e20787b5cf761349a71c9a039af592a055",
+          "validation": "3912c65110b6afa359af0fb89f8bb3c8c6242de6bd79973b07a721838132da2b"
+        },
+        "E1": {
+          "train": "9bb83a0b94ac0b5b4b7f6526e292ce93dbe3a123eeaa124312b19683053912d6",
+          "validation": "84995819ff5b781dfed3916a5b878ce23979b2ac95ae4f88492feb20522933ec"
+        }
+      },
+      "specs": [
+        {
+          "id": "E0",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 300200,
+          "steps": 800
+        },
+        {
+          "id": "E1",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 300201,
+          "steps": 800
+        },
+        {
+          "id": "C0",
+          "lr": 0.003,
+          "role": "core",
+          "seed": 300202,
+          "steps": 1200
+        },
+        {
+          "id": "C1",
+          "lr": 0.003,
+          "role": "core",
+          "seed": 300203,
+          "steps": 1200
+        },
+        {
+          "id": "D0",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 300204,
+          "steps": 800
+        },
+        {
+          "id": "D1",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 300205,
+          "steps": 800
+        }
+      ],
+      "test": "79940a341e9bb6425687fca16657a465d0d04065be20b579834bf2aea533d0f8"
+    },
+    "97": {
+      "inputs": {
+        "C0": {
+          "train": "f2fe78189a3245f116a5cb8aac5dc0fefe68bcf3e376b82515ce5c61ab0061fd",
+          "validation": "29d9ca38609f6fcba8e6957cffc7f94fa4e69b62e91eada143614ab91305434c"
+        },
+        "C1": {
+          "train": "d7e04d03aa6c677462d09a0a857e5ab3e6d32be872ca48392def1a6f038e73b1",
+          "validation": "4820c63191e8d03fe5d03881a487b6cf53f03ac94401fd2712bced0aa821ac7f"
+        },
+        "D0": {
+          "train": "e0c4f28ea6ab7be5dfcd86c66edc06d3ee677208f83716dcde5dda9ecee64b1f",
+          "validation": "33f2f3c23de0988e19a93b7a142600520605fd996749f6a47570429a41ee5632"
+        },
+        "D1": {
+          "train": "3098d7239b43b37841dcc9ccaf526237bf3b0ff9f01a84f1b6a0c4f34fa6a5e6",
+          "validation": "a7832aaf10c3da7c95e9481b21aace9cf79d40c08c586c869024db2f3bad11e7"
+        },
+        "E0": {
+          "train": "aa85d7cb48500bb6bc874df8cfcc81e63bec5fcc3960d47b7e5f6295c4e676bc",
+          "validation": "2d3985b0e74e838e290d183fa1bee0639192b3d806cd329ba13ae677acad184b"
+        },
+        "E1": {
+          "train": "1a92bf6ef34fcc3c0a04ee4ad48a9829a0b8c2cad9737b0b1647ce3b9f5466c0",
+          "validation": "7344d6d101395794f6b2152943b3b06b874c906b8f8dd94e80c484d8d8e1b574"
+        }
+      },
+      "specs": [
+        {
+          "id": "E0",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 309700,
+          "steps": 800
+        },
+        {
+          "id": "E1",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 309701,
+          "steps": 800
+        },
+        {
+          "id": "C0",
+          "lr": 0.003,
+          "role": "core",
+          "seed": 309702,
+          "steps": 1200
+        },
+        {
+          "id": "C1",
+          "lr": 0.003,
+          "role": "core",
+          "seed": 309703,
+          "steps": 1200
+        },
+        {
+          "id": "D0",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 309704,
+          "steps": 800
+        },
+        {
+          "id": "D1",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 309705,
+          "steps": 800
+        }
+      ],
+      "test": null
+    }
+  },
+  "schema": "swaps.v1",
+  "selection": "earliest lowest validation loss every 100 updates",
+  "shared_ceiling_seconds": 57600,
+  "source_files": {
+    "scripts/interchangeable_bits.py": "41d67226db3535c24cf18d24f6fb1c4366a7c7cdf06c3d837e2dc91d1d2c22dc",
+    "scripts/interchangeable_bits_store.py": "4ffc135f04a6ec57b25a90b42f6ea15bf58b6f6802d3297b2cbbc9031c1a54b8",
+    "scripts/swaps/core.py": "bd3aa74db600d0cb5bd2fdbf4ad2a600c3a717e88bf38d498a2bdea1ae4815fe",
+    "scripts/swaps/run.py": "adf59e493342b1152857a1f3e91589a2aa740c653b3c799b11dea95df31efe7b",
+    "scripts/swaps/summary.py": "ce9c497f130129f304ac54a955c1bd67ba3ec66515e3977ae04f14614e83db3c",
+    "src/trashpanda/train.py": "83d8150c08891f2856b6fd1aeab4c577d6acc318efb0e19629e72cce11abd996"
+  },
+  "study": "core",
+  "torch": "2.14.1+cu130"
+}

@@ -1,0 +1,539 @@
+{
+  "design": {
+    "core": "six masked reads; learned 10x10 key match; attention scale 12",
+    "groups": [
+      "hop-1",
+      "hop-2",
+      "hop-3",
+      "hop-4",
+      "hop-5",
+      "hop-6"
+    ],
+    "input": "21 local IDs (ten edges, start) plus structural unary hop count",
+    "output": "one ten-dimensional vector only",
+    "primary": "All nine surface pairs vs symbol/symbol with one frozen core.",
+    "sizes": {
+      "test": 4096,
+      "train": 4096,
+      "validation": 1024
+    },
+    "surfaces": {
+      "decoder": [
+        10,
+        64,
+        10
+      ],
+      "encoder": [
+        32,
+        64,
+        10
+      ],
+      "features": "32 bipolar bits: hex MSB first / ASCII MSB first / row-major ink",
+      "forms_by_semantic_id": {
+        "image": [
+          ".##.\n#..#\n#..#\n#..#\n#..#\n#..#\n.##.\n....",
+          "..#.\n.##.\n..#.\n..#.\n..#.\n..#.\n.###\n....",
+          ".##.\n#..#\n...#\n..#.\n.#..\n#...\n####\n....",
+          "###.\n...#\n...#\n.##.\n...#\n...#\n###.\n....",
+          "#..#\n#..#\n#..#\n####\n...#\n...#\n...#\n....",
+          "####\n#...\n#...\n###.\n...#\n...#\n###.\n....",
+          ".##.\n#...\n#...\n###.\n#..#\n#..#\n.##.\n....",
+          "####\n...#\n...#\n..#.\n..#.\n.#..\n.#..\n....",
+          ".##.\n#..#\n#..#\n.##.\n#..#\n#..#\n.##.\n....",
+          ".##.\n#..#\n#..#\n.###\n...#\n...#\n.##.\n...."
+        ],
+        "symbol": [
+          "A6935C69",
+          "53C5A396",
+          "6C3AC956",
+          "9A5C36A5",
+          "C569639A",
+          "39A6C35A",
+          "56CA95C3",
+          "AC3965CA",
+          "659AC53C",
+          "C35A9A65"
+        ],
+        "text": [
+          "luna",
+          "omar",
+          "iris",
+          "finn",
+          "jade",
+          "theo",
+          "rosa",
+          "hugo",
+          "cleo",
+          "amir"
+        ]
+      },
+      "hidden_activation": "ReLU",
+      "modes": [
+        "symbol",
+        "text",
+        "image"
+      ],
+      "noise": "(2 * random.Random(seed).randbytes byte - 255) / 1024 per coordinate",
+      "semantic_id_by_surface_index": {
+        "image": [
+          5,
+          0,
+          8,
+          2,
+          6,
+          9,
+          1,
+          4,
+          3,
+          7
+        ],
+        "symbol": [
+          3,
+          6,
+          1,
+          9,
+          0,
+          4,
+          7,
+          2,
+          5,
+          8
+        ],
+        "text": [
+          9,
+          8,
+          3,
+          7,
+          2,
+          4,
+          0,
+          1,
+          6,
+          5
+        ]
+      }
+    },
+    "training_hops": [
+      1,
+      2,
+      3
+    ],
+    "worlds": "unique shuffled ten-node directed cycles per split per seed"
+  },
+  "gpu": "Tesla T4",
+  "inference": "paired accuracy delta vs reference, 4000 within-seed bootstrap draws",
+  "optimizer": "AdamW wd 0, batch 128 with replacement, norm clip 1",
+  "pilot": "seed 97 fresh-process 4 vs 2/save/2 rtol=1e-5 atol=1e-6",
+  "reference": "symbol/symbol",
+  "runs": {
+    "0": {
+      "inputs": {
+        "in-image": {
+          "train": "515a9e834249ddf9f81e14e8bd1520a01ed50fb773568010f8ceef47de51c290",
+          "validation": "12aaeb3aa642b3aa149b3522e538d79d46a9be3a089cc914d6db9f2a576c4e7d"
+        },
+        "in-symbol": {
+          "train": "65473cdc5a4ddced01ac22a8d0007e81f3cf2b104297aa8938741092d1729637",
+          "validation": "7453576665b538788dc37714c83b9834d6c851aa513edf61364f25a1d4c5c2aa"
+        },
+        "in-text": {
+          "train": "f99268085890f3c80bcd8c30a53daa43755e039494963789b766217cb1945612",
+          "validation": "08da21c9cfbde27cffb1d424609d851676fb3bf2e6b8fef335a33b56a2091e9c"
+        },
+        "out-image": {
+          "train": "3c49bdc962e7ed9c9fd7eb335761f4c0d290836745cb73ca9b0fa6d9db6a44fd",
+          "validation": "7ac25acd602bceebd324bdc55ff24ec4f889fe10f9fd2c37cc892ee797afa258"
+        },
+        "out-symbol": {
+          "train": "2b709c384aa3082cf653183f938e642669aa3e2df5d14e5be5df2bb521ba3935",
+          "validation": "c14455615604b14b877d71442916ca42cda5587577ba0d5af830a168ffd6e2a7"
+        },
+        "out-text": {
+          "train": "29e129167fc2c361c9db1c521d5e6b670c1dffbf2a8a24329e5dadd5180d6170",
+          "validation": "bdaf68c522bd96b098b346a59a7091d84b0dab44a5fa4ab87845c1e57b179bb3"
+        },
+        "reader": {
+          "train": "519e4d27bf54f46dabb7970a50813cbb1bce5a64b59d0428ef2ce396b01fe87e",
+          "validation": "d4284b5fb553f6fd89d3702ae694d7065e250580d2444c3665f70cb5f1a12ea7"
+        }
+      },
+      "specs": [
+        {
+          "id": "reader",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "reader",
+          "root": 800000,
+          "seed": 800002,
+          "steps": 800
+        },
+        {
+          "id": "in-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "in",
+          "root": 800000,
+          "seed": 800001,
+          "steps": 400
+        },
+        {
+          "id": "out-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "out",
+          "root": 800000,
+          "seed": 800003,
+          "steps": 400
+        },
+        {
+          "id": "in-text",
+          "lr": 0.003,
+          "mode": "text",
+          "role": "in",
+          "root": 800000,
+          "seed": 800011,
+          "steps": 400
+        },
+        {
+          "id": "out-text",
+          "lr": 0.003,
+          "mode": "text",
+          "role": "out",
+          "root": 800000,
+          "seed": 800013,
+          "steps": 400
+        },
+        {
+          "id": "in-image",
+          "lr": 0.003,
+          "mode": "image",
+          "role": "in",
+          "root": 800000,
+          "seed": 800021,
+          "steps": 400
+        },
+        {
+          "id": "out-image",
+          "lr": 0.003,
+          "mode": "image",
+          "role": "out",
+          "root": 800000,
+          "seed": 800023,
+          "steps": 400
+        }
+      ],
+      "test": "c1a831d59accb4d78a5bf6de0fa4ccc25553de5048144407d989ae47102fdf7a"
+    },
+    "1": {
+      "inputs": {
+        "in-image": {
+          "train": "5014cec558d6ab56add22d33481c3985d11b18b2bcf08c9a58b17a2b4839d3a6",
+          "validation": "1cdeeaec4770dac21da0a6048d5cd1b52ca65377ed9da1c287072e8cd1cc3198"
+        },
+        "in-symbol": {
+          "train": "5ea92849994edb788277a2de36702ad688353c141ea35b69e3b52c42066d5317",
+          "validation": "061fdb4d01110a96792014c1b566eba88816785bfcf2b9075524a464a22c4121"
+        },
+        "in-text": {
+          "train": "c4b53c64659392f61efda0cf1fafac54374252390e8ecccec7ac439a13188b60",
+          "validation": "5d0bd646476e0a998000fa912b1ce67754ce351818b85a0e4a4ee2d9ee17189b"
+        },
+        "out-image": {
+          "train": "9af47019357a03c48686c824490841603ce161b4f45b93e6a4b8ff4c2ce8d059",
+          "validation": "992bc98aec8a2d0c14c2f119e1d7808a8924663e71190e0ca17f2883101f9ac6"
+        },
+        "out-symbol": {
+          "train": "46d18e385ee6ff50249fb9d1bc0a2f34688cd63ceec5f5ff95826eed19f52112",
+          "validation": "0db2e8c9c0371b7874cde0d2376f970980256d1b26db68277fbb0d0979489475"
+        },
+        "out-text": {
+          "train": "032c708d584d8da5b538811441c5155395d3c57dd2534e3aef521296d7f4399d",
+          "validation": "9c998c4f7922c447e8e4cbfb1c0e30b4a1e5ca2b9e25affa75dcf4034f24d017"
+        },
+        "reader": {
+          "train": "c90f4bdcd947dbea1f8a6b198707773e6c0c50c42235857aa890d00cc7d15eac",
+          "validation": "5a362976c56058e4f9d0daca5ae5d4aaf104d5d2bc71cfe457e9a5120ea0535f"
+        }
+      },
+      "specs": [
+        {
+          "id": "reader",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "reader",
+          "root": 800500,
+          "seed": 800502,
+          "steps": 800
+        },
+        {
+          "id": "in-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "in",
+          "root": 800500,
+          "seed": 800501,
+          "steps": 400
+        },
+        {
+          "id": "out-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "out",
+          "root": 800500,
+          "seed": 800503,
+          "steps": 400
+        },
+        {
+          "id": "in-text",
+          "lr": 0.003,
+          "mode": "text",
+          "role": "in",
+          "root": 800500,
+          "seed": 800511,
+          "steps": 400
+        },
+        {
+          "id": "out-text",
+          "lr": 0.003,
+          "mode": "text",
+          "role": "out",
+          "root": 800500,
+          "seed": 800513,
+          "steps": 400
+        },
+        {
+          "id": "in-image",
+          "lr": 0.003,
+          "mode": "image",
+          "role": "in",
+          "root": 800500,
+          "seed": 800521,
+          "steps": 400
+        },
+        {
+          "id": "out-image",
+          "lr": 0.003,
+          "mode": "image",
+          "role": "out",
+          "root": 800500,
+          "seed": 800523,
+          "steps": 400
+        }
+      ],
+      "test": "e3eca2e7f023d2be375a67589220d53fb7b5cd455284463cf1a1ccac9e4e3f9d"
+    },
+    "2": {
+      "inputs": {
+        "in-image": {
+          "train": "b675cb1344373d52e1a22d7fe74df53cbdce5ee9ba655e9c7a016e74012f54be",
+          "validation": "8d4e1edfb3e8580d4cf6258445afe69e92340b1343a7512069018b57cd8e15ed"
+        },
+        "in-symbol": {
+          "train": "97bae62e3f0779860bca2f1f7d4116e6cc33823a8585a7c428b8d128055973a1",
+          "validation": "329861462d257839782f602cb426f970f81b465f8273f9f6328b65556d766d92"
+        },
+        "in-text": {
+          "train": "6e632fd81be8ed4c37068783c5e1c3b3affbb02773d02f1b9bf6f4248a8708fc",
+          "validation": "a6ea5d549355c2abfa1de3f13e1eb73e056804644ee07c10a0e10267dd1f24cd"
+        },
+        "out-image": {
+          "train": "592a7eadc0454a70f424b0b741312294d237e49b12c122db9fac9f5e979c6d88",
+          "validation": "eed79448114d4cea13ed242cbe5b3dd41eb09d851201a52f010ba43fdae4c210"
+        },
+        "out-symbol": {
+          "train": "b18509f7ee1ed989701f49a6773440fcbdd2fd236b1a5f1c72d3b77b84c2e979",
+          "validation": "e507b900d87e3da1b4ab804ee4e56af135ccf8feb0196ad2bf9a07f6dde920e9"
+        },
+        "out-text": {
+          "train": "bffb7c7e0ad90f338dd1e878de37b21301cc07b5515d402a191b2aa8014e7317",
+          "validation": "69c8232ee57dab81b9f8a324f1c128b853417b0e7446123732efefc01b95b88a"
+        },
+        "reader": {
+          "train": "77435ec6b97c0d5a4a75e3daaef5141ed877183ae1ddbc21213c92e904119592",
+          "validation": "7c69ad300f35d1a752e824d69f9772d0dbfd90b1d32ab7fcb28591916b38d057"
+        }
+      },
+      "specs": [
+        {
+          "id": "reader",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "reader",
+          "root": 801000,
+          "seed": 801002,
+          "steps": 800
+        },
+        {
+          "id": "in-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "in",
+          "root": 801000,
+          "seed": 801001,
+          "steps": 400
+        },
+        {
+          "id": "out-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "out",
+          "root": 801000,
+          "seed": 801003,
+          "steps": 400
+        },
+        {
+          "id": "in-text",
+          "lr": 0.003,
+          "mode": "text",
+          "role": "in",
+          "root": 801000,
+          "seed": 801011,
+          "steps": 400
+        },
+        {
+          "id": "out-text",
+          "lr": 0.003,
+          "mode": "text",
+          "role": "out",
+          "root": 801000,
+          "seed": 801013,
+          "steps": 400
+        },
+        {
+          "id": "in-image",
+          "lr": 0.003,
+          "mode": "image",
+          "role": "in",
+          "root": 801000,
+          "seed": 801021,
+          "steps": 400
+        },
+        {
+          "id": "out-image",
+          "lr": 0.003,
+          "mode": "image",
+          "role": "out",
+          "root": 801000,
+          "seed": 801023,
+          "steps": 400
+        }
+      ],
+      "test": "111403fdd7e2b19b0d08f3bc56a4712f1a369fc82e62b3019cda68e7e4639fbd"
+    },
+    "97": {
+      "inputs": {
+        "in-image": {
+          "train": "753d8d7e87d2ae1e8c304c93616d0cc9d4177ed75957449f892f0fb82f9e758f",
+          "validation": "fcf12a0afa8356ace27f8e1d4123ffda3460dd1f5392619f8392f7692ed04d78"
+        },
+        "in-symbol": {
+          "train": "fb5fdd7358f2d2d8982d540e2db1be4abe34fe08ad54e9a75f02053bed027be5",
+          "validation": "8471300361270e24c22a5409b139843cd9f41f2a2bbf467aecfbb47e9d9a6493"
+        },
+        "in-text": {
+          "train": "22ccdf250a3a502d137419cbfbef84b03ca1061ec7b23d6c9c25ca7bd3ed3897",
+          "validation": "720a61b841d208141e14a7273a58b60c63a3983d86897ade254d1df813422ef5"
+        },
+        "out-image": {
+          "train": "3114c68a4bc17a62f9436e52d69689deccd56ab4a54ef942680c53bcabc41aa3",
+          "validation": "1511121d0398f05af24e5ca1415e6a2dc6bfb7c582f2a130eb15ee7479d86404"
+        },
+        "out-symbol": {
+          "train": "b1f08a4a3992321695c01d99a43b3efee8f65ccb8988f36c5b5bb1dfe00b76f9",
+          "validation": "959d19faf08231d10b58ffd4c73eb571434ed63791cec3bc8ae7bb51e6b267a3"
+        },
+        "out-text": {
+          "train": "2cd1d0c8e7530a4c12cc9562bc3b805bdf97228864cadabbc9262477a35ddeee",
+          "validation": "c236823cc2ce096ce4af262f64d61d0e2159188e5f1ffd5e5511e76bce48b633"
+        },
+        "reader": {
+          "train": "0e3e804f6b6f2adbe4009d3e0472d23f457e65428169a0bbd133f2e9bd27d4ec",
+          "validation": "8443de949dc9b1b45e16e86ff2f63e082c25e51a40b018dfbb2bb0564961dce5"
+        }
+      },
+      "specs": [
+        {
+          "id": "reader",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "reader",
+          "root": 848500,
+          "seed": 848502,
+          "steps": 800
+        },
+        {
+          "id": "in-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "in",
+          "root": 848500,
+          "seed": 848501,
+          "steps": 400
+        },
+        {
+          "id": "out-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "out",
+          "root": 848500,
+          "seed": 848503,
+          "steps": 400
+        },
+        {
+          "id": "in-text",
+          "lr": 0.003,
+          "mode": "text",
+          "role": "in",
+          "root": 848500,
+          "seed": 848511,
+          "steps": 400
+        },
+        {
+          "id": "out-text",
+          "lr": 0.003,
+          "mode": "text",
+          "role": "out",
+          "root": 848500,
+          "seed": 848513,
+          "steps": 400
+        },
+        {
+          "id": "in-image",
+          "lr": 0.003,
+          "mode": "image",
+          "role": "in",
+          "root": 848500,
+          "seed": 848521,
+          "steps": 400
+        },
+        {
+          "id": "out-image",
+          "lr": 0.003,
+          "mode": "image",
+          "role": "out",
+          "root": 848500,
+          "seed": 848523,
+          "steps": 400
+        }
+      ],
+      "test": null
+    }
+  },
+  "schema": "reasoning.v1",
+  "selection": "minimum own validation loss every 100 steps, earliest tie",
+  "shared_ceiling_seconds": 14400,
+  "source_files": {
+    "scripts/interchangeable_bits.py": "41d67226db3535c24cf18d24f6fb1c4366a7c7cdf06c3d837e2dc91d1d2c22dc",
+    "scripts/interchangeable_bits_store.py": "4ffc135f04a6ec57b25a90b42f6ea15bf58b6f6802d3297b2cbbc9031c1a54b8",
+    "scripts/reasoning/codecs.py": "6603d37619eb66c90c0bbb8f4ff66460792fe079f86f2cb29515d0e3ad23f0a9",
+    "scripts/reasoning/routes.py": "1f03ee863c8f91b3d0640b0e1e24583448d8a947a8ac4df111daed8677da9c03",
+    "scripts/reasoning/run.py": "7842ed4c688ae57f7e73f0aab7e71846e9d26c2105b26a2b61d2b3b9a754a533",
+    "scripts/reasoning/stats.py": "85a986718ef158206109b3cf0b2ec4b2673c867a0e6380c2814823bffea5d527",
+    "scripts/reasoning/tools.py": "e355a347d39b63de2650dcd4702c51e3136b63a100f701c823219a73f3a03625",
+    "scripts/swaps/run.py": "adf59e493342b1152857a1f3e91589a2aa740c653b3c799b11dea95df31efe7b",
+    "scripts/swaps/summary.py": "ce9c497f130129f304ac54a955c1bd67ba3ec66515e3977ae04f14614e83db3c",
+    "src/trashpanda/train.py": "83d8150c08891f2856b6fd1aeab4c577d6acc318efb0e19629e72cce11abd996"
+  },
+  "study": "modalities",
+  "torch": "2.14.1+cu130"
+}

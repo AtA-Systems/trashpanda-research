@@ -1,0 +1,461 @@
+{
+  "design": {
+    "comparison": "Paired accuracy deltas vs reference; full encoder/decoder cross secondary.",
+    "controls": "Canonical anchors, shuffled and zero MLP wires per decoder; reference reload sham.",
+    "families": [
+      "mlp",
+      "residual",
+      "transformer"
+    ],
+    "hypothesis": "Shared anchors preserve accuracy across architecture swaps.",
+    "primary": [
+      "residual/mlp",
+      "transformer/mlp",
+      "mlp/residual",
+      "mlp/transformer"
+    ],
+    "protocol": "Independent anchor MSE and noisy-anchor CE, matched streams within role, earliest minimum validation loss every 100 steps; no partner adaptation.",
+    "reference": "mlp/mlp",
+    "scope": "Fresh noise, not unseen semantics; approximate parameter not compute matching.",
+    "task": "Experiment 1 noisy ordered pair comparison, balanced less/equal/greater",
+    "wire": {
+      "anchor_sha256": "82a7f8904d7eb03ee8c0151e8e780a3769b25130a6182ac999ed29092e27ed74",
+      "dtype": "float32",
+      "schema": "interchangeable-bits.wire.v1",
+      "semantics": "ordered pair of values 0..7",
+      "slots": 2,
+      "width": 16
+    }
+  },
+  "gpu": "Tesla T4",
+  "optimizer": "AdamW, no decay, norm clip 1, batch 128",
+  "pilot": "seed 97: 4 versus 2/save/fresh-process/2; rtol=1e-5, atol=1e-6",
+  "reference": "mlp/mlp",
+  "runs": {
+    "0": {
+      "inputs": {
+        "decoder_mlp": {
+          "train": "87aaa7bea7eaffa03e1b2dbcb23d4bb7b273f565965fac00bbde002199eb1843",
+          "validation": "8a0b3569a9d3f47943b9426a9361e3d0a0f5e5c589d46642dd0332a0bad4eb40"
+        },
+        "decoder_residual": {
+          "train": "87aaa7bea7eaffa03e1b2dbcb23d4bb7b273f565965fac00bbde002199eb1843",
+          "validation": "8a0b3569a9d3f47943b9426a9361e3d0a0f5e5c589d46642dd0332a0bad4eb40"
+        },
+        "decoder_transformer": {
+          "train": "87aaa7bea7eaffa03e1b2dbcb23d4bb7b273f565965fac00bbde002199eb1843",
+          "validation": "8a0b3569a9d3f47943b9426a9361e3d0a0f5e5c589d46642dd0332a0bad4eb40"
+        },
+        "encoder_mlp": {
+          "train": "e54b2e0250288d05e0bf11358bca16df97e6930c1a1a707897a84fb72cc1dbb4",
+          "validation": "8cda70ad2f4ce96ff6ac85c4775c9a3a7be179918e7b57607c457df48f10057f"
+        },
+        "encoder_residual": {
+          "train": "e54b2e0250288d05e0bf11358bca16df97e6930c1a1a707897a84fb72cc1dbb4",
+          "validation": "8cda70ad2f4ce96ff6ac85c4775c9a3a7be179918e7b57607c457df48f10057f"
+        },
+        "encoder_transformer": {
+          "train": "e54b2e0250288d05e0bf11358bca16df97e6930c1a1a707897a84fb72cc1dbb4",
+          "validation": "8cda70ad2f4ce96ff6ac85c4775c9a3a7be179918e7b57607c457df48f10057f"
+        }
+      },
+      "specs": [
+        {
+          "basis": "shared",
+          "family": "mlp",
+          "id": "encoder_mlp",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 210000,
+          "steps": 800,
+          "train_seed": 210002,
+          "validation_seed": 210003,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "residual",
+          "id": "encoder_residual",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 210000,
+          "steps": 800,
+          "train_seed": 210002,
+          "validation_seed": 210003,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "transformer",
+          "id": "encoder_transformer",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 210000,
+          "steps": 800,
+          "train_seed": 210002,
+          "validation_seed": 210003,
+          "width": 24
+        },
+        {
+          "basis": "shared",
+          "family": "mlp",
+          "id": "decoder_mlp",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 210001,
+          "steps": 1200,
+          "train_seed": 210004,
+          "validation_seed": 210005,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "residual",
+          "id": "decoder_residual",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 210001,
+          "steps": 1200,
+          "train_seed": 210004,
+          "validation_seed": 210005,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "transformer",
+          "id": "decoder_transformer",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 210001,
+          "steps": 1200,
+          "train_seed": 210004,
+          "validation_seed": 210005,
+          "width": 24
+        }
+      ],
+      "test": "ac835007314ee6f7f4671933e988224c12063a8ce364c61848076332a65c85d7"
+    },
+    "1": {
+      "inputs": {
+        "decoder_mlp": {
+          "train": "1fba8a280694922d5b10c406eb5ee6d522e88484fe94896178c65f2e6f72c984",
+          "validation": "7dec2ec0c05e2e3190d6cf1bc70de04f0cb6f57a16a5e5edf4fc02bcedf58ae4"
+        },
+        "decoder_residual": {
+          "train": "1fba8a280694922d5b10c406eb5ee6d522e88484fe94896178c65f2e6f72c984",
+          "validation": "7dec2ec0c05e2e3190d6cf1bc70de04f0cb6f57a16a5e5edf4fc02bcedf58ae4"
+        },
+        "decoder_transformer": {
+          "train": "1fba8a280694922d5b10c406eb5ee6d522e88484fe94896178c65f2e6f72c984",
+          "validation": "7dec2ec0c05e2e3190d6cf1bc70de04f0cb6f57a16a5e5edf4fc02bcedf58ae4"
+        },
+        "encoder_mlp": {
+          "train": "d5fa06b32bad7af75701ac9e3755270a21479aff6045746a2089ec42e1a161a0",
+          "validation": "15e50c519fc9304559a615bef793b090549c77412daa0bbbc217414ed980d462"
+        },
+        "encoder_residual": {
+          "train": "d5fa06b32bad7af75701ac9e3755270a21479aff6045746a2089ec42e1a161a0",
+          "validation": "15e50c519fc9304559a615bef793b090549c77412daa0bbbc217414ed980d462"
+        },
+        "encoder_transformer": {
+          "train": "d5fa06b32bad7af75701ac9e3755270a21479aff6045746a2089ec42e1a161a0",
+          "validation": "15e50c519fc9304559a615bef793b090549c77412daa0bbbc217414ed980d462"
+        }
+      },
+      "specs": [
+        {
+          "basis": "shared",
+          "family": "mlp",
+          "id": "encoder_mlp",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 210010,
+          "steps": 800,
+          "train_seed": 210012,
+          "validation_seed": 210013,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "residual",
+          "id": "encoder_residual",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 210010,
+          "steps": 800,
+          "train_seed": 210012,
+          "validation_seed": 210013,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "transformer",
+          "id": "encoder_transformer",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 210010,
+          "steps": 800,
+          "train_seed": 210012,
+          "validation_seed": 210013,
+          "width": 24
+        },
+        {
+          "basis": "shared",
+          "family": "mlp",
+          "id": "decoder_mlp",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 210011,
+          "steps": 1200,
+          "train_seed": 210014,
+          "validation_seed": 210015,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "residual",
+          "id": "decoder_residual",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 210011,
+          "steps": 1200,
+          "train_seed": 210014,
+          "validation_seed": 210015,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "transformer",
+          "id": "decoder_transformer",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 210011,
+          "steps": 1200,
+          "train_seed": 210014,
+          "validation_seed": 210015,
+          "width": 24
+        }
+      ],
+      "test": "4df9af37c84cc8c454e0f3f6e39784b1f2f17167658a9ad29316158e2e4edf1f"
+    },
+    "2": {
+      "inputs": {
+        "decoder_mlp": {
+          "train": "d175b3d0c1797e575694e75d01169fd73a399db8051c48234fcb92cd2ce74307",
+          "validation": "546e33ae8b27f027c2fe7466bfe6c01b9015f7b9e8b94d91a90584660e6f854a"
+        },
+        "decoder_residual": {
+          "train": "d175b3d0c1797e575694e75d01169fd73a399db8051c48234fcb92cd2ce74307",
+          "validation": "546e33ae8b27f027c2fe7466bfe6c01b9015f7b9e8b94d91a90584660e6f854a"
+        },
+        "decoder_transformer": {
+          "train": "d175b3d0c1797e575694e75d01169fd73a399db8051c48234fcb92cd2ce74307",
+          "validation": "546e33ae8b27f027c2fe7466bfe6c01b9015f7b9e8b94d91a90584660e6f854a"
+        },
+        "encoder_mlp": {
+          "train": "587229074cb81a3734f1c9dedc371b12e4028b831e116f6e673f635f080dbd36",
+          "validation": "54118a02196f0ffef4c979c2675df368d1a2b533372a420c4baef32c759c6294"
+        },
+        "encoder_residual": {
+          "train": "587229074cb81a3734f1c9dedc371b12e4028b831e116f6e673f635f080dbd36",
+          "validation": "54118a02196f0ffef4c979c2675df368d1a2b533372a420c4baef32c759c6294"
+        },
+        "encoder_transformer": {
+          "train": "587229074cb81a3734f1c9dedc371b12e4028b831e116f6e673f635f080dbd36",
+          "validation": "54118a02196f0ffef4c979c2675df368d1a2b533372a420c4baef32c759c6294"
+        }
+      },
+      "specs": [
+        {
+          "basis": "shared",
+          "family": "mlp",
+          "id": "encoder_mlp",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 210020,
+          "steps": 800,
+          "train_seed": 210022,
+          "validation_seed": 210023,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "residual",
+          "id": "encoder_residual",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 210020,
+          "steps": 800,
+          "train_seed": 210022,
+          "validation_seed": 210023,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "transformer",
+          "id": "encoder_transformer",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 210020,
+          "steps": 800,
+          "train_seed": 210022,
+          "validation_seed": 210023,
+          "width": 24
+        },
+        {
+          "basis": "shared",
+          "family": "mlp",
+          "id": "decoder_mlp",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 210021,
+          "steps": 1200,
+          "train_seed": 210024,
+          "validation_seed": 210025,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "residual",
+          "id": "decoder_residual",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 210021,
+          "steps": 1200,
+          "train_seed": 210024,
+          "validation_seed": 210025,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "transformer",
+          "id": "decoder_transformer",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 210021,
+          "steps": 1200,
+          "train_seed": 210024,
+          "validation_seed": 210025,
+          "width": 24
+        }
+      ],
+      "test": "fd43d0a0c88b82fba804661e136827587f071db9ab0745ca9c368a56b0844226"
+    },
+    "97": {
+      "inputs": {
+        "decoder_mlp": {
+          "train": "56b5e42213f6eec1a8b72bec87815e0afeb7330e2fd469940ae9409400fbcd3d",
+          "validation": "35bd7d5df5751607c0dacd063bf1b025e4cd45b41ec186d6a17b56af4e87cb2c"
+        },
+        "decoder_residual": {
+          "train": "56b5e42213f6eec1a8b72bec87815e0afeb7330e2fd469940ae9409400fbcd3d",
+          "validation": "35bd7d5df5751607c0dacd063bf1b025e4cd45b41ec186d6a17b56af4e87cb2c"
+        },
+        "decoder_transformer": {
+          "train": "56b5e42213f6eec1a8b72bec87815e0afeb7330e2fd469940ae9409400fbcd3d",
+          "validation": "35bd7d5df5751607c0dacd063bf1b025e4cd45b41ec186d6a17b56af4e87cb2c"
+        },
+        "encoder_mlp": {
+          "train": "c909bbabd6f03b70e094a01b199c1b13699bace615e51fe0417e68a56977769a",
+          "validation": "32e1211e459cd7b6f5b9765b38491fdbe3831b0d68b17f65ce73e3d023207ded"
+        },
+        "encoder_residual": {
+          "train": "c909bbabd6f03b70e094a01b199c1b13699bace615e51fe0417e68a56977769a",
+          "validation": "32e1211e459cd7b6f5b9765b38491fdbe3831b0d68b17f65ce73e3d023207ded"
+        },
+        "encoder_transformer": {
+          "train": "c909bbabd6f03b70e094a01b199c1b13699bace615e51fe0417e68a56977769a",
+          "validation": "32e1211e459cd7b6f5b9765b38491fdbe3831b0d68b17f65ce73e3d023207ded"
+        }
+      },
+      "specs": [
+        {
+          "basis": "shared",
+          "family": "mlp",
+          "id": "encoder_mlp",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 210970,
+          "steps": 800,
+          "train_seed": 210972,
+          "validation_seed": 210973,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "residual",
+          "id": "encoder_residual",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 210970,
+          "steps": 800,
+          "train_seed": 210972,
+          "validation_seed": 210973,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "transformer",
+          "id": "encoder_transformer",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 210970,
+          "steps": 800,
+          "train_seed": 210972,
+          "validation_seed": 210973,
+          "width": 24
+        },
+        {
+          "basis": "shared",
+          "family": "mlp",
+          "id": "decoder_mlp",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 210971,
+          "steps": 1200,
+          "train_seed": 210974,
+          "validation_seed": 210975,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "residual",
+          "id": "decoder_residual",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 210971,
+          "steps": 1200,
+          "train_seed": 210974,
+          "validation_seed": 210975,
+          "width": 64
+        },
+        {
+          "basis": "shared",
+          "family": "transformer",
+          "id": "decoder_transformer",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 210971,
+          "steps": 1200,
+          "train_seed": 210974,
+          "validation_seed": 210975,
+          "width": 24
+        }
+      ],
+      "test": null
+    }
+  },
+  "schema": "swaps.v1",
+  "selection": "earliest lowest validation loss every 100 updates",
+  "shared_ceiling_seconds": 57600,
+  "source_files": {
+    "scripts/interchangeable_bits.py": "41d67226db3535c24cf18d24f6fb1c4366a7c7cdf06c3d837e2dc91d1d2c22dc",
+    "scripts/interchangeable_bits_store.py": "4ffc135f04a6ec57b25a90b42f6ea15bf58b6f6802d3297b2cbbc9031c1a54b8",
+    "scripts/swaps/architecture.py": "b7b8e192ea7cebab2bee7ee76a59e496d00327d5b03a297c271cee83a3a962c9",
+    "scripts/swaps/run.py": "adf59e493342b1152857a1f3e91589a2aa740c653b3c799b11dea95df31efe7b",
+    "scripts/swaps/summary.py": "ce9c497f130129f304ac54a955c1bd67ba3ec66515e3977ae04f14614e83db3c",
+    "src/trashpanda/train.py": "83d8150c08891f2856b6fd1aeab4c577d6acc318efb0e19629e72cce11abd996"
+  },
+  "study": "architecture",
+  "torch": "2.14.1+cu130"
+}

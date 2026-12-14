@@ -1,0 +1,543 @@
+{
+  "design": {
+    "alignment": "Minimum-norm linear map from 8 ordered source prototypes to target prototypes. Uses all value identities, never test cases or task outcomes.",
+    "comparison": "Independent value classifiers A and B define two frozen latent dictionaries. Contrast shared vs fixed anchors and matched vs crossed dictionaries.",
+    "primary": [
+      "A1/A1",
+      "A1/A2",
+      "A2/A1",
+      "A2/A2",
+      "B/B"
+    ],
+    "question": "Can independently optimized partners use a shared learned interface?",
+    "splits": "Independent teacher data; matched endpoint seeds and observations across dictionaries.",
+    "task": "Balanced noisy pair comparison, 8 familiar values; 2 x 16 FP32 wire."
+  },
+  "gpu": "Tesla T4",
+  "optimizer": "AdamW, no decay, norm clip 1, batch 128",
+  "pilot": "seed 97: 4 versus 2/save/fresh-process/2; rtol=1e-5, atol=1e-6",
+  "reference": "fixed/fixed",
+  "runs": {
+    "0": {
+      "inputs": {
+        "dA1": {
+          "train": "5826af3dd39fe101ed267cdf5618a5fc8d0cbcf73e7a84fa1de5c525fb41a12d",
+          "validation": "145f9dfa6d9ca75470d0c3f9b415ddbe489e14eb89fea2a966b459d22148c8f4"
+        },
+        "dA2": {
+          "train": "1bdd8832ac14ebd0de550c55b7d5dc04d9925a5f624e058270062b9dc9b7fe97",
+          "validation": "fe9f0a8e4746f51e8f2d38bafcc0e5102744761911b4cc774d7a355b5cb28c9d"
+        },
+        "dB": {
+          "train": "5826af3dd39fe101ed267cdf5618a5fc8d0cbcf73e7a84fa1de5c525fb41a12d",
+          "validation": "145f9dfa6d9ca75470d0c3f9b415ddbe489e14eb89fea2a966b459d22148c8f4"
+        },
+        "dfixed": {
+          "train": "5826af3dd39fe101ed267cdf5618a5fc8d0cbcf73e7a84fa1de5c525fb41a12d",
+          "validation": "145f9dfa6d9ca75470d0c3f9b415ddbe489e14eb89fea2a966b459d22148c8f4"
+        },
+        "eA1": {
+          "train": "ae62716201240ae2704b6bf7cd38c1c3e96cd0daba6f522d6964cc845984cb29",
+          "validation": "c0474c5e2ed0514e8a06f9fed6801b7f13901e174c3216d3acc9c36da0e1f6ac"
+        },
+        "eA2": {
+          "train": "796c081571a1993d29cc2b25d16aabc4216d52849bc3e27037956b948f62df27",
+          "validation": "3f6492afdf8ae62aa23a90268281cb850bdc7fa4adcf84614d1d2d341ca45fcd"
+        },
+        "eB": {
+          "train": "ae62716201240ae2704b6bf7cd38c1c3e96cd0daba6f522d6964cc845984cb29",
+          "validation": "c0474c5e2ed0514e8a06f9fed6801b7f13901e174c3216d3acc9c36da0e1f6ac"
+        },
+        "efixed": {
+          "train": "ae62716201240ae2704b6bf7cd38c1c3e96cd0daba6f522d6964cc845984cb29",
+          "validation": "c0474c5e2ed0514e8a06f9fed6801b7f13901e174c3216d3acc9c36da0e1f6ac"
+        },
+        "teacherA": {
+          "train": "08a196607611fbeeaf62bf0c9d182fde1f740943830818d1e493d07ad6c2fc37",
+          "validation": "16ed8637bfc74ed29890b3d03c83b5afec071ba411621cbe94c2ccd0d4f610ef"
+        },
+        "teacherB": {
+          "train": "91748df182d497da891003ca1c9c30e761f036375369d448d76a9661a4298978",
+          "validation": "fbe33e4af8558a98afd500b0027da409205b0f416b4d9cba13fab14b7dcecb32"
+        }
+      },
+      "specs": [
+        {
+          "basis": "A",
+          "id": "teacherA",
+          "lr": 0.003,
+          "role": "teacher",
+          "seed": 500000,
+          "steps": 400
+        },
+        {
+          "basis": "B",
+          "id": "teacherB",
+          "lr": 0.003,
+          "role": "teacher",
+          "seed": 500001,
+          "steps": 400
+        },
+        {
+          "basis": "fixed",
+          "id": "efixed",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 500020,
+          "steps": 800
+        },
+        {
+          "basis": "fixed",
+          "id": "dfixed",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 500040,
+          "steps": 1200
+        },
+        {
+          "basis": "A",
+          "id": "eA1",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 500020,
+          "steps": 800
+        },
+        {
+          "basis": "A",
+          "id": "dA1",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 500040,
+          "steps": 1200
+        },
+        {
+          "basis": "A",
+          "id": "eA2",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 500021,
+          "steps": 800
+        },
+        {
+          "basis": "A",
+          "id": "dA2",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 500041,
+          "steps": 1200
+        },
+        {
+          "basis": "B",
+          "id": "eB",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 500020,
+          "steps": 800
+        },
+        {
+          "basis": "B",
+          "id": "dB",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 500040,
+          "steps": 1200
+        }
+      ],
+      "test": "9b9937c2868eb07eb32b16834d59f0426b5a0e5b2581c23fa4019f51a9c2aa83"
+    },
+    "1": {
+      "inputs": {
+        "dA1": {
+          "train": "590da68307dc06801382e1f9aa732a148483ed589a40f45548cc24a7d52aa39c",
+          "validation": "0713031064e3235738067d43f2d9440865bb3a16d3ee783e23ce1510238b74f7"
+        },
+        "dA2": {
+          "train": "0cc1d5096b4c05451a982ad81c59791a583d643109cb81cdda2ef80dcb39b150",
+          "validation": "d40a98d93e9dad6a5da3abfc64dde7f5356c1cd7252ab5cd35c74754ef470ba8"
+        },
+        "dB": {
+          "train": "590da68307dc06801382e1f9aa732a148483ed589a40f45548cc24a7d52aa39c",
+          "validation": "0713031064e3235738067d43f2d9440865bb3a16d3ee783e23ce1510238b74f7"
+        },
+        "dfixed": {
+          "train": "590da68307dc06801382e1f9aa732a148483ed589a40f45548cc24a7d52aa39c",
+          "validation": "0713031064e3235738067d43f2d9440865bb3a16d3ee783e23ce1510238b74f7"
+        },
+        "eA1": {
+          "train": "672fa7c627469201c5c0bafadb2e5d168b0578412ece2148d9bcd4f26eba835d",
+          "validation": "2ddeb1c1ac08c22f266aea9125aff37dead63224428ed2f473bfea35cab0cd4c"
+        },
+        "eA2": {
+          "train": "cb49d276e9a999d1161c3e2d45803c9ef1aaf86a371dd1ab1468de58ead6a927",
+          "validation": "4636df57690e27ee1747ff09ee81374a1662dca67d7a634c3410f0e86a3fb572"
+        },
+        "eB": {
+          "train": "672fa7c627469201c5c0bafadb2e5d168b0578412ece2148d9bcd4f26eba835d",
+          "validation": "2ddeb1c1ac08c22f266aea9125aff37dead63224428ed2f473bfea35cab0cd4c"
+        },
+        "efixed": {
+          "train": "672fa7c627469201c5c0bafadb2e5d168b0578412ece2148d9bcd4f26eba835d",
+          "validation": "2ddeb1c1ac08c22f266aea9125aff37dead63224428ed2f473bfea35cab0cd4c"
+        },
+        "teacherA": {
+          "train": "a8225894a0adca12b20d122a6304b6438f0ba1d5dffd901dc212439943df8210",
+          "validation": "120a20b5461513ef69a78b711a0e3762d12dee294aef24d7272372629da65698"
+        },
+        "teacherB": {
+          "train": "481c23f2f38b5e9a812e5469ca709c86b4ae27afbd159eebdde95e56b5c0fdd9",
+          "validation": "5147183d9d83de87f2d3746108af22d54f7ee85e413898e73cfb6eb1cfce44eb"
+        }
+      },
+      "specs": [
+        {
+          "basis": "A",
+          "id": "teacherA",
+          "lr": 0.003,
+          "role": "teacher",
+          "seed": 501000,
+          "steps": 400
+        },
+        {
+          "basis": "B",
+          "id": "teacherB",
+          "lr": 0.003,
+          "role": "teacher",
+          "seed": 501001,
+          "steps": 400
+        },
+        {
+          "basis": "fixed",
+          "id": "efixed",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 501020,
+          "steps": 800
+        },
+        {
+          "basis": "fixed",
+          "id": "dfixed",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 501040,
+          "steps": 1200
+        },
+        {
+          "basis": "A",
+          "id": "eA1",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 501020,
+          "steps": 800
+        },
+        {
+          "basis": "A",
+          "id": "dA1",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 501040,
+          "steps": 1200
+        },
+        {
+          "basis": "A",
+          "id": "eA2",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 501021,
+          "steps": 800
+        },
+        {
+          "basis": "A",
+          "id": "dA2",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 501041,
+          "steps": 1200
+        },
+        {
+          "basis": "B",
+          "id": "eB",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 501020,
+          "steps": 800
+        },
+        {
+          "basis": "B",
+          "id": "dB",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 501040,
+          "steps": 1200
+        }
+      ],
+      "test": "6319d59fdfb9cbeb851fe862d4590abcd83458e62b79e7b27f24528165fab65d"
+    },
+    "2": {
+      "inputs": {
+        "dA1": {
+          "train": "44dee59882ca7c4ef09c5aa9c25e8507131675de77bd70a51b1a1807a4c537a9",
+          "validation": "76a6cab0cf78b33254fa9a374fc06690e0048fe1e1f8e7d9aa0309715a6aa3f1"
+        },
+        "dA2": {
+          "train": "9ba00a8055e4204b3893045d1c0769ecc785846837264aba37d1866e29dd1ddd",
+          "validation": "9b8d4655b74b1a4d4f881160e8f045000e26aa41100e476a4ec73cc6d27b82d8"
+        },
+        "dB": {
+          "train": "44dee59882ca7c4ef09c5aa9c25e8507131675de77bd70a51b1a1807a4c537a9",
+          "validation": "76a6cab0cf78b33254fa9a374fc06690e0048fe1e1f8e7d9aa0309715a6aa3f1"
+        },
+        "dfixed": {
+          "train": "44dee59882ca7c4ef09c5aa9c25e8507131675de77bd70a51b1a1807a4c537a9",
+          "validation": "76a6cab0cf78b33254fa9a374fc06690e0048fe1e1f8e7d9aa0309715a6aa3f1"
+        },
+        "eA1": {
+          "train": "8d26695f0af55f228b8960ff71acb6bd827461dc9c13adda4f63edb9d3b68410",
+          "validation": "86313494e079f813f4322c81ec6a7460497e311ef4ab85843065c6b40bef1403"
+        },
+        "eA2": {
+          "train": "c3bc190a37beed54aa345bea752566fc3e0177662288a60f57a70d46e3a02f2f",
+          "validation": "521e31b0a195093678d4c2b09ad54e8802a16c9c4ba191746564215e899a9647"
+        },
+        "eB": {
+          "train": "8d26695f0af55f228b8960ff71acb6bd827461dc9c13adda4f63edb9d3b68410",
+          "validation": "86313494e079f813f4322c81ec6a7460497e311ef4ab85843065c6b40bef1403"
+        },
+        "efixed": {
+          "train": "8d26695f0af55f228b8960ff71acb6bd827461dc9c13adda4f63edb9d3b68410",
+          "validation": "86313494e079f813f4322c81ec6a7460497e311ef4ab85843065c6b40bef1403"
+        },
+        "teacherA": {
+          "train": "06685c1f864d999e12304ca4b1b20899af5497b1b3bf792b723ac624f5db3f79",
+          "validation": "f71005600112a172073f39c4eba5fe043a1d88555101dc697f7570caf2389786"
+        },
+        "teacherB": {
+          "train": "45b7fefd9fa7a808f9323d7352c657b8b6e1a3582968d37cb01b7fd9d061884e",
+          "validation": "8587103c807c8582dfa8cbe5492fe819d47a5a2b35ee8a55d28607145592c008"
+        }
+      },
+      "specs": [
+        {
+          "basis": "A",
+          "id": "teacherA",
+          "lr": 0.003,
+          "role": "teacher",
+          "seed": 502000,
+          "steps": 400
+        },
+        {
+          "basis": "B",
+          "id": "teacherB",
+          "lr": 0.003,
+          "role": "teacher",
+          "seed": 502001,
+          "steps": 400
+        },
+        {
+          "basis": "fixed",
+          "id": "efixed",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 502020,
+          "steps": 800
+        },
+        {
+          "basis": "fixed",
+          "id": "dfixed",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 502040,
+          "steps": 1200
+        },
+        {
+          "basis": "A",
+          "id": "eA1",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 502020,
+          "steps": 800
+        },
+        {
+          "basis": "A",
+          "id": "dA1",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 502040,
+          "steps": 1200
+        },
+        {
+          "basis": "A",
+          "id": "eA2",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 502021,
+          "steps": 800
+        },
+        {
+          "basis": "A",
+          "id": "dA2",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 502041,
+          "steps": 1200
+        },
+        {
+          "basis": "B",
+          "id": "eB",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 502020,
+          "steps": 800
+        },
+        {
+          "basis": "B",
+          "id": "dB",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 502040,
+          "steps": 1200
+        }
+      ],
+      "test": "e306b849c28ab0d0c11ecf579db8ea7f8c9d925ffa4e99a4e66a956a96b55f8e"
+    },
+    "97": {
+      "inputs": {
+        "dA1": {
+          "train": "fe62619160275528b1ac061e5b02b9f1c33bb8c0ff894f90d8f07eabcc6e6227",
+          "validation": "ba4ec42b4627936ab5820d30d2de010bca646ef55571cda857f761496fe58a62"
+        },
+        "dA2": {
+          "train": "63f5c5c86e853aad2cc614f4f8f13a891f151bbbd5a6afcbf6fc945335f47420",
+          "validation": "3eb3043c2ae97508be85123e3b64de0dcf223e63bc84c3876154a4bcc839f1c7"
+        },
+        "dB": {
+          "train": "fe62619160275528b1ac061e5b02b9f1c33bb8c0ff894f90d8f07eabcc6e6227",
+          "validation": "ba4ec42b4627936ab5820d30d2de010bca646ef55571cda857f761496fe58a62"
+        },
+        "dfixed": {
+          "train": "fe62619160275528b1ac061e5b02b9f1c33bb8c0ff894f90d8f07eabcc6e6227",
+          "validation": "ba4ec42b4627936ab5820d30d2de010bca646ef55571cda857f761496fe58a62"
+        },
+        "eA1": {
+          "train": "22d02bfd5097698767b4956edc7012687b48d230f2182bdb47645116a0499e95",
+          "validation": "98cd7ef8998472a29c96fb90a8c04bfae023198798ba002ddbdc403a1e0ca088"
+        },
+        "eA2": {
+          "train": "e846d97b1cc4afa2c74d23badd5bf43e63eebd68030db997c8d1c0ceecab60f4",
+          "validation": "af4c26392e067442748d19a23ec0d0805105cb458ad5ce7fa017b3584530336f"
+        },
+        "eB": {
+          "train": "22d02bfd5097698767b4956edc7012687b48d230f2182bdb47645116a0499e95",
+          "validation": "98cd7ef8998472a29c96fb90a8c04bfae023198798ba002ddbdc403a1e0ca088"
+        },
+        "efixed": {
+          "train": "22d02bfd5097698767b4956edc7012687b48d230f2182bdb47645116a0499e95",
+          "validation": "98cd7ef8998472a29c96fb90a8c04bfae023198798ba002ddbdc403a1e0ca088"
+        },
+        "teacherA": {
+          "train": "e57929e149e7ea72c3bd51a60fb3817d8e2f74460b030ee99ed87e38906fc41c",
+          "validation": "3755085794c8d47217a7a1c26d914e7be1f3313ede84a513a5859f6fe077c6c7"
+        },
+        "teacherB": {
+          "train": "682e9592df514d28cb02be2f2b2295fbf6877b4f3415225401214c62d9def4f9",
+          "validation": "dbb746f148187f82de0f531f5c27ddbb271aae3137bd27abbbd9f547387591a2"
+        }
+      },
+      "specs": [
+        {
+          "basis": "A",
+          "id": "teacherA",
+          "lr": 0.003,
+          "role": "teacher",
+          "seed": 597000,
+          "steps": 400
+        },
+        {
+          "basis": "B",
+          "id": "teacherB",
+          "lr": 0.003,
+          "role": "teacher",
+          "seed": 597001,
+          "steps": 400
+        },
+        {
+          "basis": "fixed",
+          "id": "efixed",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 597020,
+          "steps": 800
+        },
+        {
+          "basis": "fixed",
+          "id": "dfixed",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 597040,
+          "steps": 1200
+        },
+        {
+          "basis": "A",
+          "id": "eA1",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 597020,
+          "steps": 800
+        },
+        {
+          "basis": "A",
+          "id": "dA1",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 597040,
+          "steps": 1200
+        },
+        {
+          "basis": "A",
+          "id": "eA2",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 597021,
+          "steps": 800
+        },
+        {
+          "basis": "A",
+          "id": "dA2",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 597041,
+          "steps": 1200
+        },
+        {
+          "basis": "B",
+          "id": "eB",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 597020,
+          "steps": 800
+        },
+        {
+          "basis": "B",
+          "id": "dB",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 597040,
+          "steps": 1200
+        }
+      ],
+      "test": null
+    }
+  },
+  "schema": "swaps.v1",
+  "selection": "earliest lowest validation loss every 100 updates",
+  "shared_ceiling_seconds": 57600,
+  "source_files": {
+    "scripts/interchangeable_bits.py": "41d67226db3535c24cf18d24f6fb1c4366a7c7cdf06c3d837e2dc91d1d2c22dc",
+    "scripts/interchangeable_bits_store.py": "4ffc135f04a6ec57b25a90b42f6ea15bf58b6f6802d3297b2cbbc9031c1a54b8",
+    "scripts/swaps/learned.py": "8d9f58ad0f37de6002d3273b708a2e3fd643619da3e39e2e2f8c55a16c651595",
+    "scripts/swaps/run.py": "adf59e493342b1152857a1f3e91589a2aa740c653b3c799b11dea95df31efe7b",
+    "scripts/swaps/summary.py": "ce9c497f130129f304ac54a955c1bd67ba3ec66515e3977ae04f14614e83db3c",
+    "src/trashpanda/train.py": "83d8150c08891f2856b6fd1aeab4c577d6acc318efb0e19629e72cce11abd996"
+  },
+  "study": "learned",
+  "torch": "2.14.1+cu130"
+}

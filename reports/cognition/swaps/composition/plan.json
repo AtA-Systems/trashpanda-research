@@ -1,0 +1,270 @@
+{
+  "design": {
+    "controls": [
+      "clean oracle",
+      "within-group message shuffle",
+      "zero message"
+    ],
+    "groups": [
+      "seen entities, fresh noise",
+      "both entities withheld from train and validation"
+    ],
+    "primary": "Exact joint accuracy of all 2x2 swaps by group vs reference and seen vs unseen",
+    "protocol": "docs/experiments/swaps-composition.md",
+    "ranks": 8,
+    "sampling": "4 exhaustive train cycles, 16 validation offsets, 2 exhaustive test cycles per group",
+    "seen_height_minus_mass_mod8": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "slots": [
+      "A.height",
+      "A.mass",
+      "B.height",
+      "B.mass"
+    ],
+    "task": "Joint A vs B comparisons: 3 * height relation + mass relation (<,=,>)",
+    "wire": "slot MLP from book 17 to book 31; independent flat scene MLP on noisy anchors"
+  },
+  "gpu": "Tesla T4",
+  "optimizer": "AdamW, no decay, norm clip 1, batch 128",
+  "pilot": "seed 97: 4 versus 2/save/fresh-process/2; rtol=1e-5, atol=1e-6",
+  "reference": "E0_D0",
+  "runs": {
+    "0": {
+      "inputs": {
+        "D0": {
+          "train": "ef23b53544e92e021483981b7c78fd1abb3644eeb9458c3ff02ded772f46a893",
+          "validation": "5950930372ae99bfa97c7fbebb24effd650c26f922166355ba003bb2b8d2f7d3"
+        },
+        "D1": {
+          "train": "adbb897dbd8229dfc31753537427a0aa2afa3c21bdc7c3249392ff27a90b226f",
+          "validation": "efd4243d93a1e4c282257bc4f606608e9f433be81a685a22663f3b57f7f73a21"
+        },
+        "E0": {
+          "train": "4aba3c5f881bcbcbbe4c4751edc88509d2da36311a2c6bf8948543b7832bfa6c",
+          "validation": "323bb0308b57ed7b36412c8c96e448c7dd77cc5ea9b5f6d7c54abf28b14c70e1"
+        },
+        "E1": {
+          "train": "c3d67dda89d6450d2ab2ee7338571517935b7cfd846ff0818091ff2ea7cd5ad9",
+          "validation": "f1281006e2a5ead5ec29e51fc5d925354cd0b0720e7b5ea86907c18657d86e72"
+        }
+      },
+      "specs": [
+        {
+          "id": "E0",
+          "lr": 0.003,
+          "role": "E",
+          "seed": 410000,
+          "steps": 1000,
+          "width": 64
+        },
+        {
+          "id": "E1",
+          "lr": 0.003,
+          "role": "E",
+          "seed": 410001,
+          "steps": 1000,
+          "width": 96
+        },
+        {
+          "id": "D0",
+          "lr": 0.003,
+          "role": "D",
+          "seed": 410010,
+          "steps": 1000,
+          "width": 64
+        },
+        {
+          "id": "D1",
+          "lr": 0.003,
+          "role": "D",
+          "seed": 410011,
+          "steps": 1000,
+          "width": 96
+        }
+      ],
+      "test": "7a509708a9b47084803e831bf1afaca264640fa264d0ae69e510e31fe537252f"
+    },
+    "1": {
+      "inputs": {
+        "D0": {
+          "train": "5106d156bdc0bf9de65f46fcfc51828566a4f650a4e7d4d25d739808858cfe73",
+          "validation": "cb5a796f03570b7d77a4716d51357904def6a7ac849d9ccc16eae1dff4bfb3ec"
+        },
+        "D1": {
+          "train": "62e1d0317fe1fe5936a92e7401667d434e6617a36d2d5839fd840c0937bcfbc3",
+          "validation": "fbe085772e0bec1cd17f95eb7f70532d2568ce3167e15bf7051db4d52856a575"
+        },
+        "E0": {
+          "train": "f3b33b9e85a49d1fd2b6ba401c5aa0557bb1be65350aa7e601a67d90ee839308",
+          "validation": "e88c650a48e619d1f8ffb7c7addcf1565f22e740f276b7afc90bf228b6d0ccbc"
+        },
+        "E1": {
+          "train": "0b6be13ca80ccc783322ce620952788748bb906b58e93a64fcdf4934f6961005",
+          "validation": "dfef2e72e57f2e678fbcb0bc531d5d5db386d5f4273060ad307e9524cd330eb6"
+        }
+      },
+      "specs": [
+        {
+          "id": "E0",
+          "lr": 0.003,
+          "role": "E",
+          "seed": 410100,
+          "steps": 1000,
+          "width": 64
+        },
+        {
+          "id": "E1",
+          "lr": 0.003,
+          "role": "E",
+          "seed": 410101,
+          "steps": 1000,
+          "width": 96
+        },
+        {
+          "id": "D0",
+          "lr": 0.003,
+          "role": "D",
+          "seed": 410110,
+          "steps": 1000,
+          "width": 64
+        },
+        {
+          "id": "D1",
+          "lr": 0.003,
+          "role": "D",
+          "seed": 410111,
+          "steps": 1000,
+          "width": 96
+        }
+      ],
+      "test": "3e89850334da0a8eb381124befdcedee2472eaf10f1059099e6e3a650c26b47d"
+    },
+    "2": {
+      "inputs": {
+        "D0": {
+          "train": "314bea646dd099adce6f99e432a3e40f01344b4201d19b2514e52e4850545dfd",
+          "validation": "b376f705bfbadbe42d7f3c03745d8cbd465c1dc9a6e7fb120d3f01e899e73409"
+        },
+        "D1": {
+          "train": "2ce49113d18d3bcf21c34bcfe90b9442832730e32e263c344772ba0cbab50b2c",
+          "validation": "117ea263eaa133bc4c2ae7d1cb17b7b91cb57955a41c73a0e2ba0a559df41bc7"
+        },
+        "E0": {
+          "train": "22e49bafcd0f00ef9386f49788a618af6061d124c011c24e4b7b6667fd9f2f9e",
+          "validation": "64f901eef13dd905b53e160218fc6728e6fdca62ba67cc169bfb68eab93bb2d4"
+        },
+        "E1": {
+          "train": "4e8a781f1db3bad1a178fb1bdfc0869dcf694dbaae3af00dddc9c97ae15850bd",
+          "validation": "1951221c8fc547774e74fcf434982a5e3df515e16d7a1a2fcabed1df7f884000"
+        }
+      },
+      "specs": [
+        {
+          "id": "E0",
+          "lr": 0.003,
+          "role": "E",
+          "seed": 410200,
+          "steps": 1000,
+          "width": 64
+        },
+        {
+          "id": "E1",
+          "lr": 0.003,
+          "role": "E",
+          "seed": 410201,
+          "steps": 1000,
+          "width": 96
+        },
+        {
+          "id": "D0",
+          "lr": 0.003,
+          "role": "D",
+          "seed": 410210,
+          "steps": 1000,
+          "width": 64
+        },
+        {
+          "id": "D1",
+          "lr": 0.003,
+          "role": "D",
+          "seed": 410211,
+          "steps": 1000,
+          "width": 96
+        }
+      ],
+      "test": "8a182d042fa2add97bd8e5e931206cb2a375e64362e977aa9ed2afd071601631"
+    },
+    "97": {
+      "inputs": {
+        "D0": {
+          "train": "0d3b17dd73742be98d15b27256ff8962648884e772329932d8ed005ee5dae10a",
+          "validation": "ea3a1da7fb5e6a9c0bcf745fe49359069c2b8bb21d0b68feb5669f737bdd8c22"
+        },
+        "D1": {
+          "train": "4184e0f18418fcc0b55be1ce0ea2f89f8b5fe0004a4a1184e8d8d0b9271e6187",
+          "validation": "ed3593e38416df8eabc884d856432fa6b64ebcfc6855e1797cc24747c4f0fe6c"
+        },
+        "E0": {
+          "train": "6b8d7c4058043be2fca47d6464e10e72fcf03275bb38cf36d100d71e93ab95cf",
+          "validation": "41b831a8c611b806ef723bc7a800f62b5619789d8564fb8060f21fee6f3dbaba"
+        },
+        "E1": {
+          "train": "f322e9d4cc70c0ed4743a5e1b3a5382c69cfaf0057867b5302210bd124688384",
+          "validation": "110b5669bd41eacb5fa72064cfd875412ec0aae2657161a79b1061baf285580c"
+        }
+      },
+      "specs": [
+        {
+          "id": "E0",
+          "lr": 0.003,
+          "role": "E",
+          "seed": 419700,
+          "steps": 1000,
+          "width": 64
+        },
+        {
+          "id": "E1",
+          "lr": 0.003,
+          "role": "E",
+          "seed": 419701,
+          "steps": 1000,
+          "width": 96
+        },
+        {
+          "id": "D0",
+          "lr": 0.003,
+          "role": "D",
+          "seed": 419710,
+          "steps": 1000,
+          "width": 64
+        },
+        {
+          "id": "D1",
+          "lr": 0.003,
+          "role": "D",
+          "seed": 419711,
+          "steps": 1000,
+          "width": 96
+        }
+      ],
+      "test": null
+    }
+  },
+  "schema": "swaps.v1",
+  "selection": "earliest lowest validation loss every 100 updates",
+  "shared_ceiling_seconds": 57600,
+  "source_files": {
+    "scripts/interchangeable_bits.py": "41d67226db3535c24cf18d24f6fb1c4366a7c7cdf06c3d837e2dc91d1d2c22dc",
+    "scripts/interchangeable_bits_store.py": "4ffc135f04a6ec57b25a90b42f6ea15bf58b6f6802d3297b2cbbc9031c1a54b8",
+    "scripts/swaps/composition.py": "8154bb67b8e00b6bb1364a661e2948ee4877d19b2a8d5d8a7a312dff3dba93c7",
+    "scripts/swaps/run.py": "adf59e493342b1152857a1f3e91589a2aa740c653b3c799b11dea95df31efe7b",
+    "scripts/swaps/summary.py": "ce9c497f130129f304ac54a955c1bd67ba3ec66515e3977ae04f14614e83db3c",
+    "src/trashpanda/train.py": "83d8150c08891f2856b6fd1aeab4c577d6acc318efb0e19629e72cce11abd996"
+  },
+  "study": "composition",
+  "torch": "2.14.1+cu130"
+}

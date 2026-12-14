@@ -1,0 +1,435 @@
+{
+  "design": {
+    "core": "six masked reads; learned 10x10 key match; attention scale 12",
+    "groups": [
+      "hop-1",
+      "hop-2",
+      "hop-3",
+      "hop-4",
+      "hop-5",
+      "hop-6"
+    ],
+    "input": "21 local IDs (ten edges, start) plus structural unary hop count",
+    "output": "one ten-dimensional vector only",
+    "primary": "Separately supervised vs identical jointly fitted graph at equal total optimizer steps.",
+    "sizes": {
+      "test": 4096,
+      "train": 4096,
+      "validation": 1024
+    },
+    "surfaces": {
+      "decoder": [
+        10,
+        64,
+        10
+      ],
+      "encoder": [
+        32,
+        64,
+        10
+      ],
+      "features": "32 bipolar bits: hex MSB first / ASCII MSB first / row-major ink",
+      "forms_by_semantic_id": {
+        "image": [
+          ".##.\n#..#\n#..#\n#..#\n#..#\n#..#\n.##.\n....",
+          "..#.\n.##.\n..#.\n..#.\n..#.\n..#.\n.###\n....",
+          ".##.\n#..#\n...#\n..#.\n.#..\n#...\n####\n....",
+          "###.\n...#\n...#\n.##.\n...#\n...#\n###.\n....",
+          "#..#\n#..#\n#..#\n####\n...#\n...#\n...#\n....",
+          "####\n#...\n#...\n###.\n...#\n...#\n###.\n....",
+          ".##.\n#...\n#...\n###.\n#..#\n#..#\n.##.\n....",
+          "####\n...#\n...#\n..#.\n..#.\n.#..\n.#..\n....",
+          ".##.\n#..#\n#..#\n.##.\n#..#\n#..#\n.##.\n....",
+          ".##.\n#..#\n#..#\n.###\n...#\n...#\n.##.\n...."
+        ],
+        "symbol": [
+          "A6935C69",
+          "53C5A396",
+          "6C3AC956",
+          "9A5C36A5",
+          "C569639A",
+          "39A6C35A",
+          "56CA95C3",
+          "AC3965CA",
+          "659AC53C",
+          "C35A9A65"
+        ],
+        "text": [
+          "luna",
+          "omar",
+          "iris",
+          "finn",
+          "jade",
+          "theo",
+          "rosa",
+          "hugo",
+          "cleo",
+          "amir"
+        ]
+      },
+      "hidden_activation": "ReLU",
+      "modes": [
+        "symbol",
+        "text",
+        "image"
+      ],
+      "noise": "(2 * random.Random(seed).randbytes byte - 255) / 1024 per coordinate",
+      "semantic_id_by_surface_index": {
+        "image": [
+          5,
+          0,
+          8,
+          2,
+          6,
+          9,
+          1,
+          4,
+          3,
+          7
+        ],
+        "symbol": [
+          3,
+          6,
+          1,
+          9,
+          0,
+          4,
+          7,
+          2,
+          5,
+          8
+        ],
+        "text": [
+          9,
+          8,
+          3,
+          7,
+          2,
+          4,
+          0,
+          1,
+          6,
+          5
+        ]
+      }
+    },
+    "training_hops": [
+      1,
+      2,
+      3
+    ],
+    "worlds": "unique shuffled ten-node directed cycles per split per seed"
+  },
+  "gpu": "Tesla T4",
+  "inference": "paired accuracy delta vs reference, 4000 within-seed bootstrap draws",
+  "optimizer": "AdamW wd 0, batch 128 with replacement, norm clip 1",
+  "pilot": "seed 97 fresh-process 4 vs 2/save/2 rtol=1e-5 atol=1e-6",
+  "reference": "modular",
+  "runs": {
+    "0": {
+      "inputs": {
+        "continuous": {
+          "train": "539c76485e05ab8bf1899c9313d2f137fbc8ea847781965f74ada3a3dc17ed9a",
+          "validation": "efb9b10c4054e8fe226ca408e8ecdc22bf0acf3f8fb5fc1d900607f1097811b2"
+        },
+        "in-symbol": {
+          "train": "b1d7a53958908ded34f5a2394db3163e6d9fb5fa7d364a97bc9007e41a3e7a8c",
+          "validation": "886ea884ab6cd498ae0d3995a4bac82d2d9383b7228f2b1c2d5a3812277967ea"
+        },
+        "joint": {
+          "train": "539c76485e05ab8bf1899c9313d2f137fbc8ea847781965f74ada3a3dc17ed9a",
+          "validation": "efb9b10c4054e8fe226ca408e8ecdc22bf0acf3f8fb5fc1d900607f1097811b2"
+        },
+        "out-symbol": {
+          "train": "79725a62a1342e66b8d88ad42ba80bb5ca0665d0d2efbfeac2b327bc03365a9c",
+          "validation": "a3d8d489d1026412cc1e24f9a163478e521fc3fda9eb4a567eba69aafdeaa6b1"
+        },
+        "reader": {
+          "train": "b8db5e8a65bb484e0e10a0c1911df93e12a2467081da114a2d34090bb63f43a0",
+          "validation": "c5d15cd53bd0b54b87588758ee2dff5fe78a58a3509ef80cea5897445b35655a"
+        }
+      },
+      "specs": [
+        {
+          "id": "reader",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "reader",
+          "root": 1000000,
+          "seed": 1000002,
+          "steps": 800
+        },
+        {
+          "id": "in-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "in",
+          "root": 1000000,
+          "seed": 1000001,
+          "steps": 400
+        },
+        {
+          "id": "out-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "out",
+          "root": 1000000,
+          "seed": 1000003,
+          "steps": 400
+        },
+        {
+          "id": "joint",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "joint",
+          "root": 1000000,
+          "seed": 1000002,
+          "steps": 1600
+        },
+        {
+          "id": "continuous",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "continuous",
+          "root": 1000000,
+          "seed": 1000002,
+          "steps": 1600
+        }
+      ],
+      "test": "79f488bcaf3856f2913f547dd5e5e7f7e9fa2a7859b2319489e321b2018d036d"
+    },
+    "1": {
+      "inputs": {
+        "continuous": {
+          "train": "bb98ecdce13c8f429653da39205fa605721d151ba87cdd666f9e219225292649",
+          "validation": "47e2ebfe2c6b6e481ffc9d47bde9fe488a50c4aae7b97bfbee6bfc7a93e258c6"
+        },
+        "in-symbol": {
+          "train": "31c4ac1266dcb844b922c158006954c85c93565b58fa740ad6b3c7e6a95fa295",
+          "validation": "923ead4f4df58fd3024a0f66fb406a7699a86ca2631b05ac94c240901bd83b46"
+        },
+        "joint": {
+          "train": "bb98ecdce13c8f429653da39205fa605721d151ba87cdd666f9e219225292649",
+          "validation": "47e2ebfe2c6b6e481ffc9d47bde9fe488a50c4aae7b97bfbee6bfc7a93e258c6"
+        },
+        "out-symbol": {
+          "train": "da7243833df35933e77158f816674789be8a64d29d706fd1cc7e9956f3c14ff0",
+          "validation": "6a87039cceac77982b9423095efac5a9a5c0b99b36810e37cfbbbeaa4c46d483"
+        },
+        "reader": {
+          "train": "9235e7da205240c148c679482ea38c4add069191fd7f91f2eb42b98485cd721f",
+          "validation": "398243a8a6f5c769c73ef42940e5f485417a00e7453267c2eda671a8e257e265"
+        }
+      },
+      "specs": [
+        {
+          "id": "reader",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "reader",
+          "root": 1000500,
+          "seed": 1000502,
+          "steps": 800
+        },
+        {
+          "id": "in-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "in",
+          "root": 1000500,
+          "seed": 1000501,
+          "steps": 400
+        },
+        {
+          "id": "out-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "out",
+          "root": 1000500,
+          "seed": 1000503,
+          "steps": 400
+        },
+        {
+          "id": "joint",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "joint",
+          "root": 1000500,
+          "seed": 1000502,
+          "steps": 1600
+        },
+        {
+          "id": "continuous",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "continuous",
+          "root": 1000500,
+          "seed": 1000502,
+          "steps": 1600
+        }
+      ],
+      "test": "a3f804b4dd27e4703863d00d71c93c09aecfe5000027f02f5e483de2b6da47aa"
+    },
+    "2": {
+      "inputs": {
+        "continuous": {
+          "train": "bca509d3639808efb0cd5cd504784034308f460fd3e859f4b38d1b0340d834de",
+          "validation": "d07ab73090a95e6f2ea4970090c31678d7279eb7f75a1d50e746279041d58dd2"
+        },
+        "in-symbol": {
+          "train": "e478e90b09bcb94ab34b6213bd4167df024c4011423e52ba8e1ee88decfc7885",
+          "validation": "e45b11b09aab5654a2de7279318d002ebee285c492c52322cec04c96eda5d506"
+        },
+        "joint": {
+          "train": "bca509d3639808efb0cd5cd504784034308f460fd3e859f4b38d1b0340d834de",
+          "validation": "d07ab73090a95e6f2ea4970090c31678d7279eb7f75a1d50e746279041d58dd2"
+        },
+        "out-symbol": {
+          "train": "061a61c55d31d94bc1311c673724a55204fa8aa4a11d21f6e530932f3d7d0273",
+          "validation": "c4e4f69108e57eef082c4dd0239f101a856634baeabd1cd55e5e108cacb07199"
+        },
+        "reader": {
+          "train": "55f45a412032dda548af836caadf7860e1e42b1eb022931e71c1143c56086096",
+          "validation": "c46231b3278a1959dbaa4b869a3b7b112e8df545e3152baf414a7c4e087e191e"
+        }
+      },
+      "specs": [
+        {
+          "id": "reader",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "reader",
+          "root": 1001000,
+          "seed": 1001002,
+          "steps": 800
+        },
+        {
+          "id": "in-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "in",
+          "root": 1001000,
+          "seed": 1001001,
+          "steps": 400
+        },
+        {
+          "id": "out-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "out",
+          "root": 1001000,
+          "seed": 1001003,
+          "steps": 400
+        },
+        {
+          "id": "joint",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "joint",
+          "root": 1001000,
+          "seed": 1001002,
+          "steps": 1600
+        },
+        {
+          "id": "continuous",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "continuous",
+          "root": 1001000,
+          "seed": 1001002,
+          "steps": 1600
+        }
+      ],
+      "test": "dd9c67727f082c87527928f1ec52f0fd78f8f5c36a0196a426a584ad85ef545d"
+    },
+    "97": {
+      "inputs": {
+        "continuous": {
+          "train": "19b0af676991e6a792f17f3c7ee2741d99dd721be714133559ff46fc2b737564",
+          "validation": "76f97b9b38ce6a8d5e6db18f8b8b9504901d5032f5c2bcb9b462b6aa45dfc207"
+        },
+        "in-symbol": {
+          "train": "23bf2026995f90b94b36d057f02ae6252e9e0f60a181f77b8693a83d07d3d58f",
+          "validation": "c947863ac04b07c600a0ec643c420fd56a590fd89cef7eb7d5b5ad0abf692af3"
+        },
+        "joint": {
+          "train": "19b0af676991e6a792f17f3c7ee2741d99dd721be714133559ff46fc2b737564",
+          "validation": "76f97b9b38ce6a8d5e6db18f8b8b9504901d5032f5c2bcb9b462b6aa45dfc207"
+        },
+        "out-symbol": {
+          "train": "8189a5741d40f1052a2db5b9e09e29ad833b4a46205ba4d46865f98ae51db1f5",
+          "validation": "fa699743cdef1c2bccf2e3be1bbe9c8dd983dc69152fc96353b2b881575ba1f0"
+        },
+        "reader": {
+          "train": "055979f6f0b491c75ecf1bc3f0af31f023ab395132cea31468698137503e5f62",
+          "validation": "4426eb42858f506f2181637392b082190fd2df24af4b355246c100ea868fc4c0"
+        }
+      },
+      "specs": [
+        {
+          "id": "reader",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "reader",
+          "root": 1048500,
+          "seed": 1048502,
+          "steps": 800
+        },
+        {
+          "id": "in-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "in",
+          "root": 1048500,
+          "seed": 1048501,
+          "steps": 400
+        },
+        {
+          "id": "out-symbol",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "out",
+          "root": 1048500,
+          "seed": 1048503,
+          "steps": 400
+        },
+        {
+          "id": "joint",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "joint",
+          "root": 1048500,
+          "seed": 1048502,
+          "steps": 1600
+        },
+        {
+          "id": "continuous",
+          "lr": 0.003,
+          "mode": "symbol",
+          "role": "continuous",
+          "root": 1048500,
+          "seed": 1048502,
+          "steps": 1600
+        }
+      ],
+      "test": null
+    }
+  },
+  "schema": "reasoning.v1",
+  "selection": "minimum own validation loss every 100 steps, earliest tie",
+  "shared_ceiling_seconds": 14400,
+  "source_files": {
+    "scripts/interchangeable_bits.py": "41d67226db3535c24cf18d24f6fb1c4366a7c7cdf06c3d837e2dc91d1d2c22dc",
+    "scripts/interchangeable_bits_store.py": "4ffc135f04a6ec57b25a90b42f6ea15bf58b6f6802d3297b2cbbc9031c1a54b8",
+    "scripts/reasoning/codecs.py": "6603d37619eb66c90c0bbb8f4ff66460792fe079f86f2cb29515d0e3ad23f0a9",
+    "scripts/reasoning/routes.py": "1f03ee863c8f91b3d0640b0e1e24583448d8a947a8ac4df111daed8677da9c03",
+    "scripts/reasoning/run.py": "7842ed4c688ae57f7e73f0aab7e71846e9d26c2105b26a2b61d2b3b9a754a533",
+    "scripts/reasoning/stats.py": "85a986718ef158206109b3cf0b2ec4b2673c867a0e6380c2814823bffea5d527",
+    "scripts/reasoning/tools.py": "e355a347d39b63de2650dcd4702c51e3136b63a100f701c823219a73f3a03625",
+    "scripts/swaps/run.py": "adf59e493342b1152857a1f3e91589a2aa740c653b3c799b11dea95df31efe7b",
+    "scripts/swaps/summary.py": "ce9c497f130129f304ac54a955c1bd67ba3ec66515e3977ae04f14614e83db3c",
+    "src/trashpanda/train.py": "83d8150c08891f2856b6fd1aeab4c577d6acc318efb0e19629e72cce11abd996"
+  },
+  "study": "monolith",
+  "torch": "2.14.1+cu130"
+}
