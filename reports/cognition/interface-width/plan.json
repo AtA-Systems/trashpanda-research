@@ -1,0 +1,26 @@
+{
+  "batch": 8,
+  "datasets": {
+    "calibration": "db6b6881d57bb1fb4ffcc66bad6b14bc6cd991b15ee14b29f5b3802e46162bfd",
+    "test": "6c4d69a83a054a81914cf98da79afa82f91c703c5f4de878cff9dc4a880b3814",
+    "train": "870f78dcb4db1dc824bf0c32b172009f98104973e1828e5613bd11b57088ae75"
+  },
+  "device": "cpu",
+  "files": {
+    "docs/experiments/cognition-interface-width.md": "8871dbb08ebe0c08f0e7535c2978a8b1cd3a9db51dc84518b982577100196090",
+    "reports/cognition/core-capacity/plan.json": "3603b2e8f6679feb5d56fea3dbdb573325dac88a9f3cb58d3e2da8a976ea410c",
+    "scripts/run_wire.py": "0cc6834847883939387b81d1bf724ad422a7384f9a6759ce36acc83b1204d311",
+    "scripts/wire_data.py": "1a66f08158e2edcc7100b16a1e61f43f1cece65398b52e9d7dd97f87de7c49b4",
+    "scripts/wire_model.py": "17c477f339a0acbdbcc1b99d94e51052ee4f6bcfe2fd6fa3b0c6512efe0e6f0b",
+    "scripts/wire_stats.py": "44a3bd37f25aa9b5c73da7e9634712544884afaf2938a1588b7f60eb9670ad70"
+  },
+  "internal": 512,
+  "seconds": 7200,
+  "study": "COG-EXP-013C2.v1",
+  "updates": 800,
+  "widths": [
+    256,
+    512
+  ],
+  "workers": 2
+}
