@@ -1,0 +1,55 @@
+{
+  "batch": 8,
+  "budgets": {
+    "256": [
+      200,
+      725,
+      800
+    ],
+    "512": [
+      200,
+      800
+    ]
+  },
+  "checkpoints": [
+    {
+      "checkpoint_id": "0c3e99346240cbaf364da7a3fd79c9fb9889cc4f7009479fc4647493fcdff6a4",
+      "checkpoint_sha256": "318bf49c66effb77b73ebbd27f936ab450cf0df8199ee50fcfaceeb5043860f1",
+      "seed": 0,
+      "weights": "7ee79bfad5bb181eed0f515f1bc0b93f31268f4a4efaee8eb0b201f7f3307565"
+    },
+    {
+      "checkpoint_id": "8b14be9f90a4358da08283a5c4cd7315874ec623bceffb0f57f1946d875abb5f",
+      "checkpoint_sha256": "41dcc7ab086be81c08424c1493c1342d0523ae2b51eb316de3993f852ea5e597",
+      "seed": 1,
+      "weights": "e37f353ecfeb517d8c48329f7ff462171de47703520dcbe4683f53bfc8cc32d7"
+    },
+    {
+      "checkpoint_id": "f6b3dca805d1765225ed1d266d1e717f93d8e4552b1857704878fa87dcd19c7a",
+      "checkpoint_sha256": "3a1471d92e2f2a2427bbb13c96f07392bbba1e5eed8c87c7f079a01d84255ca2",
+      "seed": 2,
+      "weights": "0018cb1f9a1279472ec0ae45d916fc45f75d2ab20d455af976c5a60a204b06d8"
+    }
+  ],
+  "datasets": {
+    "test": "fee3006b48e8b6ba2f6125dfa3ebb873d61195f30daf668ada2e2105dab91dd6",
+    "train": "865d414dbfc5b5a354e9adc3507b04b3b03cdc9ec48a428580d5225bb0cdc1fe"
+  },
+  "device": "cpu",
+  "files": {
+    "docs/experiments/cognition-core-capacity.md": "fbeef258d24004945216d2573d57386125d9962c9491b841bd3727f117fef24d",
+    "reports/cognition/query-roles/plan.json": "ee5c5ad5a200f374eb64dc3a2e17135c0144458aa68facefd4382636af9b992e",
+    "scripts/capacity_core.py": "ad012f60ffd8fc3f9f3381477fa80acc4b6cfab82000af074d270e1df5b52ea0",
+    "scripts/capacity_data.py": "7692908ca9cd1f2bce7dafe0326504286282e25ba575fb3312e0c385e8cb3380",
+    "scripts/capacity_stats.py": "49e6fb8dd5500f1a2fb7ff65b951f027325e28b60ca05a191fff4028e6bb1add",
+    "scripts/run_capacity.py": "ac1ad9b5928e14372fa88961585830556dc7b829d98eedf5452e65c68b605772"
+  },
+  "flops": {
+    "256": 27724840960,
+    "512": 100523024384
+  },
+  "seconds": 7200,
+  "study": "COG-EXP-013C.v1",
+  "wire": 256,
+  "workers": 2
+}
