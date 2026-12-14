@@ -1,0 +1,263 @@
+{
+  "design": {
+    "calls": 2,
+    "diagnostics": "diagnostic_* are correctness indicators encoded as matching/nonmatching labels",
+    "groups": [
+      "add_lookup",
+      "lookup_add",
+      "lookup_lookup",
+      "add_add"
+    ],
+    "supervision": "independent token, expert action trace, answer digit and direct CE",
+    "vocabulary": "two local aliases per semantic token",
+    "worlds": {
+      "test": 4096,
+      "train": 16384,
+      "validation": 2048
+    }
+  },
+  "gpu": "Tesla T4",
+  "inference": "paired accuracy delta vs reference, 4000 within-seed bootstrap draws",
+  "optimizer": "AdamW wd 0, batch 128 with replacement, norm clip 1",
+  "pilot": "seed 97 fresh-process 4 vs 2/save/2 rtol=1e-5 atol=1e-6",
+  "reference": "learned_tools",
+  "runs": {
+    "0": {
+      "inputs": {
+        "core": {
+          "train": "bd7c9307d399e2bb840ff844460c10f4fa53cfe6a6f30a354d30a0ae6a1e033b",
+          "validation": "61e54dbbb49dc9f79d245bd2e3a23380d7abd95bf0cf01d713353380b18d8c47"
+        },
+        "decoder": {
+          "train": "6e772e11875da13b3e31238135e33ceecbd719a0850fa5405a61d11c07c414f7",
+          "validation": "40912b553cb0c045485edab5034a802acb1a79294b3228ca1eab8a65dde82635"
+        },
+        "direct": {
+          "train": "fea8f1a8ac1cd24e88170a32232f45c2a1239130eb8ec1655156fc2d73c019c0",
+          "validation": "26e3ae3f8655681e75d2b16223644fa3ba769ecd2accd769d9891e01a1c41953"
+        },
+        "encoder": {
+          "train": "3c29e9fb387a0a115eddd514caaae26d0d9e613728c74ee0232278da3022c3d6",
+          "validation": "ba72920be1322e0c183a6930ddd31d0fc7a6f8e00845ea82423a138ada774e6f"
+        }
+      },
+      "specs": [
+        {
+          "id": "encoder",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 1000,
+          "steps": 200,
+          "world_seed": 0
+        },
+        {
+          "id": "core",
+          "lr": 0.003,
+          "role": "core",
+          "seed": 1001,
+          "steps": 1200,
+          "world_seed": 0
+        },
+        {
+          "id": "decoder",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 1002,
+          "steps": 200,
+          "world_seed": 0
+        },
+        {
+          "id": "direct",
+          "lr": 0.003,
+          "role": "direct",
+          "seed": 1003,
+          "steps": 1200,
+          "world_seed": 0
+        }
+      ],
+      "test": "0e642f65e3b963289069e92cb0e96d956c7c53c17cdfe8828c85df7aae4e4d04"
+    },
+    "1": {
+      "inputs": {
+        "core": {
+          "train": "3b3c7975eade7754b77d8656fa64383e206b77877f826f561910bc5b40612775",
+          "validation": "5ebcafb9e6d0d32cf37c5dd1640a44434b860aba5f3721db9ce05891270b3bcd"
+        },
+        "decoder": {
+          "train": "b5e332ee30de0cfcb96bf852f6e65bc2c76c6c35637930c1c8fdab89e61c3978",
+          "validation": "ce6e745690a5b37da71502ff3d9b467a70034649eafc05ecd640feee0f8ef25a"
+        },
+        "direct": {
+          "train": "8b90e5969b2938e474bc556c34beb0fb37647b159c730c3d0e429277cfcf005b",
+          "validation": "a39335b23f07871bab5eec054aef0c0b2dd055d9d087ce3b1a45a45b2e255788"
+        },
+        "encoder": {
+          "train": "eefa4b923f1085b593305852bad0d2308ef57401a8b5c401e16c6d8d9ebb86f6",
+          "validation": "eee346eccc3392f5da277d91c3670dd2f53c3e7b9eda5d7eb5feeb8df886bd10"
+        }
+      },
+      "specs": [
+        {
+          "id": "encoder",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 1004,
+          "steps": 200,
+          "world_seed": 1
+        },
+        {
+          "id": "core",
+          "lr": 0.003,
+          "role": "core",
+          "seed": 1005,
+          "steps": 1200,
+          "world_seed": 1
+        },
+        {
+          "id": "decoder",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 1006,
+          "steps": 200,
+          "world_seed": 1
+        },
+        {
+          "id": "direct",
+          "lr": 0.003,
+          "role": "direct",
+          "seed": 1007,
+          "steps": 1200,
+          "world_seed": 1
+        }
+      ],
+      "test": "bf5296ada984fff515c6d6475e5fd0f4801866aad14a9e1c018415ec6f1b7933"
+    },
+    "2": {
+      "inputs": {
+        "core": {
+          "train": "90e370c31699a255f53fe6b05acfb8440e5abccb4fc64438cf991414a2790d43",
+          "validation": "2daf60d25ff29ef0085308878cd847e3d4b726d807500ad0b8fad00f28f4835a"
+        },
+        "decoder": {
+          "train": "1a1feff5a066e260d57c160eb719c11adba5f337f919dacf394a158a5f2d97eb",
+          "validation": "0fef6e55e362b9b1616458729aaa3e7c3b2b78e9f6dd8697a818236c7ef11084"
+        },
+        "direct": {
+          "train": "10482c323ede571edd038063579b7c91f2ff5596b9383b1655278efe3a4df5ab",
+          "validation": "0ec074253ccb3b718463da4891d2e7e479d20664e0a47162b60d8480bc55b2db"
+        },
+        "encoder": {
+          "train": "91de0a71a8db34be0f777a49c63a59a9c99ac9c946f2040338de30d5fe972ed4",
+          "validation": "b3bdb919b0055bb0c878da0e62cb60c3eb393f9d047f195b2ea303f1c98ed434"
+        }
+      },
+      "specs": [
+        {
+          "id": "encoder",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 1008,
+          "steps": 200,
+          "world_seed": 2
+        },
+        {
+          "id": "core",
+          "lr": 0.003,
+          "role": "core",
+          "seed": 1009,
+          "steps": 1200,
+          "world_seed": 2
+        },
+        {
+          "id": "decoder",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 1010,
+          "steps": 200,
+          "world_seed": 2
+        },
+        {
+          "id": "direct",
+          "lr": 0.003,
+          "role": "direct",
+          "seed": 1011,
+          "steps": 1200,
+          "world_seed": 2
+        }
+      ],
+      "test": "6ccaa05e31418fa2b39615de927a0927a23a68c32215b407df05eddda9fa2870"
+    },
+    "97": {
+      "inputs": {
+        "core": {
+          "train": "403e897ee1067524af0f1c0ef4a7cac5a3ad7e8da1cdc84ea4266c91dffce0d1",
+          "validation": "8aaaea99f6ec46b84e5efd887e0a9d757712e749e3d35f906a870690b48f0447"
+        },
+        "decoder": {
+          "train": "da4dae2f0692efa75ce9dc8c26b3199b57d038de1db7422612e0a8e99bb86849",
+          "validation": "a80206bad3667b9ab6ef6eae5c012605fc62b6f60a0c4fe1e4399c13ab08bb50"
+        },
+        "direct": {
+          "train": "e36c9be0096879fe448b22eaac33cfef61c86410572afa0cf4a7fdac0b482bdf",
+          "validation": "470e7719a5a67bd5461eefd145871976f2809bfbd3380d6099d0073132f6d3c1"
+        },
+        "encoder": {
+          "train": "cce8ffccd03539d910336987fa8259e99296f24928a3986347b3c127d959bc2e",
+          "validation": "c9dc11d1fb07f8656fe8abe77cec6c1afd5dd727ab5777e8aa893d1a4abb5630"
+        }
+      },
+      "specs": [
+        {
+          "id": "encoder",
+          "lr": 0.003,
+          "role": "encoder",
+          "seed": 1388,
+          "steps": 200,
+          "world_seed": 97
+        },
+        {
+          "id": "core",
+          "lr": 0.003,
+          "role": "core",
+          "seed": 1389,
+          "steps": 1200,
+          "world_seed": 97
+        },
+        {
+          "id": "decoder",
+          "lr": 0.003,
+          "role": "decoder",
+          "seed": 1390,
+          "steps": 200,
+          "world_seed": 97
+        },
+        {
+          "id": "direct",
+          "lr": 0.003,
+          "role": "direct",
+          "seed": 1391,
+          "steps": 1200,
+          "world_seed": 97
+        }
+      ],
+      "test": null
+    }
+  },
+  "schema": "reasoning.v1",
+  "selection": "minimum own validation loss every 100 steps, earliest tie",
+  "shared_ceiling_seconds": 14400,
+  "source_files": {
+    "scripts/interchangeable_bits.py": "41d67226db3535c24cf18d24f6fb1c4366a7c7cdf06c3d837e2dc91d1d2c22dc",
+    "scripts/interchangeable_bits_store.py": "4ffc135f04a6ec57b25a90b42f6ea15bf58b6f6802d3297b2cbbc9031c1a54b8",
+    "scripts/reasoning/codecs.py": "6603d37619eb66c90c0bbb8f4ff66460792fe079f86f2cb29515d0e3ad23f0a9",
+    "scripts/reasoning/routes.py": "1f03ee863c8f91b3d0640b0e1e24583448d8a947a8ac4df111daed8677da9c03",
+    "scripts/reasoning/run.py": "7842ed4c688ae57f7e73f0aab7e71846e9d26c2105b26a2b61d2b3b9a754a533",
+    "scripts/reasoning/stats.py": "85a986718ef158206109b3cf0b2ec4b2673c867a0e6380c2814823bffea5d527",
+    "scripts/reasoning/tools.py": "e355a347d39b63de2650dcd4702c51e3136b63a100f701c823219a73f3a03625",
+    "scripts/swaps/run.py": "adf59e493342b1152857a1f3e91589a2aa740c653b3c799b11dea95df31efe7b",
+    "scripts/swaps/summary.py": "ce9c497f130129f304ac54a955c1bd67ba3ec66515e3977ae04f14614e83db3c",
+    "src/trashpanda/train.py": "83d8150c08891f2856b6fd1aeab4c577d6acc318efb0e19629e72cce11abd996"
+  },
+  "study": "tools",
+  "torch": "2.14.1+cu130"
+}

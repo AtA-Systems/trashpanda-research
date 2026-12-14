@@ -1,0 +1,472 @@
+{
+  "design": {
+    "alignment": "Fit clean hidden rows X -> Y on support prefix, no intercept, CPU float64 solve (X.T X + ridge I) W = X.T Y. Apply W in model precision before target head.",
+    "controls": {
+      "full": "oracle ridge on all 64 clean IDs, including heldout",
+      "ols16": "CPU float64 Moore-Penrose pinv(X) @ Y on first 16, no ridge",
+      "raw": "target head without alignment",
+      "self": "source head",
+      "shuffled": "ridge on first 16, target rows deranged by random.Random rejection sampling, same permutation in both directions"
+    },
+    "directions": [
+      "AB",
+      "BA"
+    ],
+    "examples": {
+      "test": 4096,
+      "train": 4096,
+      "validation": 1024
+    },
+    "model": "32 -> 64 tanh -> 16 tanh -> linear 16; mean of two 8-class cross-entropies",
+    "partition": "Successive random.Random samples without replacement p,q of range(8); offset d then i: (p[i], q[(i+d)%8]); support d=0..3, heldout d=4..7.",
+    "prefixes": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "ridge": 0.1,
+    "sampling": "Equal counts shuffled with random.Random; test shares order across domains and uses only the 32 IDs withheld from alignment.",
+    "seeds": {
+      "base": "600000 + 1000*replicate",
+      "book": "model + 10",
+      "model": "base + domain index (A=0,B=1)",
+      "noise": "split seed + 20; model + 320 for test",
+      "order": "split seed; base + 300 for test",
+      "partition": "base + 400",
+      "shuffled": "base + 401",
+      "train": "model + 100",
+      "validation": "model + 200"
+    },
+    "sensory": "Concatenate two rows of the domain bits.book; add sum of four independent uniform integers in [-3,3] / 64 per coordinate (Python random.Random.choices).",
+    "task": "Exact ID 8*first + second, ordered factors in 0..7. Both domains learn all 64 IDs.",
+    "training": {
+      "batch": 128,
+      "batches": "128 draws with replacement, random.Random(model seed * 1000003 + step)",
+      "clip_norm": 1,
+      "lr": 0.003,
+      "optimizer": "AdamW",
+      "selection": "first minimum validation loss every 100 steps",
+      "steps": 1200,
+      "weight_decay": 0
+    }
+  },
+  "gpu": "Tesla T4",
+  "optimizer": "AdamW, batch 128, clip 1, zero decay",
+  "pilot": "97: 4 vs 2/save/fresh-process/2, rtol=1e-5 atol=1e-6",
+  "primary": "Mean over seeds and both directions of held-out exact ID accuracy at 16 pairs minus unaligned accuracy, percentage points",
+  "runs": {
+    "0": {
+      "heldout": [
+        54,
+        60,
+        7,
+        32,
+        21,
+        10,
+        43,
+        25,
+        52,
+        63,
+        0,
+        37,
+        18,
+        11,
+        41,
+        30,
+        55,
+        56,
+        5,
+        34,
+        19,
+        9,
+        46,
+        28,
+        48,
+        61,
+        2,
+        35,
+        17,
+        14,
+        44,
+        31
+      ],
+      "inputs": {
+        "A": {
+          "train": "c0836661fd9663783da637e376d71477a1d724c459ecae3c87ebf8a1362e9009",
+          "validation": "a60384772f2222a0e7f9d1d53a04b882315ee3b0cbfb5c44aa72a5ffd645a860"
+        },
+        "B": {
+          "train": "ef624fdb0154ae7097ae5fd0d745c2525a30eb24e0ff6cc2dcd23bb8e5fb2364",
+          "validation": "e6cb890841fdca8b29aca9b513e00fb79ac9a881daf1a1b6085491aeb8ce59ce"
+        }
+      },
+      "specs": [
+        {
+          "book_seed": 600010,
+          "id": "A",
+          "lr": 0.003,
+          "role": "classifier",
+          "seed": 600000,
+          "steps": 1200
+        },
+        {
+          "book_seed": 600011,
+          "id": "B",
+          "lr": 0.003,
+          "role": "classifier",
+          "seed": 600001,
+          "steps": 1200
+        }
+      ],
+      "support": [
+        53,
+        58,
+        3,
+        33,
+        22,
+        12,
+        47,
+        24,
+        50,
+        59,
+        1,
+        38,
+        20,
+        15,
+        40,
+        29,
+        51,
+        57,
+        6,
+        36,
+        23,
+        8,
+        45,
+        26,
+        49,
+        62,
+        4,
+        39,
+        16,
+        13,
+        42,
+        27
+      ],
+      "test": "f66a5194b2dfc73bada8ee4cbfa1432ade2b28cf504fff785ccf6f1f15b6a99e"
+    },
+    "1": {
+      "heldout": [
+        28,
+        54,
+        23,
+        41,
+        11,
+        37,
+        2,
+        56,
+        30,
+        55,
+        17,
+        43,
+        13,
+        34,
+        0,
+        60,
+        31,
+        49,
+        19,
+        45,
+        10,
+        32,
+        4,
+        62,
+        25,
+        51,
+        21,
+        42,
+        8,
+        36,
+        6,
+        63
+      ],
+      "inputs": {
+        "A": {
+          "train": "d5d45af30191e84be6e503bd8a5f10c4cdba50d775aa5f9ed507af746f0497e0",
+          "validation": "a0fda2eb84beae179a2b2e2cebc94a5a383f584d422642fe37b631d3d9c38d99"
+        },
+        "B": {
+          "train": "4d9b0b0d5c8353b7fd5c2f57d64e63ad1e2601765838840520ceab197dd693ec",
+          "validation": "3ece06d3570cdadc4ded53df3db6dad9559b335f161e716ac06442d14836ea19"
+        }
+      },
+      "specs": [
+        {
+          "book_seed": 601010,
+          "id": "A",
+          "lr": 0.003,
+          "role": "classifier",
+          "seed": 601000,
+          "steps": 1200
+        },
+        {
+          "book_seed": 601011,
+          "id": "B",
+          "lr": 0.003,
+          "role": "classifier",
+          "seed": 601001,
+          "steps": 1200
+        }
+      ],
+      "support": [
+        27,
+        53,
+        18,
+        40,
+        12,
+        38,
+        7,
+        57,
+        29,
+        50,
+        16,
+        44,
+        14,
+        39,
+        1,
+        59,
+        26,
+        48,
+        20,
+        46,
+        15,
+        33,
+        3,
+        61,
+        24,
+        52,
+        22,
+        47,
+        9,
+        35,
+        5,
+        58
+      ],
+      "test": "238e38044999aea847b8b176e24b779d65f8e9980aa2aa0dc0a5b8b4b5cd841b"
+    },
+    "2": {
+      "heldout": [
+        12,
+        6,
+        41,
+        27,
+        21,
+        56,
+        34,
+        55,
+        14,
+        1,
+        43,
+        29,
+        16,
+        58,
+        39,
+        52,
+        9,
+        3,
+        45,
+        24,
+        18,
+        63,
+        36,
+        54,
+        11,
+        5,
+        40,
+        26,
+        23,
+        60,
+        38,
+        49
+      ],
+      "inputs": {
+        "A": {
+          "train": "690b318f9c97280ef5eaf19fb23130a7e412038058cd8d80e64b90300de99676",
+          "validation": "d2b11f42440af0e4bdeda982e49aa7dbbfe284a5439f416612eece2dfb31aeee"
+        },
+        "B": {
+          "train": "4e062b15fc3bb600f046a817cd104fc7329a470f3644423cd6e94278d0ec8c61",
+          "validation": "51618610e61e4fac0b5c01b859320686bbfa8ad3ce29191a917c49e2aaf48dfb"
+        }
+      },
+      "specs": [
+        {
+          "book_seed": 602010,
+          "id": "A",
+          "lr": 0.003,
+          "role": "classifier",
+          "seed": 602000,
+          "steps": 1200
+        },
+        {
+          "book_seed": 602011,
+          "id": "B",
+          "lr": 0.003,
+          "role": "classifier",
+          "seed": 602001,
+          "steps": 1200
+        }
+      ],
+      "support": [
+        13,
+        0,
+        42,
+        31,
+        20,
+        62,
+        33,
+        51,
+        8,
+        2,
+        47,
+        28,
+        22,
+        57,
+        35,
+        53,
+        10,
+        7,
+        44,
+        30,
+        17,
+        59,
+        37,
+        48,
+        15,
+        4,
+        46,
+        25,
+        19,
+        61,
+        32,
+        50
+      ],
+      "test": "e6de8f6490b64509b8dd7d9394e84b6f9f4c0b72f6ddd67e52851c632afb19ed"
+    },
+    "97": {
+      "heldout": [
+        44,
+        32,
+        26,
+        1,
+        21,
+        62,
+        51,
+        15,
+        40,
+        34,
+        25,
+        5,
+        22,
+        59,
+        55,
+        12,
+        42,
+        33,
+        29,
+        6,
+        19,
+        63,
+        52,
+        8,
+        41,
+        37,
+        30,
+        3,
+        23,
+        60,
+        48,
+        10
+      ],
+      "inputs": {
+        "A": {
+          "train": "aaf25ee1f5ddebd6ab9ae656cb0e644f843eea1650ef9eb911cffb9fa663e6f9",
+          "validation": "fccad402766413f030fffb0d1b8d23d781b57a3488e50a65641a91af8746aae3"
+        },
+        "B": {
+          "train": "caea033409cb0512b9b6c3344733b0b96b83ccaeb276cae704aa80b84cd06836",
+          "validation": "e5a539b60b5c4e540fa805068c1184111f87cb4492cf481c939bc321526ead2a"
+        }
+      },
+      "specs": [
+        {
+          "book_seed": 697010,
+          "id": "A",
+          "lr": 0.003,
+          "role": "classifier",
+          "seed": 697000,
+          "steps": 1200
+        },
+        {
+          "book_seed": 697011,
+          "id": "B",
+          "lr": 0.003,
+          "role": "classifier",
+          "seed": 697001,
+          "steps": 1200
+        }
+      ],
+      "support": [
+        45,
+        38,
+        27,
+        7,
+        20,
+        56,
+        50,
+        9,
+        46,
+        35,
+        31,
+        4,
+        16,
+        58,
+        49,
+        13,
+        43,
+        39,
+        28,
+        0,
+        18,
+        57,
+        53,
+        14,
+        47,
+        36,
+        24,
+        2,
+        17,
+        61,
+        54,
+        11
+      ],
+      "test": null
+    }
+  },
+  "schema": "transfer.v1",
+  "selection": "Earliest minimum of own validation loss every 100 steps",
+  "shared_ceiling_seconds": 14400,
+  "source_files": {
+    "scripts/interchangeable_bits.py": "41d67226db3535c24cf18d24f6fb1c4366a7c7cdf06c3d837e2dc91d1d2c22dc",
+    "scripts/interchangeable_bits_store.py": "4ffc135f04a6ec57b25a90b42f6ea15bf58b6f6802d3297b2cbbc9031c1a54b8",
+    "scripts/swaps/run.py": "adf59e493342b1152857a1f3e91589a2aa740c653b3c799b11dea95df31efe7b",
+    "scripts/swaps/summary.py": "ce9c497f130129f304ac54a955c1bd67ba3ec66515e3977ae04f14614e83db3c",
+    "scripts/swaps/transfer.py": "63a550bc550056c125926caf8a26df01c82f68cae72c6d58d63e53eda770d16d",
+    "scripts/swaps/transfer_run.py": "9138060ad83db588133c0e2bb36d1c9f78f2ea7fad67bde674f9b9a7f7821046",
+    "scripts/swaps/transfer_stats.py": "66ab79ec8f50cc84ed1dd2ef32cb52b4ff712da8f82bfb739b03c2643a893dda",
+    "src/trashpanda/train.py": "83d8150c08891f2856b6fd1aeab4c577d6acc318efb0e19629e72cce11abd996"
+  },
+  "study": "transfer",
+  "torch": "2.14.1+cu130",
+  "uncertainty": "4000 paired meaning-cluster bootstrap draws within seed; RNG 0"
+}

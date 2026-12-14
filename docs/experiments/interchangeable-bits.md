@@ -1,5 +1,7 @@
 # First interchangeable-bits experiment
 
+[Completed v2 results and comparison matrix](../../reports/cognition/interchangeable-bits/RESULTS.md)
+
 ## Scope and question
 
 This replaces the unexecuted channel-advantage draft. The objective is **independent
@@ -56,7 +58,7 @@ There is no pipeline-accuracy-based selection or partner-specific calibration.
 - Training2,048 examples/component; validation512; test seed88001.
 - Fixed800 encoder or1,200 decoder updates, batch128, AdamW learning rate0.003,
   weight decay0, default betas, gradient norm clip1, no dropout/scheduler.
-- Validate/persist every100updates; retain two receipt-verified recovery boundaries.
+- Validate and persist every 100 updates. Each recovery bundle includes the selected best weights. Verify the new bundle and its manifest before removing its predecessor.
 - Twelve components total: five per primary role plus one private-basis negative
   control per role. Optimizer/data-cursor recovery is verified before research.
 
@@ -101,24 +103,45 @@ reasoning. Those can be layered in later.
 
 ## Reproducibility and execution gates
 
-Implementation: `scripts/interchangeable_bits.py`; fresh-process CUDA/Drive pilot:
-`scripts/interchangeable_bits_pilot.py`. Source/config/data hashes are recorded in
-`reports/cognition/interchangeable-bits/plan.json` before research training. Tensor
-values are generated with integer RNG and dyadic noise, then hashed byte-for-byte.
-GPU execution refuses source/data/hardware mismatches.
+The original mount-based `reports/cognition/interchangeable-bits/plan.json` was
+not executed. The revised [plan](../../reports/cognition/interchangeable-bits/plan-v2.json)
+changes the storage protocol, source manifest, plan version and time budget only.
+Component specifications, split hashes, training, selection and evaluation remain
+unchanged. The workers check the plan file digest, source hashes, T4 model and
+PyTorch version. Data generated with integer RNG and dyadic noise is hashed
+byte-for-byte before use.
 
-A separate seed97 pilot checks uninterrupted4updates versus2/save/Drive/fresh
-process/2 for both roles, including optimizer and selected weights, at declared
-rtol1e-5/atol1e-6. It also times100updates at the largest hidden width. It does not
-report research quality or change hyperparameters. A conservative full-study
-estimate adds3×timed training,2,400seconds publication allowance and900seconds
-evaluation allowance; reject launch if this does not fit the remaining budget.
+**Execution order.** Run `scripts.interchangeable_bits_pilot` as a module twice,
+first `--phase initial` and then `--phase resume` in a fresh process. Both take
+`--plan PATH --plan-sha256 SHA256 --root WORK`. Seed 97 checks uninterrupted
+4 updates against 2/save/restore/2 for both roles, including optimizer state and
+selected weights (rtol 1e-5, atol 1e-6). It also times 100 updates at the largest
+width. The pilot neither reports research quality nor tunes hyperparameters.
 
-The authorized ceiling is **four hours total on T4**, including setup, consent,
-pilots, failures and evaluation. Start one deadline at the first allocation;
-never reset it for a replacement. No automatic extension or upgrade. A supervisor
-and endpoint-scoped stop enforce the deadline. Keep checkpoints on Drive; download
-only verified reports/logs. Stop at the deadline even if results are incomplete.
+Run `python -m scripts.interchangeable_bits run` with the same plan arguments,
+`--device cuda` and `--deadline UNIX_SECONDS`. The v2 allocation has a new
+**two-hour total T4 ceiling**, including setup, pilots, failures and evaluation.
+Do not reset its deadline on restart or upgrade the GPU. The launch estimate
+uses 3× extrapolated pilot time plus 2,400 seconds for publication and 900 for
+evaluation. A controller must enforce the deadline independently and release
+the runtime once the reports are verified. Use one CPU thread, strict deterministic
+algorithms and `CUBLAS_WORKSPACE_CONFIG=:4096:8`.
 
-Earlier experiments and their frozen reports remain unchanged. The prior
-text/symbol/bandwidth comparison has not run and is not part of this study.
+**Controller contract.** `scripts/interchangeable_bits_store.py` exchanges one
+newline-delimited JSON request/response at a time. Workers write `STORE ` followed
+by a request on stdout; progress goes to stderr. Use a dedicated namespace per
+plan. No filesystem mount or cloud credentials are needed on the worker.
+
+- `get` with `component` returns `{"ok":true,"data":null}` only if absent;
+  otherwise return `ok:true`, base64 `data` and its hex `sha256` on stdin.
+- `put` adds `generation`, `data` and `sha256` to the request. Verify the bytes,
+  durably publish and read back the object and manifest, then return `ok:true`
+  and the matching `sha256`. Reject stale or conflicting writes. The pilot and
+  reports use generation 1; component generations are optimizer steps.
+- Keep one committed bundle per component. Publish `results` before `complete`;
+  check the marker's `results_sha256` against the exact downloaded bytes before
+  running `python -m scripts.interchangeable_bits_summary --raw FILE --output FILE`.
+  A restart reuses committed results rather than evaluating again.
+
+See `tests/test_interchangeable_bits.py` for a simulated controller and interrupted
+acknowledgements. The prior text/symbol/bandwidth comparison is not part of this study.

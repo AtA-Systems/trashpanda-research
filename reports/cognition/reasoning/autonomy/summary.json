@@ -1,0 +1,5476 @@
+{
+  "all": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 12288,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 4096,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 4096,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 4096,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 78.6376953125,
+        "beneficial_cases": 0,
+        "delta_pp": -21.3623046875,
+        "errors": 2625,
+        "harmful_cases": 2625,
+        "n": 12288,
+        "paired_ci_pp": [
+          -22.078450520833332,
+          -20.613403320312496
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 78.9306640625,
+            "beneficial_cases": 0,
+            "delta_pp": -21.0693359375,
+            "errors": 863,
+            "harmful_cases": 863,
+            "n": 4096,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 78.3447265625,
+            "beneficial_cases": 0,
+            "delta_pp": -21.6552734375,
+            "errors": 887,
+            "harmful_cases": 887,
+            "n": 4096,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 78.6376953125,
+            "beneficial_cases": 0,
+            "delta_pp": -21.3623046875,
+            "errors": 875,
+            "harmful_cases": 875,
+            "n": 4096,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          78.9306640625,
+          78.3447265625,
+          78.6376953125
+        ],
+        "seed_accuracy_pct_range": [
+          78.3447265625,
+          78.9306640625
+        ],
+        "seed_delta_pp": [
+          -21.0693359375,
+          -21.6552734375,
+          -21.3623046875
+        ],
+        "seed_delta_pp_range": [
+          -21.6552734375,
+          -21.0693359375
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 13.3544921875,
+        "beneficial_cases": 0,
+        "delta_pp": -86.6455078125,
+        "errors": 10647,
+        "harmful_cases": 10647,
+        "n": 12288,
+        "paired_ci_pp": [
+          -87.2235107421875,
+          -86.03515625
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 13.37890625,
+            "beneficial_cases": 0,
+            "delta_pp": -86.62109375,
+            "errors": 3548,
+            "harmful_cases": 3548,
+            "n": 4096,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 12.98828125,
+            "beneficial_cases": 0,
+            "delta_pp": -87.01171875,
+            "errors": 3564,
+            "harmful_cases": 3564,
+            "n": 4096,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 13.6962890625,
+            "beneficial_cases": 0,
+            "delta_pp": -86.3037109375,
+            "errors": 3535,
+            "harmful_cases": 3535,
+            "n": 4096,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          13.37890625,
+          12.98828125,
+          13.6962890625
+        ],
+        "seed_accuracy_pct_range": [
+          12.98828125,
+          13.6962890625
+        ],
+        "seed_delta_pp": [
+          -86.62109375,
+          -87.01171875,
+          -86.3037109375
+        ],
+        "seed_delta_pp_range": [
+          -87.01171875,
+          -86.3037109375
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 11.222330729166666,
+        "beneficial_cases": 0,
+        "delta_pp": -88.77766927083333,
+        "errors": 10909,
+        "harmful_cases": 10909,
+        "n": 12288,
+        "paired_ci_pp": [
+          -89.3231201171875,
+          -88.21614583333333
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 11.2060546875,
+            "beneficial_cases": 0,
+            "delta_pp": -88.7939453125,
+            "errors": 3637,
+            "harmful_cases": 3637,
+            "n": 4096,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 11.2060546875,
+            "beneficial_cases": 0,
+            "delta_pp": -88.7939453125,
+            "errors": 3637,
+            "harmful_cases": 3637,
+            "n": 4096,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 11.2548828125,
+            "beneficial_cases": 0,
+            "delta_pp": -88.7451171875,
+            "errors": 3635,
+            "harmful_cases": 3635,
+            "n": 4096,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          11.2060546875,
+          11.2060546875,
+          11.2548828125
+        ],
+        "seed_accuracy_pct_range": [
+          11.2060546875,
+          11.2548828125
+        ],
+        "seed_delta_pp": [
+          -88.7939453125,
+          -88.7939453125,
+          -88.7451171875
+        ],
+        "seed_delta_pp_range": [
+          -88.7939453125,
+          -88.7451171875
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 12288,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 4096,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 4096,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 4096,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 49140,
+      "exact_call_sequences": 12288,
+      "exact_calls": 49140,
+      "exact_time": 12288,
+      "exact_trace": 12288,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 3.9990234375,
+      "missing_calls": 0,
+      "n": 12288,
+      "premature": 0,
+      "required_calls": 49140,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 167,
+      "perturbed_oracle_correct": 9533,
+      "perturbed_oracle_timeouts": 923,
+      "perturbed_zero_add": 205,
+      "perturbed_zero_add_mismatches": 167
+    }
+  },
+  "depth-0": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1368,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 456,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 456,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 456,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1368,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 456,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 456,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 456,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 38.01169590643275,
+        "beneficial_cases": 0,
+        "delta_pp": -61.98830409356725,
+        "errors": 848,
+        "harmful_cases": 848,
+        "n": 1368,
+        "paired_ci_pp": [
+          -64.47368421052632,
+          -59.50292397660818
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 33.55263157894737,
+            "beneficial_cases": 0,
+            "delta_pp": -66.44736842105263,
+            "errors": 303,
+            "harmful_cases": 303,
+            "n": 456,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 36.8421052631579,
+            "beneficial_cases": 0,
+            "delta_pp": -63.1578947368421,
+            "errors": 288,
+            "harmful_cases": 288,
+            "n": 456,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 43.64035087719298,
+            "beneficial_cases": 0,
+            "delta_pp": -56.35964912280702,
+            "errors": 257,
+            "harmful_cases": 257,
+            "n": 456,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          33.55263157894737,
+          36.8421052631579,
+          43.64035087719298
+        ],
+        "seed_accuracy_pct_range": [
+          33.55263157894737,
+          43.64035087719298
+        ],
+        "seed_delta_pp": [
+          -66.44736842105263,
+          -63.1578947368421,
+          -56.35964912280702
+        ],
+        "seed_delta_pp_range": [
+          -66.44736842105263,
+          -56.35964912280702
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 13.742690058479532,
+        "beneficial_cases": 0,
+        "delta_pp": -86.25730994152048,
+        "errors": 1180,
+        "harmful_cases": 1180,
+        "n": 1368,
+        "paired_ci_pp": [
+          -88.08479532163743,
+          -84.4298245614035
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 13.596491228070175,
+            "beneficial_cases": 0,
+            "delta_pp": -86.40350877192982,
+            "errors": 394,
+            "harmful_cases": 394,
+            "n": 456,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 12.93859649122807,
+            "beneficial_cases": 0,
+            "delta_pp": -87.06140350877193,
+            "errors": 397,
+            "harmful_cases": 397,
+            "n": 456,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 14.692982456140351,
+            "beneficial_cases": 0,
+            "delta_pp": -85.30701754385964,
+            "errors": 389,
+            "harmful_cases": 389,
+            "n": 456,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          13.596491228070175,
+          12.93859649122807,
+          14.692982456140351
+        ],
+        "seed_accuracy_pct_range": [
+          12.93859649122807,
+          14.692982456140351
+        ],
+        "seed_delta_pp": [
+          -86.40350877192982,
+          -87.06140350877193,
+          -85.30701754385964
+        ],
+        "seed_delta_pp_range": [
+          -87.06140350877193,
+          -85.30701754385964
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1368,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 456,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 456,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 456,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 0,
+      "exact_call_sequences": 1368,
+      "exact_calls": 0,
+      "exact_time": 1368,
+      "exact_trace": 1368,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 0.0,
+      "missing_calls": 0,
+      "n": 1368,
+      "premature": 0,
+      "required_calls": 0,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 0,
+      "perturbed_oracle_correct": 1368,
+      "perturbed_oracle_timeouts": 0,
+      "perturbed_zero_add": 0,
+      "perturbed_zero_add_mismatches": 0
+    }
+  },
+  "depth-1": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 50.10989010989011,
+        "beneficial_cases": 0,
+        "delta_pp": -49.89010989010989,
+        "errors": 681,
+        "harmful_cases": 681,
+        "n": 1365,
+        "paired_ci_pp": [
+          -52.45421245421246,
+          -47.17948717948718
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 47.472527472527474,
+            "beneficial_cases": 0,
+            "delta_pp": -52.527472527472526,
+            "errors": 239,
+            "harmful_cases": 239,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 52.08791208791209,
+            "beneficial_cases": 0,
+            "delta_pp": -47.91208791208791,
+            "errors": 218,
+            "harmful_cases": 218,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 50.76923076923077,
+            "beneficial_cases": 0,
+            "delta_pp": -49.23076923076923,
+            "errors": 224,
+            "harmful_cases": 224,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          47.472527472527474,
+          52.08791208791209,
+          50.76923076923077
+        ],
+        "seed_accuracy_pct_range": [
+          47.472527472527474,
+          52.08791208791209
+        ],
+        "seed_delta_pp": [
+          -52.527472527472526,
+          -47.91208791208791,
+          -49.23076923076923
+        ],
+        "seed_delta_pp_range": [
+          -52.527472527472526,
+          -47.91208791208791
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 9.89010989010989,
+        "beneficial_cases": 0,
+        "delta_pp": -90.1098901098901,
+        "errors": 1230,
+        "harmful_cases": 1230,
+        "n": 1365,
+        "paired_ci_pp": [
+          -91.79487179487178,
+          -88.49816849816848
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 10.989010989010989,
+            "beneficial_cases": 0,
+            "delta_pp": -89.01098901098901,
+            "errors": 405,
+            "harmful_cases": 405,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 9.89010989010989,
+            "beneficial_cases": 0,
+            "delta_pp": -90.10989010989012,
+            "errors": 410,
+            "harmful_cases": 410,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 8.791208791208792,
+            "beneficial_cases": 0,
+            "delta_pp": -91.20879120879121,
+            "errors": 415,
+            "harmful_cases": 415,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          10.989010989010989,
+          9.89010989010989,
+          8.791208791208792
+        ],
+        "seed_accuracy_pct_range": [
+          8.791208791208792,
+          10.989010989010989
+        ],
+        "seed_delta_pp": [
+          -89.01098901098901,
+          -90.10989010989012,
+          -91.20879120879121
+        ],
+        "seed_delta_pp_range": [
+          -91.20879120879121,
+          -89.01098901098901
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 4.761904761904762,
+        "beneficial_cases": 0,
+        "delta_pp": -95.23809523809524,
+        "errors": 1300,
+        "harmful_cases": 1300,
+        "n": 1365,
+        "paired_ci_pp": [
+          -96.33699633699634,
+          -94.06593406593407
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 4.175824175824176,
+            "beneficial_cases": 0,
+            "delta_pp": -95.82417582417582,
+            "errors": 436,
+            "harmful_cases": 436,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 3.956043956043956,
+            "beneficial_cases": 0,
+            "delta_pp": -96.04395604395604,
+            "errors": 437,
+            "harmful_cases": 437,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 6.153846153846154,
+            "beneficial_cases": 0,
+            "delta_pp": -93.84615384615384,
+            "errors": 427,
+            "harmful_cases": 427,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          4.175824175824176,
+          3.956043956043956,
+          6.153846153846154
+        ],
+        "seed_accuracy_pct_range": [
+          3.956043956043956,
+          6.153846153846154
+        ],
+        "seed_delta_pp": [
+          -95.82417582417582,
+          -96.04395604395604,
+          -93.84615384615384
+        ],
+        "seed_delta_pp_range": [
+          -96.04395604395604,
+          -93.84615384615384
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 1365,
+      "exact_call_sequences": 1365,
+      "exact_calls": 1365,
+      "exact_time": 1365,
+      "exact_trace": 1365,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 1.0,
+      "missing_calls": 0,
+      "n": 1365,
+      "premature": 0,
+      "required_calls": 1365,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 55,
+      "perturbed_oracle_correct": 643,
+      "perturbed_oracle_timeouts": 369,
+      "perturbed_zero_add": 71,
+      "perturbed_zero_add_mismatches": 55
+    }
+  },
+  "depth-2": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 60.43956043956044,
+        "beneficial_cases": 0,
+        "delta_pp": -39.56043956043956,
+        "errors": 540,
+        "harmful_cases": 540,
+        "n": 1365,
+        "paired_ci_pp": [
+          -42.124542124542124,
+          -37.06959706959707
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 60.879120879120876,
+            "beneficial_cases": 0,
+            "delta_pp": -39.120879120879124,
+            "errors": 178,
+            "harmful_cases": 178,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 60.65934065934066,
+            "beneficial_cases": 0,
+            "delta_pp": -39.34065934065934,
+            "errors": 179,
+            "harmful_cases": 179,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 59.78021978021978,
+            "beneficial_cases": 0,
+            "delta_pp": -40.21978021978022,
+            "errors": 183,
+            "harmful_cases": 183,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          60.879120879120876,
+          60.65934065934066,
+          59.78021978021978
+        ],
+        "seed_accuracy_pct_range": [
+          59.78021978021978,
+          60.879120879120876
+        ],
+        "seed_delta_pp": [
+          -39.120879120879124,
+          -39.34065934065934,
+          -40.21978021978022
+        ],
+        "seed_delta_pp_range": [
+          -40.21978021978022,
+          -39.120879120879124
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 10.476190476190476,
+        "beneficial_cases": 0,
+        "delta_pp": -89.52380952380952,
+        "errors": 1222,
+        "harmful_cases": 1222,
+        "n": 1365,
+        "paired_ci_pp": [
+          -91.2087912087912,
+          -87.83882783882784
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 10.76923076923077,
+            "beneficial_cases": 0,
+            "delta_pp": -89.23076923076923,
+            "errors": 406,
+            "harmful_cases": 406,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 9.89010989010989,
+            "beneficial_cases": 0,
+            "delta_pp": -90.10989010989012,
+            "errors": 410,
+            "harmful_cases": 410,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 10.76923076923077,
+            "beneficial_cases": 0,
+            "delta_pp": -89.23076923076923,
+            "errors": 406,
+            "harmful_cases": 406,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          10.76923076923077,
+          9.89010989010989,
+          10.76923076923077
+        ],
+        "seed_accuracy_pct_range": [
+          9.89010989010989,
+          10.76923076923077
+        ],
+        "seed_delta_pp": [
+          -89.23076923076923,
+          -90.10989010989012,
+          -89.23076923076923
+        ],
+        "seed_delta_pp_range": [
+          -90.10989010989012,
+          -89.23076923076923
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 82.4908424908425,
+        "beneficial_cases": 0,
+        "delta_pp": -17.509157509157507,
+        "errors": 239,
+        "harmful_cases": 239,
+        "n": 1365,
+        "paired_ci_pp": [
+          -19.56043956043956,
+          -15.604395604395604
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 83.07692307692308,
+            "beneficial_cases": 0,
+            "delta_pp": -16.923076923076923,
+            "errors": 77,
+            "harmful_cases": 77,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 83.95604395604396,
+            "beneficial_cases": 0,
+            "delta_pp": -16.043956043956044,
+            "errors": 73,
+            "harmful_cases": 73,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 80.43956043956044,
+            "beneficial_cases": 0,
+            "delta_pp": -19.560439560439562,
+            "errors": 89,
+            "harmful_cases": 89,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          83.07692307692308,
+          83.95604395604396,
+          80.43956043956044
+        ],
+        "seed_accuracy_pct_range": [
+          80.43956043956044,
+          83.95604395604396
+        ],
+        "seed_delta_pp": [
+          -16.923076923076923,
+          -16.043956043956044,
+          -19.560439560439562
+        ],
+        "seed_delta_pp_range": [
+          -19.560439560439562,
+          -16.043956043956044
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 2730,
+      "exact_call_sequences": 1365,
+      "exact_calls": 2730,
+      "exact_time": 1365,
+      "exact_trace": 1365,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 2.0,
+      "missing_calls": 0,
+      "n": 1365,
+      "premature": 0,
+      "required_calls": 2730,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 32,
+      "perturbed_oracle_correct": 805,
+      "perturbed_oracle_timeouts": 227,
+      "perturbed_zero_add": 42,
+      "perturbed_zero_add_mismatches": 32
+    }
+  },
+  "depth-3": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 71.06227106227107,
+        "beneficial_cases": 0,
+        "delta_pp": -28.937728937728938,
+        "errors": 395,
+        "harmful_cases": 395,
+        "n": 1365,
+        "paired_ci_pp": [
+          -31.428571428571427,
+          -26.593406593406595
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 70.32967032967034,
+            "beneficial_cases": 0,
+            "delta_pp": -29.67032967032967,
+            "errors": 135,
+            "harmful_cases": 135,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 72.96703296703296,
+            "beneficial_cases": 0,
+            "delta_pp": -27.032967032967033,
+            "errors": 123,
+            "harmful_cases": 123,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 69.89010989010988,
+            "beneficial_cases": 0,
+            "delta_pp": -30.10989010989011,
+            "errors": 137,
+            "harmful_cases": 137,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          70.32967032967034,
+          72.96703296703296,
+          69.89010989010988
+        ],
+        "seed_accuracy_pct_range": [
+          69.89010989010988,
+          72.96703296703296
+        ],
+        "seed_delta_pp": [
+          -29.67032967032967,
+          -27.032967032967033,
+          -30.10989010989011
+        ],
+        "seed_delta_pp_range": [
+          -30.10989010989011,
+          -27.032967032967033
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 9.157509157509159,
+        "beneficial_cases": 0,
+        "delta_pp": -90.84249084249085,
+        "errors": 1240,
+        "harmful_cases": 1240,
+        "n": 1365,
+        "paired_ci_pp": [
+          -92.38095238095237,
+          -89.30402930402931
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 8.791208791208792,
+            "beneficial_cases": 0,
+            "delta_pp": -91.20879120879121,
+            "errors": 415,
+            "harmful_cases": 415,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 10.989010989010989,
+            "beneficial_cases": 0,
+            "delta_pp": -89.01098901098901,
+            "errors": 405,
+            "harmful_cases": 405,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 7.6923076923076925,
+            "beneficial_cases": 0,
+            "delta_pp": -92.3076923076923,
+            "errors": 420,
+            "harmful_cases": 420,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          8.791208791208792,
+          10.989010989010989,
+          7.6923076923076925
+        ],
+        "seed_accuracy_pct_range": [
+          7.6923076923076925,
+          10.989010989010989
+        ],
+        "seed_delta_pp": [
+          -91.20879120879121,
+          -89.01098901098901,
+          -92.3076923076923
+        ],
+        "seed_delta_pp_range": [
+          -92.3076923076923,
+          -89.01098901098901
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 0.0,
+        "beneficial_cases": 0,
+        "delta_pp": -100.0,
+        "errors": 1365,
+        "harmful_cases": 1365,
+        "n": 1365,
+        "paired_ci_pp": [
+          -100.0,
+          -100.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct_range": [
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp": [
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "seed_delta_pp_range": [
+          -100.0,
+          -100.0
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 4095,
+      "exact_call_sequences": 1365,
+      "exact_calls": 4095,
+      "exact_time": 1365,
+      "exact_trace": 1365,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 3.0,
+      "missing_calls": 0,
+      "n": 1365,
+      "premature": 0,
+      "required_calls": 4095,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 28,
+      "perturbed_oracle_correct": 947,
+      "perturbed_oracle_timeouts": 151,
+      "perturbed_zero_add": 37,
+      "perturbed_zero_add_mismatches": 28
+    }
+  },
+  "depth-4": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 78.09523809523809,
+        "beneficial_cases": 0,
+        "delta_pp": -21.90476190476191,
+        "errors": 299,
+        "harmful_cases": 299,
+        "n": 1365,
+        "paired_ci_pp": [
+          -24.104395604395606,
+          -19.78021978021978
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 80.43956043956044,
+            "beneficial_cases": 0,
+            "delta_pp": -19.560439560439562,
+            "errors": 89,
+            "harmful_cases": 89,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 75.6043956043956,
+            "beneficial_cases": 0,
+            "delta_pp": -24.395604395604394,
+            "errors": 111,
+            "harmful_cases": 111,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 78.24175824175825,
+            "beneficial_cases": 0,
+            "delta_pp": -21.75824175824176,
+            "errors": 99,
+            "harmful_cases": 99,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          80.43956043956044,
+          75.6043956043956,
+          78.24175824175825
+        ],
+        "seed_accuracy_pct_range": [
+          75.6043956043956,
+          80.43956043956044
+        ],
+        "seed_delta_pp": [
+          -19.560439560439562,
+          -24.395604395604394,
+          -21.75824175824176
+        ],
+        "seed_delta_pp_range": [
+          -24.395604395604394,
+          -19.560439560439562
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 9.67032967032967,
+        "beneficial_cases": 0,
+        "delta_pp": -90.32967032967032,
+        "errors": 1233,
+        "harmful_cases": 1233,
+        "n": 1365,
+        "paired_ci_pp": [
+          -91.86813186813187,
+          -88.64468864468866
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 9.23076923076923,
+            "beneficial_cases": 0,
+            "delta_pp": -90.76923076923077,
+            "errors": 413,
+            "harmful_cases": 413,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 9.23076923076923,
+            "beneficial_cases": 0,
+            "delta_pp": -90.76923076923077,
+            "errors": 413,
+            "harmful_cases": 413,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 10.54945054945055,
+            "beneficial_cases": 0,
+            "delta_pp": -89.45054945054945,
+            "errors": 407,
+            "harmful_cases": 407,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          9.23076923076923,
+          9.23076923076923,
+          10.54945054945055
+        ],
+        "seed_accuracy_pct_range": [
+          9.23076923076923,
+          10.54945054945055
+        ],
+        "seed_delta_pp": [
+          -90.76923076923077,
+          -90.76923076923077,
+          -89.45054945054945
+        ],
+        "seed_delta_pp_range": [
+          -90.76923076923077,
+          -89.45054945054945
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 0.0,
+        "beneficial_cases": 0,
+        "delta_pp": -100.0,
+        "errors": 1365,
+        "harmful_cases": 1365,
+        "n": 1365,
+        "paired_ci_pp": [
+          -100.0,
+          -100.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct_range": [
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp": [
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "seed_delta_pp_range": [
+          -100.0,
+          -100.0
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 5460,
+      "exact_call_sequences": 1365,
+      "exact_calls": 5460,
+      "exact_time": 1365,
+      "exact_trace": 1365,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 4.0,
+      "missing_calls": 0,
+      "n": 1365,
+      "premature": 0,
+      "required_calls": 5460,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 22,
+      "perturbed_oracle_correct": 1046,
+      "perturbed_oracle_timeouts": 100,
+      "perturbed_zero_add": 24,
+      "perturbed_zero_add_mismatches": 22
+    }
+  },
+  "depth-5": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 81.75824175824177,
+        "beneficial_cases": 0,
+        "delta_pp": -18.241758241758244,
+        "errors": 249,
+        "harmful_cases": 249,
+        "n": 1365,
+        "paired_ci_pp": [
+          -20.366300366300365,
+          -16.263736263736263
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 83.2967032967033,
+            "beneficial_cases": 0,
+            "delta_pp": -16.703296703296704,
+            "errors": 76,
+            "harmful_cases": 76,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 78.46153846153847,
+            "beneficial_cases": 0,
+            "delta_pp": -21.53846153846154,
+            "errors": 98,
+            "harmful_cases": 98,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 83.51648351648352,
+            "beneficial_cases": 0,
+            "delta_pp": -16.483516483516482,
+            "errors": 75,
+            "harmful_cases": 75,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          83.2967032967033,
+          78.46153846153847,
+          83.51648351648352
+        ],
+        "seed_accuracy_pct_range": [
+          78.46153846153847,
+          83.51648351648352
+        ],
+        "seed_delta_pp": [
+          -16.703296703296704,
+          -21.53846153846154,
+          -16.483516483516482
+        ],
+        "seed_delta_pp_range": [
+          -21.53846153846154,
+          -16.483516483516482
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 11.428571428571429,
+        "beneficial_cases": 0,
+        "delta_pp": -88.57142857142857,
+        "errors": 1209,
+        "harmful_cases": 1209,
+        "n": 1365,
+        "paired_ci_pp": [
+          -90.32967032967032,
+          -86.81318681318682
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 12.087912087912088,
+            "beneficial_cases": 0,
+            "delta_pp": -87.91208791208791,
+            "errors": 400,
+            "harmful_cases": 400,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 10.32967032967033,
+            "beneficial_cases": 0,
+            "delta_pp": -89.67032967032966,
+            "errors": 408,
+            "harmful_cases": 408,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 11.868131868131869,
+            "beneficial_cases": 0,
+            "delta_pp": -88.13186813186813,
+            "errors": 401,
+            "harmful_cases": 401,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          12.087912087912088,
+          10.32967032967033,
+          11.868131868131869
+        ],
+        "seed_accuracy_pct_range": [
+          10.32967032967033,
+          12.087912087912088
+        ],
+        "seed_delta_pp": [
+          -87.91208791208791,
+          -89.67032967032966,
+          -88.13186813186813
+        ],
+        "seed_delta_pp_range": [
+          -89.67032967032966,
+          -87.91208791208791
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 0.0,
+        "beneficial_cases": 0,
+        "delta_pp": -100.0,
+        "errors": 1365,
+        "harmful_cases": 1365,
+        "n": 1365,
+        "paired_ci_pp": [
+          -100.0,
+          -100.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct_range": [
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp": [
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "seed_delta_pp_range": [
+          -100.0,
+          -100.0
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 6825,
+      "exact_call_sequences": 1365,
+      "exact_calls": 6825,
+      "exact_time": 1365,
+      "exact_trace": 1365,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 5.0,
+      "missing_calls": 0,
+      "n": 1365,
+      "premature": 0,
+      "required_calls": 6825,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 18,
+      "perturbed_oracle_correct": 1101,
+      "perturbed_oracle_timeouts": 45,
+      "perturbed_zero_add": 19,
+      "perturbed_zero_add_mismatches": 18
+    }
+  },
+  "depth-6": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 88.13186813186813,
+        "beneficial_cases": 0,
+        "delta_pp": -11.868131868131869,
+        "errors": 162,
+        "harmful_cases": 162,
+        "n": 1365,
+        "paired_ci_pp": [
+          -13.62820512820513,
+          -10.183150183150184
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 87.6923076923077,
+            "beneficial_cases": 0,
+            "delta_pp": -12.307692307692308,
+            "errors": 56,
+            "harmful_cases": 56,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 88.13186813186813,
+            "beneficial_cases": 0,
+            "delta_pp": -11.868131868131869,
+            "errors": 54,
+            "harmful_cases": 54,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 88.57142857142857,
+            "beneficial_cases": 0,
+            "delta_pp": -11.428571428571429,
+            "errors": 52,
+            "harmful_cases": 52,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          87.6923076923077,
+          88.13186813186813,
+          88.57142857142857
+        ],
+        "seed_accuracy_pct_range": [
+          87.6923076923077,
+          88.57142857142857
+        ],
+        "seed_delta_pp": [
+          -12.307692307692308,
+          -11.868131868131869,
+          -11.428571428571429
+        ],
+        "seed_delta_pp_range": [
+          -12.307692307692308,
+          -11.428571428571429
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 10.476190476190476,
+        "beneficial_cases": 0,
+        "delta_pp": -89.52380952380952,
+        "errors": 1222,
+        "harmful_cases": 1222,
+        "n": 1365,
+        "paired_ci_pp": [
+          -91.2087912087912,
+          -87.83882783882784
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 11.648351648351648,
+            "beneficial_cases": 0,
+            "delta_pp": -88.35164835164835,
+            "errors": 402,
+            "harmful_cases": 402,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 10.10989010989011,
+            "beneficial_cases": 0,
+            "delta_pp": -89.89010989010988,
+            "errors": 409,
+            "harmful_cases": 409,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 9.67032967032967,
+            "beneficial_cases": 0,
+            "delta_pp": -90.32967032967034,
+            "errors": 411,
+            "harmful_cases": 411,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          11.648351648351648,
+          10.10989010989011,
+          9.67032967032967
+        ],
+        "seed_accuracy_pct_range": [
+          9.67032967032967,
+          11.648351648351648
+        ],
+        "seed_delta_pp": [
+          -88.35164835164835,
+          -89.89010989010988,
+          -90.32967032967034
+        ],
+        "seed_delta_pp_range": [
+          -90.32967032967034,
+          -88.35164835164835
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 0.0,
+        "beneficial_cases": 0,
+        "delta_pp": -100.0,
+        "errors": 1365,
+        "harmful_cases": 1365,
+        "n": 1365,
+        "paired_ci_pp": [
+          -100.0,
+          -100.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct_range": [
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp": [
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "seed_delta_pp_range": [
+          -100.0,
+          -100.0
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 8190,
+      "exact_call_sequences": 1365,
+      "exact_calls": 8190,
+      "exact_time": 1365,
+      "exact_trace": 1365,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 6.0,
+      "missing_calls": 0,
+      "n": 1365,
+      "premature": 0,
+      "required_calls": 8190,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 10,
+      "perturbed_oracle_correct": 1194,
+      "perturbed_oracle_timeouts": 25,
+      "perturbed_zero_add": 10,
+      "perturbed_zero_add_mismatches": 10
+    }
+  },
+  "depth-7": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 87.54578754578755,
+        "beneficial_cases": 0,
+        "delta_pp": -12.454212454212454,
+        "errors": 170,
+        "harmful_cases": 170,
+        "n": 1365,
+        "paired_ci_pp": [
+          -14.285714285714285,
+          -10.695970695970695
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 89.67032967032966,
+            "beneficial_cases": 0,
+            "delta_pp": -10.32967032967033,
+            "errors": 47,
+            "harmful_cases": 47,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 87.03296703296704,
+            "beneficial_cases": 0,
+            "delta_pp": -12.967032967032967,
+            "errors": 59,
+            "harmful_cases": 59,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 85.93406593406593,
+            "beneficial_cases": 0,
+            "delta_pp": -14.065934065934066,
+            "errors": 64,
+            "harmful_cases": 64,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          89.67032967032966,
+          87.03296703296704,
+          85.93406593406593
+        ],
+        "seed_accuracy_pct_range": [
+          85.93406593406593,
+          89.67032967032966
+        ],
+        "seed_delta_pp": [
+          -10.32967032967033,
+          -12.967032967032967,
+          -14.065934065934066
+        ],
+        "seed_delta_pp_range": [
+          -14.065934065934066,
+          -10.32967032967033
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 10.695970695970695,
+        "beneficial_cases": 0,
+        "delta_pp": -89.30402930402931,
+        "errors": 1219,
+        "harmful_cases": 1219,
+        "n": 1365,
+        "paired_ci_pp": [
+          -90.98901098901099,
+          -87.61904761904763
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 12.747252747252746,
+            "beneficial_cases": 0,
+            "delta_pp": -87.25274725274726,
+            "errors": 397,
+            "harmful_cases": 397,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 9.45054945054945,
+            "beneficial_cases": 0,
+            "delta_pp": -90.54945054945055,
+            "errors": 412,
+            "harmful_cases": 412,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 9.89010989010989,
+            "beneficial_cases": 0,
+            "delta_pp": -90.10989010989012,
+            "errors": 410,
+            "harmful_cases": 410,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          12.747252747252746,
+          9.45054945054945,
+          9.89010989010989
+        ],
+        "seed_accuracy_pct_range": [
+          9.45054945054945,
+          12.747252747252746
+        ],
+        "seed_delta_pp": [
+          -87.25274725274726,
+          -90.54945054945055,
+          -90.10989010989012
+        ],
+        "seed_delta_pp_range": [
+          -90.54945054945055,
+          -87.25274725274726
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 0.0,
+        "beneficial_cases": 0,
+        "delta_pp": -100.0,
+        "errors": 1365,
+        "harmful_cases": 1365,
+        "n": 1365,
+        "paired_ci_pp": [
+          -100.0,
+          -100.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct_range": [
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp": [
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "seed_delta_pp_range": [
+          -100.0,
+          -100.0
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 9555,
+      "exact_call_sequences": 1365,
+      "exact_calls": 9555,
+      "exact_time": 1365,
+      "exact_trace": 1365,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 7.0,
+      "missing_calls": 0,
+      "n": 1365,
+      "premature": 0,
+      "required_calls": 9555,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 2,
+      "perturbed_oracle_correct": 1193,
+      "perturbed_oracle_timeouts": 6,
+      "perturbed_zero_add": 2,
+      "perturbed_zero_add_mismatches": 2
+    }
+  },
+  "depth-8": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 90.54945054945055,
+        "beneficial_cases": 0,
+        "delta_pp": -9.45054945054945,
+        "errors": 129,
+        "harmful_cases": 129,
+        "n": 1365,
+        "paired_ci_pp": [
+          -11.06227106227106,
+          -7.912087912087912
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 90.54945054945055,
+            "beneficial_cases": 0,
+            "delta_pp": -9.45054945054945,
+            "errors": 43,
+            "harmful_cases": 43,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 90.10989010989012,
+            "beneficial_cases": 0,
+            "delta_pp": -9.89010989010989,
+            "errors": 45,
+            "harmful_cases": 45,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 90.98901098901099,
+            "beneficial_cases": 0,
+            "delta_pp": -9.010989010989011,
+            "errors": 41,
+            "harmful_cases": 41,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          90.54945054945055,
+          90.10989010989012,
+          90.98901098901099
+        ],
+        "seed_accuracy_pct_range": [
+          90.10989010989012,
+          90.98901098901099
+        ],
+        "seed_delta_pp": [
+          -9.45054945054945,
+          -9.89010989010989,
+          -9.010989010989011
+        ],
+        "seed_delta_pp_range": [
+          -9.89010989010989,
+          -9.010989010989011
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 10.32967032967033,
+        "beneficial_cases": 0,
+        "delta_pp": -89.67032967032965,
+        "errors": 1224,
+        "harmful_cases": 1224,
+        "n": 1365,
+        "paired_ci_pp": [
+          -91.28205128205128,
+          -87.98534798534799
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 10.54945054945055,
+            "beneficial_cases": 0,
+            "delta_pp": -89.45054945054945,
+            "errors": 407,
+            "harmful_cases": 407,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 10.10989010989011,
+            "beneficial_cases": 0,
+            "delta_pp": -89.89010989010988,
+            "errors": 409,
+            "harmful_cases": 409,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 10.32967032967033,
+            "beneficial_cases": 0,
+            "delta_pp": -89.67032967032966,
+            "errors": 408,
+            "harmful_cases": 408,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          10.54945054945055,
+          10.10989010989011,
+          10.32967032967033
+        ],
+        "seed_accuracy_pct_range": [
+          10.10989010989011,
+          10.54945054945055
+        ],
+        "seed_delta_pp": [
+          -89.45054945054945,
+          -89.89010989010988,
+          -89.67032967032966
+        ],
+        "seed_delta_pp_range": [
+          -89.89010989010988,
+          -89.45054945054945
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 0.0,
+        "beneficial_cases": 0,
+        "delta_pp": -100.0,
+        "errors": 1365,
+        "harmful_cases": 1365,
+        "n": 1365,
+        "paired_ci_pp": [
+          -100.0,
+          -100.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct_range": [
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp": [
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "seed_delta_pp_range": [
+          -100.0,
+          -100.0
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 10920,
+      "exact_call_sequences": 1365,
+      "exact_calls": 10920,
+      "exact_time": 1365,
+      "exact_trace": 1365,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 8.0,
+      "missing_calls": 0,
+      "n": 1365,
+      "premature": 0,
+      "required_calls": 10920,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 0,
+      "perturbed_oracle_correct": 1236,
+      "perturbed_oracle_timeouts": 0,
+      "perturbed_zero_add": 0,
+      "perturbed_zero_add_mismatches": 0
+    }
+  },
+  "long": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 5460,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 1820,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 1820,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 1820,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 86.99633699633699,
+        "beneficial_cases": 0,
+        "delta_pp": -13.003663003663002,
+        "errors": 710,
+        "harmful_cases": 710,
+        "n": 5460,
+        "paired_ci_pp": [
+          -13.882783882783883,
+          -12.106227106227104
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 87.8021978021978,
+            "beneficial_cases": 0,
+            "delta_pp": -12.197802197802197,
+            "errors": 222,
+            "harmful_cases": 222,
+            "n": 1820,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 85.93406593406593,
+            "beneficial_cases": 0,
+            "delta_pp": -14.065934065934066,
+            "errors": 256,
+            "harmful_cases": 256,
+            "n": 1820,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 87.25274725274726,
+            "beneficial_cases": 0,
+            "delta_pp": -12.747252747252746,
+            "errors": 232,
+            "harmful_cases": 232,
+            "n": 1820,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          87.8021978021978,
+          85.93406593406593,
+          87.25274725274726
+        ],
+        "seed_accuracy_pct_range": [
+          85.93406593406593,
+          87.8021978021978
+        ],
+        "seed_delta_pp": [
+          -12.197802197802197,
+          -14.065934065934066,
+          -12.747252747252746
+        ],
+        "seed_delta_pp_range": [
+          -14.065934065934066,
+          -12.197802197802197
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 10.732600732600732,
+        "beneficial_cases": 0,
+        "delta_pp": -89.26739926739928,
+        "errors": 4874,
+        "harmful_cases": 4874,
+        "n": 5460,
+        "paired_ci_pp": [
+          -90.07326007326007,
+          -88.44322344322343
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 11.758241758241759,
+            "beneficial_cases": 0,
+            "delta_pp": -88.24175824175825,
+            "errors": 1606,
+            "harmful_cases": 1606,
+            "n": 1820,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 10.0,
+            "beneficial_cases": 0,
+            "delta_pp": -90.0,
+            "errors": 1638,
+            "harmful_cases": 1638,
+            "n": 1820,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 10.43956043956044,
+            "beneficial_cases": 0,
+            "delta_pp": -89.56043956043956,
+            "errors": 1630,
+            "harmful_cases": 1630,
+            "n": 1820,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          11.758241758241759,
+          10.0,
+          10.43956043956044
+        ],
+        "seed_accuracy_pct_range": [
+          10.0,
+          11.758241758241759
+        ],
+        "seed_delta_pp": [
+          -88.24175824175825,
+          -90.0,
+          -89.56043956043956
+        ],
+        "seed_delta_pp_range": [
+          -90.0,
+          -88.24175824175825
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 0.0,
+        "beneficial_cases": 0,
+        "delta_pp": -100.0,
+        "errors": 5460,
+        "harmful_cases": 5460,
+        "n": 5460,
+        "paired_ci_pp": [
+          -100.0,
+          -100.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 1820,
+            "harmful_cases": 1820,
+            "n": 1820,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 1820,
+            "harmful_cases": 1820,
+            "n": 1820,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 1820,
+            "harmful_cases": 1820,
+            "n": 1820,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct_range": [
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp": [
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "seed_delta_pp_range": [
+          -100.0,
+          -100.0
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 5460,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 1820,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 1820,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 1820,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 35490,
+      "exact_call_sequences": 5460,
+      "exact_calls": 35490,
+      "exact_time": 5460,
+      "exact_trace": 5460,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 6.5,
+      "missing_calls": 0,
+      "n": 5460,
+      "premature": 0,
+      "required_calls": 35490,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 30,
+      "perturbed_oracle_correct": 4724,
+      "perturbed_oracle_timeouts": 76,
+      "perturbed_zero_add": 31,
+      "perturbed_zero_add_mismatches": 30
+    }
+  },
+  "long-held": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2730,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 910,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 910,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 910,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 86.77655677655677,
+        "beneficial_cases": 0,
+        "delta_pp": -13.223443223443224,
+        "errors": 361,
+        "harmful_cases": 361,
+        "n": 2730,
+        "paired_ci_pp": [
+          -14.542124542124542,
+          -11.941391941391942
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 86.48351648351648,
+            "beneficial_cases": 0,
+            "delta_pp": -13.516483516483516,
+            "errors": 123,
+            "harmful_cases": 123,
+            "n": 910,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 86.92307692307692,
+            "beneficial_cases": 0,
+            "delta_pp": -13.076923076923077,
+            "errors": 119,
+            "harmful_cases": 119,
+            "n": 910,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 86.92307692307692,
+            "beneficial_cases": 0,
+            "delta_pp": -13.076923076923077,
+            "errors": 119,
+            "harmful_cases": 119,
+            "n": 910,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          86.48351648351648,
+          86.92307692307692,
+          86.92307692307692
+        ],
+        "seed_accuracy_pct_range": [
+          86.48351648351648,
+          86.92307692307692
+        ],
+        "seed_delta_pp": [
+          -13.516483516483516,
+          -13.076923076923077,
+          -13.076923076923077
+        ],
+        "seed_delta_pp_range": [
+          -13.516483516483516,
+          -13.076923076923077
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 11.428571428571429,
+        "beneficial_cases": 0,
+        "delta_pp": -88.57142857142857,
+        "errors": 2418,
+        "harmful_cases": 2418,
+        "n": 2730,
+        "paired_ci_pp": [
+          -89.74358974358974,
+          -87.36263736263736
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 12.967032967032967,
+            "beneficial_cases": 0,
+            "delta_pp": -87.03296703296704,
+            "errors": 792,
+            "harmful_cases": 792,
+            "n": 910,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 10.989010989010989,
+            "beneficial_cases": 0,
+            "delta_pp": -89.01098901098901,
+            "errors": 810,
+            "harmful_cases": 810,
+            "n": 910,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 10.32967032967033,
+            "beneficial_cases": 0,
+            "delta_pp": -89.67032967032966,
+            "errors": 816,
+            "harmful_cases": 816,
+            "n": 910,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          12.967032967032967,
+          10.989010989010989,
+          10.32967032967033
+        ],
+        "seed_accuracy_pct_range": [
+          10.32967032967033,
+          12.967032967032967
+        ],
+        "seed_delta_pp": [
+          -87.03296703296704,
+          -89.01098901098901,
+          -89.67032967032966
+        ],
+        "seed_delta_pp_range": [
+          -89.67032967032966,
+          -87.03296703296704
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 0.0,
+        "beneficial_cases": 0,
+        "delta_pp": -100.0,
+        "errors": 2730,
+        "harmful_cases": 2730,
+        "n": 2730,
+        "paired_ci_pp": [
+          -100.0,
+          -100.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 910,
+            "harmful_cases": 910,
+            "n": 910,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 910,
+            "harmful_cases": 910,
+            "n": 910,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 910,
+            "harmful_cases": 910,
+            "n": 910,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct_range": [
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp": [
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "seed_delta_pp_range": [
+          -100.0,
+          -100.0
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2730,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 910,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 910,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 910,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 17748,
+      "exact_call_sequences": 2730,
+      "exact_calls": 17748,
+      "exact_time": 2730,
+      "exact_trace": 2730,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 6.501098901098901,
+      "missing_calls": 0,
+      "n": 2730,
+      "premature": 0,
+      "required_calls": 17748,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 18,
+      "perturbed_oracle_correct": 2353,
+      "perturbed_oracle_timeouts": 41,
+      "perturbed_zero_add": 18,
+      "perturbed_zero_add_mismatches": 18
+    }
+  },
+  "long-other": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2730,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 910,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 910,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 910,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 87.21611721611721,
+        "beneficial_cases": 0,
+        "delta_pp": -12.783882783882783,
+        "errors": 349,
+        "harmful_cases": 349,
+        "n": 2730,
+        "paired_ci_pp": [
+          -14.065934065934066,
+          -11.575091575091575
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 89.12087912087912,
+            "beneficial_cases": 0,
+            "delta_pp": -10.87912087912088,
+            "errors": 99,
+            "harmful_cases": 99,
+            "n": 910,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 84.94505494505495,
+            "beneficial_cases": 0,
+            "delta_pp": -15.054945054945055,
+            "errors": 137,
+            "harmful_cases": 137,
+            "n": 910,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 87.58241758241758,
+            "beneficial_cases": 0,
+            "delta_pp": -12.417582417582418,
+            "errors": 113,
+            "harmful_cases": 113,
+            "n": 910,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          89.12087912087912,
+          84.94505494505495,
+          87.58241758241758
+        ],
+        "seed_accuracy_pct_range": [
+          84.94505494505495,
+          89.12087912087912
+        ],
+        "seed_delta_pp": [
+          -10.87912087912088,
+          -15.054945054945055,
+          -12.417582417582418
+        ],
+        "seed_delta_pp_range": [
+          -15.054945054945055,
+          -10.87912087912088
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 10.036630036630036,
+        "beneficial_cases": 0,
+        "delta_pp": -89.96336996336997,
+        "errors": 2456,
+        "harmful_cases": 2456,
+        "n": 2730,
+        "paired_ci_pp": [
+          -91.0989010989011,
+          -88.79029304029302
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 10.54945054945055,
+            "beneficial_cases": 0,
+            "delta_pp": -89.45054945054945,
+            "errors": 814,
+            "harmful_cases": 814,
+            "n": 910,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 9.010989010989011,
+            "beneficial_cases": 0,
+            "delta_pp": -90.98901098901099,
+            "errors": 828,
+            "harmful_cases": 828,
+            "n": 910,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 10.54945054945055,
+            "beneficial_cases": 0,
+            "delta_pp": -89.45054945054945,
+            "errors": 814,
+            "harmful_cases": 814,
+            "n": 910,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          10.54945054945055,
+          9.010989010989011,
+          10.54945054945055
+        ],
+        "seed_accuracy_pct_range": [
+          9.010989010989011,
+          10.54945054945055
+        ],
+        "seed_delta_pp": [
+          -89.45054945054945,
+          -90.98901098901099,
+          -89.45054945054945
+        ],
+        "seed_delta_pp_range": [
+          -90.98901098901099,
+          -89.45054945054945
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 0.0,
+        "beneficial_cases": 0,
+        "delta_pp": -100.0,
+        "errors": 2730,
+        "harmful_cases": 2730,
+        "n": 2730,
+        "paired_ci_pp": [
+          -100.0,
+          -100.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 910,
+            "harmful_cases": 910,
+            "n": 910,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 910,
+            "harmful_cases": 910,
+            "n": 910,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 910,
+            "harmful_cases": 910,
+            "n": 910,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct_range": [
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp": [
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "seed_delta_pp_range": [
+          -100.0,
+          -100.0
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 2730,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 910,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 910,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 910,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 17742,
+      "exact_call_sequences": 2730,
+      "exact_calls": 17742,
+      "exact_time": 2730,
+      "exact_trace": 2730,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 6.498901098901099,
+      "missing_calls": 0,
+      "n": 2730,
+      "premature": 0,
+      "required_calls": 17742,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 12,
+      "perturbed_oracle_correct": 2371,
+      "perturbed_oracle_timeouts": 35,
+      "perturbed_zero_add": 13,
+      "perturbed_zero_add_mismatches": 12
+    }
+  },
+  "positive": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 10920,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 3640,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 3640,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 3640,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 75.96153846153847,
+        "beneficial_cases": 0,
+        "delta_pp": -24.038461538461537,
+        "errors": 2625,
+        "harmful_cases": 2625,
+        "n": 10920,
+        "paired_ci_pp": [
+          -24.826236263736266,
+          -23.250915750915752
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 76.29120879120879,
+            "beneficial_cases": 0,
+            "delta_pp": -23.708791208791208,
+            "errors": 863,
+            "harmful_cases": 863,
+            "n": 3640,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 75.63186813186813,
+            "beneficial_cases": 0,
+            "delta_pp": -24.36813186813187,
+            "errors": 887,
+            "harmful_cases": 887,
+            "n": 3640,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 75.96153846153847,
+            "beneficial_cases": 0,
+            "delta_pp": -24.03846153846154,
+            "errors": 875,
+            "harmful_cases": 875,
+            "n": 3640,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          76.29120879120879,
+          75.63186813186813,
+          75.96153846153847
+        ],
+        "seed_accuracy_pct_range": [
+          75.63186813186813,
+          76.29120879120879
+        ],
+        "seed_delta_pp": [
+          -23.708791208791208,
+          -24.36813186813187,
+          -24.03846153846154
+        ],
+        "seed_delta_pp_range": [
+          -24.36813186813187,
+          -23.708791208791208
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 10.265567765567766,
+        "beneficial_cases": 0,
+        "delta_pp": -89.73443223443223,
+        "errors": 9799,
+        "harmful_cases": 9799,
+        "n": 10920,
+        "paired_ci_pp": [
+          -90.29304029304029,
+          -89.14835164835165
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 10.851648351648352,
+            "beneficial_cases": 0,
+            "delta_pp": -89.14835164835165,
+            "errors": 3245,
+            "harmful_cases": 3245,
+            "n": 3640,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 10.0,
+            "beneficial_cases": 0,
+            "delta_pp": -90.0,
+            "errors": 3276,
+            "harmful_cases": 3276,
+            "n": 3640,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 9.945054945054945,
+            "beneficial_cases": 0,
+            "delta_pp": -90.05494505494505,
+            "errors": 3278,
+            "harmful_cases": 3278,
+            "n": 3640,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          10.851648351648352,
+          10.0,
+          9.945054945054945
+        ],
+        "seed_accuracy_pct_range": [
+          9.945054945054945,
+          10.851648351648352
+        ],
+        "seed_delta_pp": [
+          -89.14835164835165,
+          -90.0,
+          -90.05494505494505
+        ],
+        "seed_delta_pp_range": [
+          -90.05494505494505,
+          -89.14835164835165
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 10.906593406593407,
+        "beneficial_cases": 0,
+        "delta_pp": -89.0934065934066,
+        "errors": 9729,
+        "harmful_cases": 9729,
+        "n": 10920,
+        "paired_ci_pp": [
+          -89.66117216117216,
+          -88.51648351648352
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 10.906593406593407,
+            "beneficial_cases": 0,
+            "delta_pp": -89.0934065934066,
+            "errors": 3243,
+            "harmful_cases": 3243,
+            "n": 3640,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 10.989010989010989,
+            "beneficial_cases": 0,
+            "delta_pp": -89.01098901098901,
+            "errors": 3240,
+            "harmful_cases": 3240,
+            "n": 3640,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 10.824175824175825,
+            "beneficial_cases": 0,
+            "delta_pp": -89.17582417582418,
+            "errors": 3246,
+            "harmful_cases": 3246,
+            "n": 3640,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          10.906593406593407,
+          10.989010989010989,
+          10.824175824175825
+        ],
+        "seed_accuracy_pct_range": [
+          10.824175824175825,
+          10.989010989010989
+        ],
+        "seed_delta_pp": [
+          -89.0934065934066,
+          -89.01098901098901,
+          -89.17582417582418
+        ],
+        "seed_delta_pp_range": [
+          -89.17582417582418,
+          -89.01098901098901
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 10920,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 3640,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 3640,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 3640,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 49140,
+      "exact_call_sequences": 10920,
+      "exact_calls": 49140,
+      "exact_time": 10920,
+      "exact_trace": 10920,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 4.5,
+      "missing_calls": 0,
+      "n": 10920,
+      "premature": 0,
+      "required_calls": 49140,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 167,
+      "perturbed_oracle_correct": 8165,
+      "perturbed_oracle_timeouts": 923,
+      "perturbed_zero_add": 205,
+      "perturbed_zero_add_mismatches": 167
+    }
+  },
+  "short-familiar": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 76.7032967032967,
+        "beneficial_cases": 0,
+        "delta_pp": -23.296703296703296,
+        "errors": 318,
+        "harmful_cases": 318,
+        "n": 1365,
+        "paired_ci_pp": [
+          -25.567765567765566,
+          -21.0989010989011
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 78.9010989010989,
+            "beneficial_cases": 0,
+            "delta_pp": -21.0989010989011,
+            "errors": 96,
+            "harmful_cases": 96,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 74.50549450549451,
+            "beneficial_cases": 0,
+            "delta_pp": -25.494505494505493,
+            "errors": 116,
+            "harmful_cases": 116,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 76.7032967032967,
+            "beneficial_cases": 0,
+            "delta_pp": -23.296703296703296,
+            "errors": 106,
+            "harmful_cases": 106,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          78.9010989010989,
+          74.50549450549451,
+          76.7032967032967
+        ],
+        "seed_accuracy_pct_range": [
+          74.50549450549451,
+          78.9010989010989
+        ],
+        "seed_delta_pp": [
+          -21.0989010989011,
+          -25.494505494505493,
+          -23.296703296703296
+        ],
+        "seed_delta_pp_range": [
+          -25.494505494505493,
+          -21.0989010989011
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 10.183150183150182,
+        "beneficial_cases": 0,
+        "delta_pp": -89.81684981684981,
+        "errors": 1226,
+        "harmful_cases": 1226,
+        "n": 1365,
+        "paired_ci_pp": [
+          -91.42857142857143,
+          -88.13186813186813
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 9.67032967032967,
+            "beneficial_cases": 0,
+            "delta_pp": -90.32967032967034,
+            "errors": 411,
+            "harmful_cases": 411,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 10.54945054945055,
+            "beneficial_cases": 0,
+            "delta_pp": -89.45054945054945,
+            "errors": 407,
+            "harmful_cases": 407,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 10.32967032967033,
+            "beneficial_cases": 0,
+            "delta_pp": -89.67032967032966,
+            "errors": 408,
+            "harmful_cases": 408,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          9.67032967032967,
+          10.54945054945055,
+          10.32967032967033
+        ],
+        "seed_accuracy_pct_range": [
+          9.67032967032967,
+          10.54945054945055
+        ],
+        "seed_delta_pp": [
+          -90.32967032967034,
+          -89.45054945054945,
+          -89.67032967032966
+        ],
+        "seed_delta_pp_range": [
+          -90.32967032967034,
+          -89.45054945054945
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 0.0,
+        "beneficial_cases": 0,
+        "delta_pp": -100.0,
+        "errors": 1365,
+        "harmful_cases": 1365,
+        "n": 1365,
+        "paired_ci_pp": [
+          -100.0,
+          -100.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct_range": [
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp": [
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "seed_delta_pp_range": [
+          -100.0,
+          -100.0
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 4776,
+      "exact_call_sequences": 1365,
+      "exact_calls": 4776,
+      "exact_time": 1365,
+      "exact_trace": 1365,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 3.498901098901099,
+      "missing_calls": 0,
+      "n": 1365,
+      "premature": 0,
+      "required_calls": 4776,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 23,
+      "perturbed_oracle_correct": 1027,
+      "perturbed_oracle_timeouts": 98,
+      "perturbed_zero_add": 30,
+      "perturbed_zero_add_mismatches": 23
+    }
+  },
+  "short-held": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 72.45421245421245,
+        "beneficial_cases": 0,
+        "delta_pp": -27.545787545787547,
+        "errors": 376,
+        "harmful_cases": 376,
+        "n": 1365,
+        "paired_ci_pp": [
+          -29.96336996336996,
+          -25.274725274725274
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 71.86813186813187,
+            "beneficial_cases": 0,
+            "delta_pp": -28.13186813186813,
+            "errors": 128,
+            "harmful_cases": 128,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 74.06593406593407,
+            "beneficial_cases": 0,
+            "delta_pp": -25.934065934065934,
+            "errors": 118,
+            "harmful_cases": 118,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 71.42857142857143,
+            "beneficial_cases": 0,
+            "delta_pp": -28.571428571428573,
+            "errors": 130,
+            "harmful_cases": 130,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          71.86813186813187,
+          74.06593406593407,
+          71.42857142857143
+        ],
+        "seed_accuracy_pct_range": [
+          71.42857142857143,
+          74.06593406593407
+        ],
+        "seed_delta_pp": [
+          -28.13186813186813,
+          -25.934065934065934,
+          -28.571428571428573
+        ],
+        "seed_delta_pp_range": [
+          -28.571428571428573,
+          -25.934065934065934
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 8.644688644688644,
+        "beneficial_cases": 0,
+        "delta_pp": -91.35531135531136,
+        "errors": 1247,
+        "harmful_cases": 1247,
+        "n": 1365,
+        "paired_ci_pp": [
+          -92.89377289377289,
+          -89.8901098901099
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 8.351648351648352,
+            "beneficial_cases": 0,
+            "delta_pp": -91.64835164835165,
+            "errors": 417,
+            "harmful_cases": 417,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 9.67032967032967,
+            "beneficial_cases": 0,
+            "delta_pp": -90.32967032967034,
+            "errors": 411,
+            "harmful_cases": 411,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 7.912087912087912,
+            "beneficial_cases": 0,
+            "delta_pp": -92.08791208791209,
+            "errors": 419,
+            "harmful_cases": 419,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          8.351648351648352,
+          9.67032967032967,
+          7.912087912087912
+        ],
+        "seed_accuracy_pct_range": [
+          7.912087912087912,
+          9.67032967032967
+        ],
+        "seed_delta_pp": [
+          -91.64835164835165,
+          -90.32967032967034,
+          -92.08791208791209
+        ],
+        "seed_delta_pp_range": [
+          -92.08791208791209,
+          -90.32967032967034
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 0.0,
+        "beneficial_cases": 0,
+        "delta_pp": -100.0,
+        "errors": 1365,
+        "harmful_cases": 1365,
+        "n": 1365,
+        "paired_ci_pp": [
+          -100.0,
+          -100.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 0.0,
+            "beneficial_cases": 0,
+            "delta_pp": -100.0,
+            "errors": 455,
+            "harmful_cases": 455,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_accuracy_pct_range": [
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp": [
+          -100.0,
+          -100.0,
+          -100.0
+        ],
+        "seed_delta_pp_range": [
+          -100.0,
+          -100.0
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 1365,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 455,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 4779,
+      "exact_call_sequences": 1365,
+      "exact_calls": 4779,
+      "exact_time": 1365,
+      "exact_trace": 1365,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 3.501098901098901,
+      "missing_calls": 0,
+      "n": 1365,
+      "premature": 0,
+      "required_calls": 4779,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 27,
+      "perturbed_oracle_correct": 966,
+      "perturbed_oracle_timeouts": 153,
+      "perturbed_zero_add": 31,
+      "perturbed_zero_add_mismatches": 27
+    }
+  },
+  "think": {
+    "accuracy": {
+      "adaptive": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 4788,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 1596,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 1596,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 1596,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "corrupt_first": {
+        "accuracy_pct": 76.04427736006683,
+        "beneficial_cases": 0,
+        "delta_pp": -23.955722639933168,
+        "errors": 1147,
+        "harmful_cases": 1147,
+        "n": 4788,
+        "paired_ci_pp": [
+          -25.187969924812034,
+          -22.74436090225564
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 76.44110275689223,
+            "beneficial_cases": 0,
+            "delta_pp": -23.55889724310777,
+            "errors": 376,
+            "harmful_cases": 376,
+            "n": 1596,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 75.93984962406014,
+            "beneficial_cases": 0,
+            "delta_pp": -24.06015037593985,
+            "errors": 384,
+            "harmful_cases": 384,
+            "n": 1596,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 75.75187969924812,
+            "beneficial_cases": 0,
+            "delta_pp": -24.24812030075188,
+            "errors": 387,
+            "harmful_cases": 387,
+            "n": 1596,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          76.44110275689223,
+          75.93984962406014,
+          75.75187969924812
+        ],
+        "seed_accuracy_pct_range": [
+          75.75187969924812,
+          76.44110275689223
+        ],
+        "seed_delta_pp": [
+          -23.55889724310777,
+          -24.06015037593985,
+          -24.24812030075188
+        ],
+        "seed_delta_pp_range": [
+          -24.24812030075188,
+          -23.55889724310777
+        ]
+      },
+      "direct": {
+        "accuracy_pct": 10.150375939849624,
+        "beneficial_cases": 0,
+        "delta_pp": -89.84962406015036,
+        "errors": 4302,
+        "harmful_cases": 4302,
+        "n": 4788,
+        "paired_ci_pp": [
+          -90.68504594820384,
+          -88.97243107769424
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 10.964912280701755,
+            "beneficial_cases": 0,
+            "delta_pp": -89.03508771929825,
+            "errors": 1421,
+            "harmful_cases": 1421,
+            "n": 1596,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 9.962406015037594,
+            "beneficial_cases": 0,
+            "delta_pp": -90.0375939849624,
+            "errors": 1437,
+            "harmful_cases": 1437,
+            "n": 1596,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 9.523809523809524,
+            "beneficial_cases": 0,
+            "delta_pp": -90.47619047619048,
+            "errors": 1444,
+            "harmful_cases": 1444,
+            "n": 1596,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          10.964912280701755,
+          9.962406015037594,
+          9.523809523809524
+        ],
+        "seed_accuracy_pct_range": [
+          9.523809523809524,
+          10.964912280701755
+        ],
+        "seed_delta_pp": [
+          -89.03508771929825,
+          -90.0375939849624,
+          -90.47619047619048
+        ],
+        "seed_delta_pp_range": [
+          -90.47619047619048,
+          -89.03508771929825
+        ]
+      },
+      "fixed_two": {
+        "accuracy_pct": 9.649122807017543,
+        "beneficial_cases": 0,
+        "delta_pp": -90.35087719298247,
+        "errors": 4326,
+        "harmful_cases": 4326,
+        "n": 4788,
+        "paired_ci_pp": [
+          -91.18629908103593,
+          -89.49456975772766
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 9.837092731829573,
+            "beneficial_cases": 0,
+            "delta_pp": -90.16290726817043,
+            "errors": 1439,
+            "harmful_cases": 1439,
+            "n": 1596,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 9.962406015037594,
+            "beneficial_cases": 0,
+            "delta_pp": -90.0375939849624,
+            "errors": 1437,
+            "harmful_cases": 1437,
+            "n": 1596,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 9.147869674185463,
+            "beneficial_cases": 0,
+            "delta_pp": -90.85213032581454,
+            "errors": 1450,
+            "harmful_cases": 1450,
+            "n": 1596,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          9.837092731829573,
+          9.962406015037594,
+          9.147869674185463
+        ],
+        "seed_accuracy_pct_range": [
+          9.147869674185463,
+          9.962406015037594
+        ],
+        "seed_delta_pp": [
+          -90.16290726817043,
+          -90.0375939849624,
+          -90.85213032581454
+        ],
+        "seed_delta_pp_range": [
+          -90.85213032581454,
+          -90.0375939849624
+        ]
+      },
+      "oracle": {
+        "accuracy_pct": 100.0,
+        "beneficial_cases": 0,
+        "delta_pp": 0.0,
+        "errors": 0,
+        "harmful_cases": 0,
+        "n": 4788,
+        "paired_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "per_seed": [
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 1596,
+            "seed": 0
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 1596,
+            "seed": 1
+          },
+          {
+            "accuracy_pct": 100.0,
+            "beneficial_cases": 0,
+            "delta_pp": 0.0,
+            "errors": 0,
+            "harmful_cases": 0,
+            "n": 1596,
+            "seed": 2
+          }
+        ],
+        "seed_accuracy_pct": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "seed_accuracy_pct_range": [
+          100.0,
+          100.0
+        ],
+        "seed_delta_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed_delta_pp_range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "adaptive": {
+      "calls": 19152,
+      "exact_call_sequences": 4788,
+      "exact_calls": 19152,
+      "exact_time": 4788,
+      "exact_trace": 4788,
+      "extra_call_cases": 0,
+      "extra_calls": 0,
+      "late": 0,
+      "mean_calls": 4.0,
+      "missing_calls": 0,
+      "n": 4788,
+      "premature": 0,
+      "required_calls": 19152,
+      "timeout": 0
+    },
+    "posthoc": {
+      "perturbed_mismatches": 63,
+      "perturbed_oracle_correct": 3590,
+      "perturbed_oracle_timeouts": 382,
+      "perturbed_zero_add": 83,
+      "perturbed_zero_add_mismatches": 63
+    }
+  }
+}

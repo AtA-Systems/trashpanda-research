@@ -9,6 +9,7 @@ import hashlib
 import json
 import platform
 import random
+import sys
 import time
 from pathlib import Path
 
@@ -16,13 +17,17 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 
-from scripts.colab_drive_checkpoint import digest, publish, verify
+from scripts import interchangeable_bits_store as store
 from trashpanda.train import seed_everything
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ['scripts/interchangeable_bits.py', 'scripts/interchangeable_bits_pilot.py',
-           'scripts/interchangeable_bits_summary.py', 'scripts/colab_drive_checkpoint.py',
+           'scripts/interchangeable_bits_summary.py', 'scripts/interchangeable_bits_store.py',
            'src/trashpanda/train.py', 'src/trashpanda/bench/stats.py']
+
+
+def digest(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
 def identity(value):
@@ -201,10 +206,10 @@ def train_part(spec, train, validation, cfg, device='cpu', resume=None, until=No
 
 
 def freeze(output):
-    cfg = dict(schema='interchangeable-bits.plan.v1', training=dict(lr=.003, batch=128,
+    cfg = dict(schema='interchangeable-bits.plan.v2', training=dict(lr=.003, batch=128,
                steps=dict(encoder=800, decoder=1200), validate_every=100),
                train_examples=2048, validation_examples=512, test_examples=4096, test_seed=88001,
-               components=specs(), gpu='Tesla T4', torch='2.14.1+cu130', budget_seconds=14400,
+               components=specs(), gpu='Tesla T4', torch='2.14.1+cu130', budget_seconds=7200,
                reference='E0/D0', primary='one-component replacement of E0/D0; report deltas, no quality pass threshold',
                shared_interface=contract('shared'), private_interface=contract('private'),
                task=dict(name='compare two values', values=list(range(8)), labels=['less', 'equal', 'greater'],
@@ -230,33 +235,15 @@ def freeze(output):
 def check(plan, path, sha, device):
     if digest(path) != sha:
         raise ValueError('Frozen plan bytes differ')
+    if (plan['schema'] != 'interchangeable-bits.plan.v2' or plan['budget_seconds'] != 7200
+            or set(plan['source_files']) != set(SOURCES)):
+        raise ValueError('Expected frozen v2 plan, budget and source manifest')
     for name, expected in plan['source_files'].items():
         if digest(ROOT / name) != expected:
             raise ValueError('Frozen source differs: ' + name)
     if device == 'cuda' and (torch.cuda.get_device_name(0) != plan['gpu'] or str(torch.__version__) != plan['torch']):
         raise ValueError('Frozen hardware/software differs')
     seed_everything(0)
-
-
-def publish_json(path, dest, value):
-    write(path, value)
-    publish(path, digest(path), dest)
-
-
-def restore(root, drive, spec, plan_id):
-    latest = drive / spec['id'] / 'latest.json'
-    if not latest.exists():
-        return None
-    verify(latest, digest(latest))
-    record = read(latest)
-    path = Path(record['checkpoint'])
-    if path.parent != latest.parent:
-        raise ValueError('Invalid recovery path')
-    verify(path, record['sha256'])
-    state = torch.load(path, map_location='cpu', weights_only=True)
-    if state['plan'] != plan_id or state['spec'] != spec:
-        raise ValueError('Recovery plan/component differs')
-    return state
 
 
 def evaluate(plan, states, device):
@@ -338,22 +325,32 @@ def run(args):
     check(plan, args.plan, args.plan_sha256, args.device)
     if not time.time()+180 < args.deadline <= time.time()+plan['budget_seconds']:
         raise ValueError('Invalid bounded deadline')
-    if args.device == 'cuda' and not Path('/content/drive/MyDrive').is_dir():
-        raise ValueError('Mounted Drive is required')
-    verify(args.pilot, digest(args.pilot))
-    pilot = read(args.pilot)
-    if (pilot.get('status') != 'cuda_drive_resume_verified' or pilot.get('plan') != identity(plan)
+    plan_id = identity(plan)
+    data = store.get('pilot')
+    if data is None:
+        raise ValueError('Missing pilot')
+    pilot = json.loads(data)
+    if (pilot.get('status') != 'cuda_store_resume_verified' or pilot.get('plan') != plan_id
             or pilot.get('research_result') is not False or pilot.get('deterministic') is not True
             or pilot.get('warn_only') is not False or pilot.get('gpu') != plan['gpu']
             or pilot.get('torch') != plan['torch']):
-        raise ValueError('Compatible verified strict CUDA/Drive pilot required')
+        raise ValueError('Compatible verified strict CUDA storage pilot required')
     estimate = sum(pilot['timing'][s['role']]['elapsed'] / 100 * plan['training']['steps'][s['role']]
                    for s in plan['components']) * 3 + 2400 + 900
     if not 0 < estimate < args.deadline - time.time() - 180:
         raise ValueError('Conservative complete-study estimate does not fit remaining budget')
-    print('ESTIMATED_COMPLETE_STUDY_SECONDS', estimate, flush=True)
-    args.root.mkdir(parents=True, exist_ok=True)
-    args.drive.mkdir(parents=True, exist_ok=True)
+    print('ESTIMATED_COMPLETE_STUDY_SECONDS', estimate, file=sys.stderr, flush=True)
+    # Generation 1 is immutable. A disconnect may leave results without a marker.
+    complete = store.get('complete')
+    results = store.get('results')
+    if results is not None:
+        report = json.loads(results)
+        if report['schema'] != 'interchangeable-bits.results.v1' or report['plan'] != plan_id:
+            raise ValueError('Stored results differ from plan')
+        finish(plan_id, hashlib.sha256(results).hexdigest(), complete)
+        return
+    if complete is not None:
+        raise ValueError('Completion marker without results')
     states = {}
     for spec in plan['components']:
         train = make_data(spec['role'], spec['seed']+10000, plan['train_examples'], spec['basis'])
@@ -361,31 +358,31 @@ def run(args):
         for name, data in [('train', train), ('validation', val)]:
             if data_digest(data) != plan['data_hashes'][spec['id']+'/'+name]:
                 raise ValueError('Frozen data differs')
-        state = restore(args.root, args.drive, spec, identity(plan))
-        if state is None or state['step'] < plan['training']['steps'][spec['role']]:
+        state = store.get_state(spec['id'], spec, plan_id)
+        stop = plan['training']['steps'][spec['role']]
+        if state is not None and not (1 <= state['best_step'] <= state['step'] <= stop
+                                      and (state['step'] == stop or state['step'] % plan['training']['validate_every'] == 0)):
+            raise ValueError('Invalid recovery boundary')
+        if state is None or state['step'] < stop:
             def checkpoint(value, spec=spec):
-                value['plan'] = identity(plan)
-                local = args.root / spec['id'] / f'step-{value["step"]:06d}.pt'
-                local.parent.mkdir(parents=True, exist_ok=True)
-                torch.save(value, local)
-                dest = args.drive / spec['id'] / local.name
-                receipt = publish(local, digest(local), dest)
-                publish_json(local.parent/'latest.json', dest.parent/'latest.json',
-                             dict(checkpoint=str(dest), sha256=receipt['sha256'], step=value['step']))
-                for old in sorted(dest.parent.glob('step-*.pt'))[:-2]:
-                    old.unlink()
-                    old.with_suffix('.pt.receipt.json').unlink(missing_ok=True)
-                print('DURABLE', spec['id'], value['step'], value['best_loss'], flush=True)
+                store.put_state(spec['id'], value['step'], dict(value, plan=plan_id))
+                print('DURABLE', spec['id'], value['step'], value['best_loss'], file=sys.stderr, flush=True)
             state = train_part(spec, train, val, plan['training'], args.device, state,
                                checkpoint=checkpoint, deadline=args.deadline)
         states[spec['id']] = state
     if time.time()+180 >= args.deadline:
         raise TimeoutError('All components durable; evaluation requires more authorized time')
     result = evaluate(plan, states, args.device)
-    publish_json(args.root/'results.json', args.drive/'results.json', result)
-    publish_json(args.root/'complete.json', args.drive/'complete.json',
-                 dict(status='complete', plan=identity(plan), results_sha256=digest(args.root/'results.json')))
-    print('COMPLETE', digest(args.root/'results.json'), flush=True)
+    finish(plan_id, store.put_json('results', result), None)
+
+
+def finish(plan_id, sha, complete):
+    marker = dict(status='complete', plan=plan_id, results_sha256=sha)
+    if complete is None:
+        store.put_json('complete', marker)
+    elif json.loads(complete) != marker:
+        raise ValueError('Completion marker differs from results')
+    print('COMPLETE', sha, file=sys.stderr, flush=True)
 
 
 def main():
@@ -396,9 +393,7 @@ def main():
     p = sub.add_parser('run')
     p.add_argument('--plan', type=Path, required=True)
     p.add_argument('--plan-sha256', required=True)
-    p.add_argument('--pilot', type=Path, required=True)
     p.add_argument('--root', type=Path, required=True)
-    p.add_argument('--drive', type=Path, required=True)
     p.add_argument('--deadline', type=float, required=True)
     p.add_argument('--device', choices=['cpu', 'cuda'], default='cuda')
     args = parser.parse_args()
