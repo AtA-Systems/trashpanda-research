@@ -1,0 +1,40 @@
+{
+  "batch": 16,
+  "checkpoints": [
+    {
+      "checkpoint_id": "0c3e99346240cbaf364da7a3fd79c9fb9889cc4f7009479fc4647493fcdff6a4",
+      "checkpoint_sha256": "318bf49c66effb77b73ebbd27f936ab450cf0df8199ee50fcfaceeb5043860f1",
+      "seed": 0,
+      "weights": "7ee79bfad5bb181eed0f515f1bc0b93f31268f4a4efaee8eb0b201f7f3307565"
+    },
+    {
+      "checkpoint_id": "8b14be9f90a4358da08283a5c4cd7315874ec623bceffb0f57f1946d875abb5f",
+      "checkpoint_sha256": "41dcc7ab086be81c08424c1493c1342d0523ae2b51eb316de3993f852ea5e597",
+      "seed": 1,
+      "weights": "e37f353ecfeb517d8c48329f7ff462171de47703520dcbe4683f53bfc8cc32d7"
+    },
+    {
+      "checkpoint_id": "f6b3dca805d1765225ed1d266d1e717f93d8e4552b1857704878fa87dcd19c7a",
+      "checkpoint_sha256": "3a1471d92e2f2a2427bbb13c96f07392bbba1e5eed8c87c7f079a01d84255ca2",
+      "seed": 2,
+      "weights": "0018cb1f9a1279472ec0ae45d916fc45f75d2ab20d455af976c5a60a204b06d8"
+    }
+  ],
+  "datasets": {
+    "test": "4315190ca42b43e2144f730a8894984d736f733ffcf88a8d67d0604da87d4c19",
+    "train": "e4ab0d88c2ed555453e78a6e65eb2aa2439d5ec3766a839a955c263ce467fcae"
+  },
+  "device": "cpu",
+  "files": {
+    "docs/experiments/cognition-query-training.md": "f1bf4ecb3271d5189984778497e956f0c1b2a5a53fd09fcb43c287563dd29238",
+    "reports/cognition/slot-fidelity/plan.json": "e35baf05be20252dfdb4ba3ba0b2e09a88017d2de69752aeb77b8f9533bb9e55",
+    "scripts/query_core.py": "0bfc91fd5ab315cf2d6ab59e0fc640eaa3c7159294dd226b1fc3c1ecf32e66e6",
+    "scripts/query_data.py": "6e9b5f6a443a917cdb0f2af9ffe0d7cede53e44ca1ec5794d972b031bfbaea52",
+    "scripts/query_stats.py": "5f6ba6a7812c96ac5f4480dc5e61fe0a0dd967901e651078939f58c60eca1cf2",
+    "scripts/run_query.py": "81f653f3fea9286cbdefa91a76f31f6f34d4778f5f55d99b20102737aead3f5b"
+  },
+  "seconds": 3600,
+  "study": "COG-EXP-013A.v1",
+  "updates": 400,
+  "workers": 2
+}
