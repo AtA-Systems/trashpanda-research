@@ -1,0 +1,40 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint_id": "0c3e99346240cbaf364da7a3fd79c9fb9889cc4f7009479fc4647493fcdff6a4",
+      "checkpoint_sha256": "318bf49c66effb77b73ebbd27f936ab450cf0df8199ee50fcfaceeb5043860f1",
+      "seed": 0,
+      "weights": "7ee79bfad5bb181eed0f515f1bc0b93f31268f4a4efaee8eb0b201f7f3307565"
+    },
+    {
+      "checkpoint_id": "8b14be9f90a4358da08283a5c4cd7315874ec623bceffb0f57f1946d875abb5f",
+      "checkpoint_sha256": "41dcc7ab086be81c08424c1493c1342d0523ae2b51eb316de3993f852ea5e597",
+      "seed": 1,
+      "weights": "e37f353ecfeb517d8c48329f7ff462171de47703520dcbe4683f53bfc8cc32d7"
+    },
+    {
+      "checkpoint_id": "f6b3dca805d1765225ed1d266d1e717f93d8e4552b1857704878fa87dcd19c7a",
+      "checkpoint_sha256": "3a1471d92e2f2a2427bbb13c96f07392bbba1e5eed8c87c7f079a01d84255ca2",
+      "seed": 2,
+      "weights": "0018cb1f9a1279472ec0ae45d916fc45f75d2ab20d455af976c5a60a204b06d8"
+    }
+  ],
+  "data": "e14b113b702df78f8176e374aa7d8e87f2b6aedf5996f82d4b3ce89ea09fe68e",
+  "device": "cpu",
+  "files": {
+    "docs/experiments/cognition-slot-fidelity.md": "b353c079eac866161fd71fdff32a87e88b871894b24ac955e874a6dee3f8db98",
+    "reports/cognition/interface-fidelity/candidate.json": "140c75b102a7d9e1bd01f52e3d40ee465bd1f3b9319871761fcc8e778cc287b3",
+    "scripts/cognition_colab.py": "15ca29964b7addac3ac646f504bdddf14840f26cccb3892822044f24b573a21c",
+    "scripts/run_fidelity.py": "546b13136999eb547bdd71409c4757f8fdc7140dd196d65dfb1e93d9b913930f",
+    "scripts/run_slots.py": "8956ce88c6be3c3b89d41bb0e04045afa4fd2a1dda7c97180b671fb18b70ee8d",
+    "scripts/slot_probe.py": "baa9d0c352b25b19d430744af8a14f2ecf771e1b9f6388f56a4db6d21ecd1b7f",
+    "scripts/slot_stats.py": "6592a16b3c2bd10c60798995a155783ad3cb4d52d33a197901b4cd936cb04ee4",
+    "scripts/slot_worlds.py": "a990f1776611238eff998c6c57fb741685b2fac08de71f4df0889486609316a7"
+  },
+  "rows": 1152,
+  "schema": "cog-exp-012b.v1",
+  "seconds": 3600,
+  "threads": 1,
+  "training_updates": 0,
+  "worlds": 480
+}
