@@ -1,4 +1,6 @@
-# 14A · Offline preflight, not a training result
+# 14A · Calibration: offline preflight and synthetic pilot
+
+**[14A-P1 T4 measurements and cost scenarios](p1.md)** · Pilot complete; tuning not authorized. The sections below retain the offline record.
 
 [Issue #100](https://github.com/AtA-Systems/trashpanda/issues/100) · [Protocol and proposed pilot](../../../docs/experiments/cognition-e14a.md) · [Synthetic traces](cpu.json) · [Strict v2 audit](support.json) · [Revised v2.1 audit](support-v2.1.json)
 

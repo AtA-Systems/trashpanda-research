@@ -38,3 +38,20 @@ def test_published_accounting():
         blocks[stage] = sum(r['flops'] for r in row['routes'].values())
     assert result['blocks'] == blocks
     assert result['endpoints'] == endpoints(blocks)
+
+
+def test_pilot_forecast_and_digest(tmp_path, monkeypatch):
+    from scripts import e14_forecast as pilot
+    gpu = pilot.verify()
+    work = pilot.forecast(gpu)
+    cost = gpu['endpoints']
+    for phase in ('P', 'C'):
+        assert work[phase]['training_flops'] == 5 * cost['physical_' + phase]
+    assert work['tuning']['training_flops'] == 6 * cost['physical_C'] - 4 * cost['prefix']
+    assert work['tuning']['by_stage']['prefix'] == 20000
+    assert sum(r['text_panels_before_extra_milestones'] for r in work.values()) == 7969
+    assert sum(r['update_hours'] for r in work.values()) == pytest.approx(30.26874458)
+    monkeypatch.setattr(pilot, 'ROOT', tmp_path)
+    (tmp_path / 'p1.json').write_text('{}')
+    with pytest.raises(ValueError, match='digest'):
+        pilot.verify()
