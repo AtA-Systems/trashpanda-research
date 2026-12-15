@@ -10,6 +10,7 @@ The Wiki links below explain the findings. Each evidence directory holds raw res
 
 - [12 · Language interface fidelity](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012) · [Protocol and execution](../../docs/experiments/cognition-interface-execution.md) · [Evidence and replay](interface-fidelity/)
 - [13B2 · Fresh structured baseline](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2) · [Training and separate fixed-budget evaluation](query-roles-redo/)
+- [13D · Independent bilingual integration](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D) · [Protocol](../../docs/experiments/cognition-d13.md) · [Evidence and replay](d13/)
 
 ## Interchangeable components
 
