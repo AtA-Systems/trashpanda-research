@@ -1,0 +1,297 @@
+{
+  "seed": 14200,
+  "python": "3.12.3",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.27.0",
+  "methodology": {
+    "multiply_add": 2,
+    "implementation": "torch.utils.flop_counter.FlopCounterMode dispatch formulas",
+    "included": "registered dense/attention matrix products, forward and actual backward (including frozen-path input gradients)",
+    "excluded": "unregistered elementwise/normalization/softmax/loss/optimizer operations, indexing, tokenization, SQLite, I/O and transfers",
+    "claim": "dense/attention FLOPs estimate, not total executed machine instructions or a hardware performance counter"
+  },
+  "device": "cpu",
+  "stages": {
+    "prefix": {
+      "routes": {
+        "en-en": {
+          "flops": 56349917184,
+          "ops": {
+            "aten.addmm": 8782053376,
+            "aten.mm": 44745949184,
+            "aten.bmm": 2821914624
+          }
+        },
+        "en-es": {
+          "flops": 56349917184,
+          "ops": {
+            "aten.addmm": 8782053376,
+            "aten.mm": 44745949184,
+            "aten.bmm": 2821914624
+          }
+        },
+        "es-en": {
+          "flops": 56349917184,
+          "ops": {
+            "aten.addmm": 8782053376,
+            "aten.mm": 44745949184,
+            "aten.bmm": 2821914624
+          }
+        },
+        "es-es": {
+          "flops": 56349917184,
+          "ops": {
+            "aten.addmm": 8782053376,
+            "aten.mm": 44745949184,
+            "aten.bmm": 2821914624
+          }
+        }
+      },
+      "replay": "449a1e0eb0a80431aa92335bcd23fd5045d2b5f762efbf02377ac548b4510be3",
+      "checkpoint_bytes": 34106525,
+      "trainable": 2907730
+    },
+    "S": {
+      "routes": {
+        "en-en": {
+          "flops": 4564705280,
+          "ops": {
+            "aten.addmm": 892985344,
+            "aten.mm": 3561963520,
+            "aten.bmm": 109756416
+          }
+        },
+        "en-es": {
+          "flops": 4564705280,
+          "ops": {
+            "aten.addmm": 892985344,
+            "aten.mm": 3561963520,
+            "aten.bmm": 109756416
+          }
+        },
+        "es-en": {
+          "flops": 4564705280,
+          "ops": {
+            "aten.addmm": 892985344,
+            "aten.mm": 3561963520,
+            "aten.bmm": 109756416
+          }
+        },
+        "es-es": {
+          "flops": 4564705280,
+          "ops": {
+            "aten.addmm": 892985344,
+            "aten.mm": 3561963520,
+            "aten.bmm": 109756416
+          }
+        }
+      },
+      "replay": "466c2bcedaff90d9ad4f483529c58e4cb078bd72bf0816b4d789ccbb1af9ddde",
+      "checkpoint_bytes": 62955949,
+      "trainable": 4633716
+    },
+    "J": {
+      "routes": {
+        "en-en": {
+          "flops": 61090791424,
+          "ops": {
+            "aten.addmm": 9690906624,
+            "aten.mm": 48462462976,
+            "aten.bmm": 2937421824
+          }
+        },
+        "en-es": {
+          "flops": 61090791424,
+          "ops": {
+            "aten.addmm": 9690906624,
+            "aten.mm": 48462462976,
+            "aten.bmm": 2937421824
+          }
+        },
+        "es-en": {
+          "flops": 61090791424,
+          "ops": {
+            "aten.addmm": 9690906624,
+            "aten.mm": 48462462976,
+            "aten.bmm": 2937421824
+          }
+        },
+        "es-es": {
+          "flops": 61090791424,
+          "ops": {
+            "aten.addmm": 9690906624,
+            "aten.mm": 48462462976,
+            "aten.bmm": 2937421824
+          }
+        }
+      },
+      "replay": "6cb447f29b58858c3209a4570c6b93ffa784ea41415218d6448f798a9656943d",
+      "checkpoint_bytes": 75552557,
+      "trainable": 6337142
+    },
+    "J0": {
+      "routes": {
+        "en-en": {
+          "flops": 60049301504,
+          "ops": {
+            "aten.mm": 47651962880,
+            "aten.bmm": 2928328704,
+            "aten.addmm": 9469009920
+          }
+        },
+        "en-es": {
+          "flops": 60049301504,
+          "ops": {
+            "aten.mm": 47651962880,
+            "aten.bmm": 2928328704,
+            "aten.addmm": 9469009920
+          }
+        },
+        "es-en": {
+          "flops": 60049301504,
+          "ops": {
+            "aten.mm": 47651962880,
+            "aten.bmm": 2928328704,
+            "aten.addmm": 9469009920
+          }
+        },
+        "es-es": {
+          "flops": 60049301504,
+          "ops": {
+            "aten.mm": 47651962880,
+            "aten.bmm": 2928328704,
+            "aten.addmm": 9469009920
+          }
+        }
+      },
+      "replay": "0183a06350ca0ef40f349c2d7c013cca0cded4cece411f3f286d74c64f29a6f1",
+      "checkpoint_bytes": 75130973,
+      "trainable": 6336628
+    },
+    "M": {
+      "routes": {
+        "en-en": {
+          "flops": 29908942848,
+          "ops": {
+            "aten.mm": 29144530944,
+            "aten.bmm": 764411904
+          }
+        },
+        "en-es": {
+          "flops": 29908942848,
+          "ops": {
+            "aten.mm": 29144530944,
+            "aten.bmm": 764411904
+          }
+        },
+        "es-en": {
+          "flops": 29908942848,
+          "ops": {
+            "aten.mm": 29144530944,
+            "aten.bmm": 764411904
+          }
+        },
+        "es-es": {
+          "flops": 29908942848,
+          "ops": {
+            "aten.mm": 29144530944,
+            "aten.bmm": 764411904
+          }
+        }
+      },
+      "replay": "0eb6a6cdfb6e3ecb4883000ee71f4319136f215b0f43ad1fdd8c3b38f3be03b4",
+      "checkpoint_bytes": 76015997,
+      "trainable": 6328512
+    },
+    "M+": {
+      "routes": {
+        "en-en": {
+          "flops": 30073061376,
+          "ops": {
+            "aten.mm": 29253943296,
+            "aten.bmm": 764411904,
+            "aten.addmm": 54706176
+          }
+        },
+        "en-es": {
+          "flops": 30073061376,
+          "ops": {
+            "aten.mm": 29253943296,
+            "aten.bmm": 764411904,
+            "aten.addmm": 54706176
+          }
+        },
+        "es-en": {
+          "flops": 30073061376,
+          "ops": {
+            "aten.mm": 29253943296,
+            "aten.bmm": 764411904,
+            "aten.addmm": 54706176
+          }
+        },
+        "es-es": {
+          "flops": 30073061376,
+          "ops": {
+            "aten.mm": 29253943296,
+            "aten.bmm": 764411904,
+            "aten.addmm": 54706176
+          }
+        }
+      },
+      "replay": "d65ebc126f9446e1156f21957621687632b7e7fdb32ef51f69fd230c9f0326f0",
+      "checkpoint_bytes": 96611005,
+      "trainable": 8044016
+    }
+  },
+  "blocks": {
+    "prefix": 225399668736,
+    "S": 18258821120,
+    "J": 244363165696,
+    "J0": 240197206016,
+    "M": 119635771392,
+    "M+": 120292245504
+  },
+  "endpoints": {
+    "cap": 868953128960000,
+    "prefix": 563499171840000,
+    "arms": {
+      "S": {
+        "C_steps": 76916,
+        "C_flops": 868950990356480,
+        "C_shortfall": 2138603520,
+        "C_over_P_steps": 3.8458,
+        "P_flops": 609146224640000
+      },
+      "J": {
+        "C_steps": 15000,
+        "C_flops": 868953128960000,
+        "C_shortfall": 0,
+        "C_over_P_steps": 0.75,
+        "P_flops": 1174407086080000
+      },
+      "J0": {
+        "C_steps": 14468,
+        "C_flops": 868793294159872,
+        "C_shortfall": 159834800128,
+        "C_over_P_steps": 0.7234,
+        "P_flops": 1200986030080000
+      },
+      "M": {
+        "C_steps": 29052,
+        "C_flops": 868914607620096,
+        "C_shortfall": 38521339904,
+        "C_over_P_steps": 1.4526,
+        "P_flops": 598178856960000
+      },
+      "M+": {
+        "C_steps": 28892,
+        "C_flops": 868870889275392,
+        "C_shortfall": 82239684608,
+        "C_over_P_steps": 1.4446,
+        "P_flops": 601461227520000
+      }
+    },
+    "physical_P": 3620680253440000,
+    "physical_C": 3780983738531840
+  }
+}
