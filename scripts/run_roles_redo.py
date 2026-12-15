@@ -181,6 +181,36 @@ def pilot(folder, vocab, device, stream):
     print('Verified optimizer replay', expected, flush=True)
 
 
+def resume_fits(folder, fits, plan):
+    complete = json.loads((folder / 'complete.json').read_bytes())
+    step = complete['step']
+    if (complete['status'] != 'inconclusive' or not 0 < step < CAP or step % INTERVAL
+            or set(complete['files']) != {'plan.json', 'curve.json', 'seals.json'}
+            or any(digest(folder / name) != sha for name, sha in complete['files'].items())):
+        raise ValueError('Invalid or already scored parent')
+    parent = json.loads((folder / 'plan.json').read_bytes())
+    for key in ('revision', 'seeds', 'splits', 'initial', 'inventory', 'cap', 'interval',
+                'torch', 'device', 'gpu', 'cuda', 'vram'):
+        if parent.get(key) != plan.get(key):
+            raise ValueError('Recovery mismatch: ' + key)
+    if parent['files']['scripts/redo_data.py'] != plan['files']['scripts/redo_data.py']:
+        raise ValueError('Changed data generator')
+    curve = json.loads((folder / 'curve.json').read_bytes())
+    seals = json.loads((folder / 'seals.json').read_bytes())
+    if (len(curve) * INTERVAL != step or set(seals) != set(fits) or
+            any(set(point) != set(fits) or any(row['step'] != i * INTERVAL for row in point.values())
+                for i, point in enumerate(curve, 1)) or ready(curve)):
+        raise ValueError('Inconsistent validation history or already converged')
+    for key, fit in fits.items():
+        restore_fit(folder / f'{key}.pt', fit, step, complete['files']['plan.json'])
+        if weight_hash(fit[0]) != seals[key]:
+            raise ValueError('Recovery seal mismatch')
+    plan['resume'] = dict(step=step, parent=digest(folder / 'complete.json'),
+                          plan=complete['files']['plan.json'], prior_seconds=complete['seconds'])
+    print('Restored all model and optimizer seals at', step, flush=True)
+    return curve
+
+
 def main():
     from scripts import redo_data
     parser = argparse.ArgumentParser(description=__doc__)
@@ -188,6 +218,7 @@ def main():
     parser.add_argument('--device', choices=['cpu', 'cuda'], required=True)
     parser.add_argument('--stream', action='store_true')
     parser.add_argument('--revision')
+    parser.add_argument('--resume', type=Path)
     parser.add_argument('--seconds', type=int, default=7200)
     args = parser.parse_args()
     out = args.output
@@ -216,10 +247,10 @@ def main():
     plan['initial'] = {k: fit[3] for k, fit in fits.items()}
     plan['inventory'] = {k: sum(p.numel() for p in fits[next(iter(fits))][0].get_submodule(k).parameters())
                          for k in MODULES}
+    curve = resume_fits(args.resume, fits, plan) if args.resume else []
     write_json(out / 'plan.json', plan)
     plan_hash = digest(out / 'plan.json')
-    print('Initialized', plan['initial'], flush=True)
-    curve = []
+    print('Initial identities', plan['initial'], flush=True)
 
     def block(key):
         model, opt, params, _ = fits[key]
@@ -237,7 +268,7 @@ def main():
         return result
 
     last_block = 0
-    for end in range(INTERVAL, CAP+1, INTERVAL):
+    for end in range((len(curve)+1)*INTERVAL, CAP+1, INTERVAL):
         tick = time.monotonic()
         curve.append({key: block(key) for key in fits})
         write_json(out / 'curve.json', curve)

@@ -9,3 +9,7 @@ Single T4 (A100 unavailable; no A100 fits), FP32 deterministic, sequential fits 
 From recursive research checkout with upstream dependencies, fresh output only:
 
     PYTHONPATH=src:. OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m scripts.run_roles_redo --device cuda --output runs/roles-redo-gpu
+
+### Authorized continuation after the original budget (before further fitting)
+
+The first T4 stopped at 4,500 updates without scoring. After reviewing validation, a separate one-hour T4 budget was authorized, including provisioning and checkpoint transfers. This is a post-validation extension, not part of the original time budget. Preserve the original inconclusive record. Continue all six fits at update 4,501 with the original data stream, optimizer moments, RNG, and validation history. No change to the gate, 10,000 total update cap, or test protocol. From a verified immutable final bundle, use a fresh output path and add `--resume PATH_TO_BUNDLE --seconds 3600` (subtract setup time when using an allocation deadline). Check bundle hashes including optimizer files against the storage manifest before transfer and restore. Use `CUBLAS_WORKSPACE_CONFIG=:4096:8` for deterministic CUDA.
