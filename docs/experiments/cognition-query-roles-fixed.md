@@ -1,0 +1,9 @@
+# 13B separate fixed-budget evaluation — frozen before held-out scoring
+
+The [training study](cognition-query-roles-redo.md) was inconclusive. After seeing validation through 10,000 steps, we authorized a separate evaluation of the common terminal budget, not a relaxation of the convergence criterion. This is conditional on these six fixed fits, not a comparison at convergence. Parent completion SHA-256: `5cfc5ebded96419875e41370c092365d78e29b78705def1a8c7c5ef45966c709`. No selection, optimization, tuning, extra training, or alternate checkpoint. One T4, at most 30 minutes including provisioning and transfer, deterministic FP32. Verify all six seals, source and dataset identities before inference and seals again afterwards. No early exit; eight recurrent steps. No replacement of the original evidence.
+
+Use the original [13B outcomes](cognition-query-roles.md) on the untouched redo test (seed 13020): 128 base worlds per group, each with two different questions and relevant/irrelevant edits. Primary: separate minus mixed fraction with both decoded answers right, separately for early and late two-hop branches. Report both, not the better one. Average the three paired seeds per world before descriptive 95% normal intervals over worlds; these are not seed uncertainty or multiplicity-adjusted. Report seed differences. Secondary: controls, unseen three-hop lengths, individual accuracy, changes, intervention consistency, exhaustion and supervised state diagnostics. Length shift also changes graph size and source position; failure does not identify a unique mechanism. No best-step readout. Preserve raw predictions and summary. No automatic rerun.
+
+From recursive research checkout with original verified private bundle and matching T4 environment:
+
+    CUBLAS_WORKSPACE_CONFIG=:4096:8 PYTHONPATH=src:. python -m scripts.evaluate_roles_fixed --parent PATH_TO_BUNDLE --output runs/fixed-eval
