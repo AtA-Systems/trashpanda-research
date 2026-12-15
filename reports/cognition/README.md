@@ -9,6 +9,7 @@ The Wiki links below explain the findings. Each evidence directory holds raw res
 ## Integrated language proof of concept
 
 - [12 · Language interface fidelity](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012) · [Protocol and execution](../../docs/experiments/cognition-interface-execution.md) · [Evidence and replay](interface-fidelity/)
+- [13B2 · Fresh structured baseline](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2) · [Training and separate fixed-budget evaluation](query-roles-redo/)
 
 ## Interchangeable components
 
