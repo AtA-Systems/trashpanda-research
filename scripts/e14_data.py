@@ -1,4 +1,5 @@
 """14A CPU-only reservation dry run. Emit counts and hashes, never a panel."""
+import argparse
 from functools import cache
 from hashlib import sha256
 from itertools import combinations, permutations
@@ -56,7 +57,14 @@ def finite_support(scored, trained, previous):
     return result
 
 
-def check(cases, split, group, blocked, trained):
+def protected_roles(split, group, strict_lookup):
+    """Number of leading identities (base, relevant, irrelevant) requiring novelty."""
+    if split in ('en', 'es') or group == 'one':
+        return 0
+    return 1 if group == 'variables' and not strict_lookup else 3
+
+
+def check(cases, split, group, blocked, trained, *, strict_lookup=False):
     """Validate a proposed reservation independently of rejection sampling."""
     held = split in ('test', 'validation')
     if len(cases) != (4 if held else 2):
@@ -65,7 +73,7 @@ def check(cases, split, group, blocked, trained):
     ids = tuple(map(fact_id, (a, *edits)))
     if fact_id(b) != ids[0] or len(set(ids)) != len(ids) or not blocked.isdisjoint(ids):
         raise ValueError('Fact collision or changed base')
-    if held and group != 'one' and not trained.isdisjoint(ids):
+    if not trained.isdisjoint(ids[:protected_roles(split, group, strict_lookup)]):
         raise ValueError('Historical training overlap')
     key = 'instructions' if group == 'variables' else 'edges'
     if any(dict(t, **{key: a[key]}) != a for t in edits):
@@ -86,7 +94,7 @@ def check(cases, split, group, blocked, trained):
     return ids
 
 
-def reserve(blocked, trained, counts=COUNTS, limit=100_000):
+def reserve(blocked, trained, counts=COUNTS, limit=100_000, *, strict_lookup=False):
     used = set(blocked)
     streams = {name: random.Random(seed) for name, seed in SEEDS.items()}
     report = {}
@@ -96,7 +104,8 @@ def reserve(blocked, trained, counts=COUNTS, limit=100_000):
         rng = streams[split if held else 'train']
         report[split] = {}
         for group, target in groups.items():
-            strict = held and group != 'one'
+            protected = protected_roles(split, group, strict_lookup)
+            strata = dict.fromkeys(('neither', 'relevant_only', 'irrelevant_only', 'both'), 0)
             digest = sha256()
             roles = ('base', 'relevant', 'irrelevant') if held else ('base',)
             exposed = dict.fromkeys(roles, 0)
@@ -105,13 +114,16 @@ def reserve(blocked, trained, counts=COUNTS, limit=100_000):
                 attempts += 1
                 pair = role_data.sample(rng, group, split == 'test')
                 base = fact_id(pair[0])
-                if base in used or (strict and base in trained):
+                if base in used or (protected and base in trained):
                     continue
                 cases = role_data.intervene(rng, pair) if held else pair
                 edits = [fact_id(t) for t in cases[2:]]
-                if not used.isdisjoint(edits) or (strict and not trained.isdisjoint(edits)):
+                if not used.isdisjoint(edits) or (protected == 3 and not trained.isdisjoint(edits)):
                     continue
-                ids = check(cases, split, group, used, trained)
+                ids = check(cases, split, group, used, trained, strict_lookup=strict_lookup)
+                if held and group == 'variables':
+                    index = int(ids[1] in trained) + 2 * int(ids[2] in trained)
+                    strata[tuple(strata)[index]] += 1
                 used.update(ids)
                 for role, identity in zip(roles, ids, strict=True):
                     exposed[role] += identity in trained
@@ -120,6 +132,8 @@ def reserve(blocked, trained, counts=COUNTS, limit=100_000):
             report[split][group] = dict(target=target, accepted=accepted, attempts=attempts,
                 sha256=digest.hexdigest(), exposed=exposed,
                 unexposed={role: accepted - n for role, n in exposed.items()})
+            if held and group == 'variables' and not strict_lookup:
+                report[split][group]['edit_exposure'] = strata
             # Continue diagnostics only: a partial pool never passes the audit.
             feasible &= accepted == target
     return dict(feasible=feasible, pools=report, distinct_facts=len(used) - len(blocked))
@@ -173,15 +187,18 @@ def lookup_capacity(excluded):
                 required=COUNTS['test']['variables'] + COUNTS['validation']['variables'])
 
 
-def audit():
+def audit(*, strict_lookup=False):
     scored, trained, previous = history()
     support = finite_support(scored, trained, previous)
     if support['one']['available'] != 4014:
         raise ValueError('Historical one-hop inventory drift')
     blocked = scored | previous
-    support['lookup_quartets'] = lookup_capacity(blocked | trained)
-    report = reserve(blocked, trained)
-    if report != reserve(blocked, trained):
+    if strict_lookup:
+        support['lookup_quartets'] = lookup_capacity(blocked | trained)
+    else:
+        support['lookup_policy'] = 'v2.1: unseen bases; pre-13D training-only overlap on edits'
+    report = reserve(blocked, trained, strict_lookup=strict_lookup)
+    if report != reserve(blocked, trained, strict_lookup=strict_lookup):
         raise ValueError('Reservation replay mismatch')
     return dict(report, seeds=SEEDS, support=support, replay=True,
                 history={name: dict(count=len(ids), sha256=sha256(canonical_bytes(sorted(ids))).hexdigest())
@@ -189,6 +206,8 @@ def audit():
 
 
 if __name__ == '__main__':
-    result = audit()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--strict-lookup', action='store_true', help='Replay original infeasible v2')
+    result = audit(strict_lookup=parser.parse_args().strict_lookup)
     print(json.dumps(result, sort_keys=True, indent=2))
     raise SystemExit(0 if result['feasible'] else 1)

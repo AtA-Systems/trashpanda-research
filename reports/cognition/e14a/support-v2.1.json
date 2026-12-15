@@ -1,0 +1,293 @@
+{
+  "distinct_facts": 89728,
+  "feasible": true,
+  "history": {
+    "d13": {
+      "count": 16896,
+      "sha256": "e08f421b9041ca88e433e0b4c9cc4aaa21fa6b71e40038dc7bc6776c2ba7db57"
+    },
+    "scored": {
+      "count": 17533,
+      "sha256": "f8a46367d772f5e1dd4b0584b6c6e56d4068f63a6b34e36ba9c5dca0161fefd3"
+    },
+    "trained": {
+      "count": 76243,
+      "sha256": "c17c7269f958a6e0e2689f5f9feaceb2f0d89321c2f8c60e35ac353a9548de7e"
+    }
+  },
+  "pools": {
+    "en": {
+      "early": {
+        "accepted": 20000,
+        "attempts": 20021,
+        "exposed": {
+          "base": 86
+        },
+        "sha256": "bc4e25acbca45883da483894ce7e059b0e12ab1286d1ca4e5fc8dba4a319da6b",
+        "target": 20000,
+        "unexposed": {
+          "base": 19914
+        }
+      },
+      "late": {
+        "accepted": 20000,
+        "attempts": 20058,
+        "exposed": {
+          "base": 79
+        },
+        "sha256": "9bdc22e3ac040373563987a864fd64b8250e255874f5eba1f1d0a9b65bbd18e3",
+        "target": 20000,
+        "unexposed": {
+          "base": 19921
+        }
+      },
+      "one": {
+        "accepted": 512,
+        "attempts": 1868,
+        "exposed": {
+          "base": 507
+        },
+        "sha256": "6ddaf6541e1f2cf4dd8abd75d8995dba91e9953ab6deb577f58bd7ae06a613a1",
+        "target": 512,
+        "unexposed": {
+          "base": 5
+        }
+      },
+      "variables": {
+        "accepted": 2048,
+        "attempts": 3530,
+        "exposed": {
+          "base": 1820
+        },
+        "sha256": "69de006d76860429416e94c6d0b75f0eb1ec58154ba5347a078853972dfef5c6",
+        "target": 2048,
+        "unexposed": {
+          "base": 228
+        }
+      }
+    },
+    "es": {
+      "early": {
+        "accepted": 20000,
+        "attempts": 20088,
+        "exposed": {
+          "base": 94
+        },
+        "sha256": "d352f74147e4f3f94595ac110e396172c32a7a56af4d26d18a41060acec920e5",
+        "target": 20000,
+        "unexposed": {
+          "base": 19906
+        }
+      },
+      "late": {
+        "accepted": 20000,
+        "attempts": 20115,
+        "exposed": {
+          "base": 80
+        },
+        "sha256": "dff466eea5bdecaa362b60b96d5f51806edf55eeba610550d7fa99300958e866",
+        "target": 20000,
+        "unexposed": {
+          "base": 19920
+        }
+      },
+      "one": {
+        "accepted": 512,
+        "attempts": 2183,
+        "exposed": {
+          "base": 507
+        },
+        "sha256": "9dac7b717f2420165a070d0e3d3d6712f24684ddf7492c1b850ebeac93598205",
+        "target": 512,
+        "unexposed": {
+          "base": 5
+        }
+      },
+      "variables": {
+        "accepted": 2048,
+        "attempts": 4384,
+        "exposed": {
+          "base": 1807
+        },
+        "sha256": "5a79b981a49f2b124de88a576d45a811f911bda0d2bbdbe695a79501d4278729",
+        "target": 2048,
+        "unexposed": {
+          "base": 241
+        }
+      }
+    },
+    "test": {
+      "early": {
+        "accepted": 256,
+        "attempts": 258,
+        "exposed": {
+          "base": 0,
+          "irrelevant": 0,
+          "relevant": 0
+        },
+        "sha256": "e75ec95dfb9af7887b0ea64b4714f4fb9ff09582dce8baf109247d4c022699c8",
+        "target": 256,
+        "unexposed": {
+          "base": 256,
+          "irrelevant": 256,
+          "relevant": 256
+        }
+      },
+      "late": {
+        "accepted": 256,
+        "attempts": 257,
+        "exposed": {
+          "base": 0,
+          "irrelevant": 0,
+          "relevant": 0
+        },
+        "sha256": "2d67564dc54877bd72aac800d1ab64f37a2ce08c611b050ffe84a5c900b1959f",
+        "target": 256,
+        "unexposed": {
+          "base": 256,
+          "irrelevant": 256,
+          "relevant": 256
+        }
+      },
+      "one": {
+        "accepted": 256,
+        "attempts": 2786,
+        "exposed": {
+          "base": 254,
+          "irrelevant": 252,
+          "relevant": 255
+        },
+        "sha256": "0bfc7b636e7a06f1cf7bdd72692d7acb3ba76d11f20d2f5ae7fbc3d27e93649a",
+        "target": 256,
+        "unexposed": {
+          "base": 2,
+          "irrelevant": 4,
+          "relevant": 1
+        }
+      },
+      "variables": {
+        "accepted": 256,
+        "attempts": 5805,
+        "edit_exposure": {
+          "both": 207,
+          "irrelevant_only": 13,
+          "neither": 1,
+          "relevant_only": 35
+        },
+        "exposed": {
+          "base": 0,
+          "irrelevant": 220,
+          "relevant": 242
+        },
+        "sha256": "4855c561b9211367163a689c15eb1ea6e70e74f36744c74bef13391e521ed2c4",
+        "target": 256,
+        "unexposed": {
+          "base": 256,
+          "irrelevant": 36,
+          "relevant": 14
+        }
+      }
+    },
+    "validation": {
+      "early": {
+        "accepted": 128,
+        "attempts": 130,
+        "exposed": {
+          "base": 0,
+          "irrelevant": 0,
+          "relevant": 0
+        },
+        "sha256": "e46244471625ea5df66af9d61b963d1749f82e90ab957294993ac6a2458e6613",
+        "target": 128,
+        "unexposed": {
+          "base": 128,
+          "irrelevant": 128,
+          "relevant": 128
+        }
+      },
+      "late": {
+        "accepted": 128,
+        "attempts": 132,
+        "exposed": {
+          "base": 0,
+          "irrelevant": 0,
+          "relevant": 0
+        },
+        "sha256": "f43e7ceae0cb82c173322d0342d43fdde12e03ffa7319125f8a0d30d5eea6dad",
+        "target": 128,
+        "unexposed": {
+          "base": 128,
+          "irrelevant": 128,
+          "relevant": 128
+        }
+      },
+      "one": {
+        "accepted": 128,
+        "attempts": 2690,
+        "exposed": {
+          "base": 128,
+          "irrelevant": 126,
+          "relevant": 128
+        },
+        "sha256": "cfb568d80a33594e0b526ecb6326d36620a10c156e07becb77dd710cd106e798",
+        "target": 128,
+        "unexposed": {
+          "base": 0,
+          "irrelevant": 2,
+          "relevant": 0
+        }
+      },
+      "variables": {
+        "accepted": 128,
+        "attempts": 3793,
+        "edit_exposure": {
+          "both": 111,
+          "irrelevant_only": 7,
+          "neither": 1,
+          "relevant_only": 9
+        },
+        "exposed": {
+          "base": 0,
+          "irrelevant": 118,
+          "relevant": 120
+        },
+        "sha256": "b08d569a64fc7d664bc6b657e7a0d2a005c75ec49933d37760c1fbb732a9d53d",
+        "target": 128,
+        "unexposed": {
+          "base": 128,
+          "irrelevant": 10,
+          "relevant": 8
+        }
+      }
+    }
+  },
+  "replay": true,
+  "seeds": {
+    "test": 14100,
+    "train": 14102,
+    "validation": 14101
+  },
+  "support": {
+    "lookup_policy": "v2.1: unseen bases; pre-13D training-only overlap on edits",
+    "one": {
+      "available": 4014,
+      "d13": 4224,
+      "eligible_before_edits": 4014,
+      "scored": 1170,
+      "total": 9408,
+      "unseen": 38
+    },
+    "shared_branching_before_exclusions": {
+      "other": 12579840,
+      "test": 4354560
+    },
+    "variables": {
+      "available": 13159,
+      "d13": 4224,
+      "eligible_before_edits": 1888,
+      "scored": 1433,
+      "total": 18816,
+      "unseen": 1888
+    }
+  }
+}
