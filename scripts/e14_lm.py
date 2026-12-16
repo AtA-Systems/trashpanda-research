@@ -4,6 +4,7 @@ from torch import nn
 from torch.nn import functional as F
 
 from scripts import d13_data as corpus
+from scripts.e14_sizes import check_size
 from trashpanda.cognition import tasks
 from trashpanda.cognition.training import pad_fields
 from trashpanda.config import ModelConfig
@@ -31,10 +32,11 @@ def prompt(task, src, dst):
     return [IDS[w] for w in ('<bos>', f'<src_{src}>', f'<dst_{dst}>', *words, '<answer>')]
 
 
-def encode(batch, answers, src, dst, device):
+def encode(batch, answers, src, dst, device, *, batch_size=BATCH):
     """Right padding is causally invisible to all scored positions. Labels are shifted."""
-    if len(batch) != BATCH or len(answers) != BATCH:
-        raise ValueError('Expected 16 examples')
+    check_size(batch_size)
+    if len(batch) != batch_size or len(answers) != batch_size:
+        raise ValueError(f'Expected {batch_size} examples')
     inputs, labels, markers = [], [], []
     for task, symbol in zip(batch, answers):
         prefix = prompt(task, src, dst)
@@ -50,8 +52,10 @@ def encode(batch, answers, src, dst, device):
 
 
 class Monolith(nn.Module):
-    def __init__(self, arm, seed, device):
+    def __init__(self, arm, seed, device, batch_size=BATCH):
         super().__init__()
+        check_size(batch_size)
+        self.batch_size = batch_size
         if arm not in ('M', 'M+'):
             raise ValueError('Unknown LM arm')
         self.arm = arm
@@ -75,8 +79,8 @@ class Monolith(nn.Module):
         return out.logits, {name: head(prefix) for name, head in self.heads.items()}
 
 
-def build(arm, seed, device):
-    return Monolith(arm, seed, device)
+def build(arm, seed, device, batch_size=BATCH):
+    return Monolith(arm, seed, device, batch_size)
 
 
 def auxiliary_loss(pred, batch, solutions):
@@ -101,7 +105,7 @@ def loss(model, arm, batch, src, dst):
         raise ValueError('LM arm mismatch')
     solutions = [tasks.execute(t) for t in batch]
     inputs, labels, markers = encode(batch, [s[0] for s in solutions], src, dst,
-                                     next(model.parameters()).device)
+                                     next(model.parameters()).device, batch_size=model.batch_size)
     logits, pred = model(inputs, markers)
     ce = F.cross_entropy(logits.flatten(0, 1), labels.flatten())
     return ce if arm == 'M' else ce + auxiliary_loss(pred, batch, solutions)

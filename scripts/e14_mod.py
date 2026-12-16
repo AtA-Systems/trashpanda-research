@@ -12,6 +12,7 @@ from trashpanda.cognition.objectives import alignment, language_loss, masked_mea
 from trashpanda.cognition.runtime import unroll
 from trashpanda.cognition.training import pad_fields
 from scripts import d13_data, role_core
+from scripts.e14_sizes import check_size
 
 LANGS = ('en', 'es')
 INPUT_LENGTH = 32  # BOS + seven query words + six triples and five separators + EOS
@@ -31,11 +32,12 @@ class _AllValid(nn.Module):
         return values.new_ones((*values.shape[:2], 1))
 
 
-def build(arm, seed, device):
+def build(arm, seed, device, batch_size=16):
+    check_size(batch_size)
     device = torch.device(device)
     if arm not in ('prefix', 'S', 'J', 'J0') or device.type not in ('cpu', 'cuda'):
         raise ValueError('Expected a CPU or CUDA modular arm')
-    cfg = resolve('latent-core-research', dict(seed=seed, device=device.type, batch=16))
+    cfg = resolve('latent-core-research', dict(seed=seed, device=device.type, batch=batch_size))
     model = nn.Module()
     model.arm, model.config = arm, cfg
     with torch.random.fork_rng(devices=[]):
@@ -88,7 +90,7 @@ def _predicted(slots, logits):
 
 
 def loss(model, arm, batch, src, dst):
-    if arm != model.arm or src not in LANGS or dst not in LANGS or len(batch) != 16:
+    if arm != model.arm or src not in LANGS or dst not in LANGS or len(batch) != model.config.batch:
         raise ValueError('Wrong arm, route or batch size')
     if any(t['family'] not in ('graph', 'variables') or len(t.get('labels', ())) > 2 for t in batch):
         raise ValueError('Outside the 14A task population')
