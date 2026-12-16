@@ -5,7 +5,9 @@ from math import atan, cos, log, pi, sin, sqrt
 import numpy as np
 
 SEED = 14914
-LABELS = [f'{arm}-S {metric}' for arm in ('J', 'M', 'M+') for metric in ('paired', 'all-four')]
+COMPARATORS = ('J', 'M', 'M+')
+METRICS = ('paired', 'all_four')
+LABELS = [f'{arm}-S {metric.replace("_", "-")}' for arm in COMPARATORS for metric in METRICS]
 MARGIN = np.tile([2., 3.], 3)
 ALPHA = .05
 CASES = {
