@@ -38,16 +38,16 @@ def forecast(gpu):
     result = {}
     for phase, seeds, configs in [('tuning', 2, 3), ('P', 5, 1), ('C', 5, 1)]:
         counts = {'prefix': 10000 * seeds}
-        panels = 0
+        panels = {}
         for arm, record in endpoints.items():
             end = 20000 if phase == 'P' else record['C_steps']
             start = 10000 if arm in ('S', 'J') else 0
             counts[arm] = (end - start) * seeds * configs
-            panels += (end // 250 - start // 250 + int(end % 250 != 0)) * seeds * configs
+            panels[arm] = (end // 250 - start // 250 + int(end % 250 != 0)) * seeds * configs
         result[phase] = dict(updates=sum(counts.values()), by_stage=counts,
             training_flops=sum(gpu['blocks'][a] * n // 4 for a, n in counts.items()),
             update_hours=sum(mean(stages[a]['seconds']) * n for a, n in counts.items()) / 3600,
-            text_panels_before_extra_milestones=panels)
+            text_panels_before_extra_milestones=sum(panels.values()), panels_by_arm=panels)
     return result
 
 
