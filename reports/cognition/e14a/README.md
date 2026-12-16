@@ -1,5 +1,7 @@
 # 14A · Calibration: offline preflight and synthetic pilot
 
+[Validation optimization](validation-cpu.md) · [14A calibration contract](../../../docs/experiments/cognition-e14a-run.md) · [Synthetic precision](../../../docs/experiments/e14-precision.md)
+
 **[14A-P2 scaling and validation costs](p2.md)** · Complete. No change to the training recipe approved.
 
 **[14A-P1 T4 measurements and cost scenarios](p1.md)** · Pilot complete; tuning not authorized. The sections below retain the offline record.

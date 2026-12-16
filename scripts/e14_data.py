@@ -94,7 +94,7 @@ def check(cases, split, group, blocked, trained, *, strict_lookup=False):
     return ids
 
 
-def reserve(blocked, trained, counts=COUNTS, limit=100_000, *, strict_lookup=False):
+def reserve(blocked, trained, counts=COUNTS, limit=100_000, *, strict_lookup=False, observer=None):
     used = set(blocked)
     streams = {name: random.Random(seed) for name, seed in SEEDS.items()}
     report = {}
@@ -128,6 +128,8 @@ def reserve(blocked, trained, counts=COUNTS, limit=100_000, *, strict_lookup=Fal
                 for role, identity in zip(roles, ids, strict=True):
                     exposed[role] += identity in trained
                 digest.update(canonical_bytes(cases) + b'\n')
+                if observer is not None and split in ('en', 'es', 'validation'):
+                    observer(split, group, cases)
                 accepted += 1
             report[split][group] = dict(target=target, accepted=accepted, attempts=attempts,
                 sha256=digest.hexdigest(), exposed=exposed,

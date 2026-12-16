@@ -1,0 +1,112 @@
+{
+  "seed": 14500,
+  "panel_seed": 14800,
+  "rows": 64,
+  "batch": 64,
+  "stages": {
+    "S": {
+      "seconds": {
+        "baseline": [
+          5.312504815985449,
+          5.64095054497011
+        ],
+        "optimized": [
+          3.1291105119744316,
+          2.973659632029012
+        ]
+      },
+      "peak_bytes": {
+        "baseline": [],
+        "optimized": []
+      },
+      "speedup": 1.7948333465775994,
+      "answers_per_pass": 256,
+      "mismatches": 0,
+      "exhausted": 215
+    },
+    "J": {
+      "seconds": {
+        "baseline": [
+          5.654391858028248,
+          5.735050234943628
+        ],
+        "optimized": [
+          3.065682564047165,
+          3.1277434719959274
+        ]
+      },
+      "peak_bytes": {
+        "baseline": [],
+        "optimized": []
+      },
+      "speedup": 1.8389566657759682,
+      "answers_per_pass": 256,
+      "mismatches": 0,
+      "exhausted": 215
+    },
+    "J0": {
+      "seconds": {
+        "baseline": [
+          5.455930890981108,
+          5.462482003029436
+        ],
+        "optimized": [
+          2.968116202042438,
+          2.958040521014482
+        ]
+      },
+      "peak_bytes": {
+        "baseline": [],
+        "optimized": []
+      },
+      "speedup": 1.8424104194764601,
+      "answers_per_pass": 256,
+      "mismatches": 0,
+      "exhausted": 211
+    },
+    "M": {
+      "seconds": {
+        "baseline": [
+          16.606351176975295,
+          16.466567591996863
+        ],
+        "optimized": [
+          1.674322734004818,
+          1.6638337699696422
+        ]
+      },
+      "peak_bytes": {
+        "baseline": [],
+        "optimized": []
+      },
+      "speedup": 9.907539904014397,
+      "answers_per_pass": 256,
+      "mismatches": 0,
+      "exhausted": 256
+    },
+    "M+": {
+      "seconds": {
+        "baseline": [
+          16.720215199980885,
+          16.563416669960134
+        ],
+        "optimized": [
+          1.7402219119248912,
+          1.7524430509656668
+        ]
+      },
+      "peak_bytes": {
+        "baseline": [],
+        "optimized": []
+      },
+      "speedup": 9.529580484695336,
+      "answers_per_pass": 256,
+      "mismatches": 0,
+      "exhausted": 256
+    }
+  },
+  "python": "3.12.3",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.27.0",
+  "device": "cpu"
+}
