@@ -1,0 +1,54 @@
+{
+  "expected": {
+    "history": [
+      {
+        "loss": 13.645941495895386,
+        "step": 4
+      }
+    ],
+    "key": "b64-14900-0-M+",
+    "replay": "d75cc2b3988af6d463d174b8f14e22f72ca2520541170a18274637b6c6943b79"
+  },
+  "drill": {
+    "history": [
+      {
+        "loss": 13.645941495895386,
+        "step": 4
+      }
+    ],
+    "key": "b64-14900-0-M+",
+    "replay": "d75cc2b3988af6d463d174b8f14e22f72ca2520541170a18274637b6c6943b79"
+  },
+  "events": [
+    {
+      "time": 1797382635.0626597,
+      "event": "published",
+      "key": "b64-14900-0-M+",
+      "step": 4,
+      "sha": "decf21711048b6ff971f29e83c5843bc76efb2fae26061d2aba5c99a58cd18a4",
+      "seconds": 28.45656108856201,
+      "upload": 24.034268140792847,
+      "bytes": 96875707
+    },
+    {
+      "time": 1797382653.9962323,
+      "event": "restored",
+      "sha": "decf21711048b6ff971f29e83c5843bc76efb2fae26061d2aba5c99a58cd18a4",
+      "seconds": 17.04514455795288
+    }
+  ],
+  "base": {
+    "archive": "2a85b19128c384b89bb3a530b93fc9277aaaa2c4b889ec7eec19d726f76a079a",
+    "deadline": 1797468759,
+    "env": [
+      "2.14.1+cu130",
+      "13.0",
+      "5.24.1",
+      "3.13.18"
+    ],
+    "pools": "a71217f6993d315bfc77e15df85ba08eeec93f04a49bf1ae234d0505bc257b8b",
+    "revision": "a9ecb6433b4872874d6a3a9eb6fb43d312fa7c13",
+    "software": "f90a4261c8c8f9723967ab5fec7432af5340a151",
+    "start": 1797382359
+  }
+}

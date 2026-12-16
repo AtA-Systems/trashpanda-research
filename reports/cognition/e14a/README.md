@@ -1,5 +1,7 @@
 # 14A · Calibration: offline preflight and synthetic pilot
 
+**[14A-P3 timings and recovery](p3.md)** · Generation and restart gates passed; calibration in progress.
+
 [Validation optimization](validation-cpu.md) · [14A calibration contract](../../../docs/experiments/cognition-e14a-run.md) · [Synthetic precision](../../../docs/experiments/e14-precision.md)
 
 **[14A-P2 scaling and validation costs](p2.md)** · Complete. No change to the training recipe approved.
