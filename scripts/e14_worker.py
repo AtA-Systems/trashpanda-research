@@ -1,4 +1,4 @@
-"""14A calibration worker. Data and immutable identity in, acknowledged boundaries out."""
+"""14A calibration and locked P/C training worker. Data and immutable identity in, acknowledged boundaries out."""
 import argparse
 import hashlib
 import json
@@ -78,21 +78,86 @@ def costs(device):
     return results
 
 
+PC_SECONDS = 129600
+
+
+def shared_hashes(model):
+    """Fresh parameters only, independent of trainability and registration order."""
+    if model.arm in ('M', 'M+'):
+        groups = {'lm': ('lm.',)}
+    else:
+        groups = {'core': ('core.',)}
+        if model.arm != 'prefix':
+            groups['text'] = ('encoder_', 'decoder_')
+    result = {}
+    params = sorted(model.named_parameters())
+    for group, prefixes in groups.items():
+        shared = [(name, p) for name, p in params
+                  if name.startswith(prefixes) and '.validity_head.' not in name]
+        if not shared:
+            raise ValueError(f'Missing shared parameters: {group}')
+        h = hashlib.sha256()
+        for name, p in shared:
+            h.update(json.dumps([name, str(p.dtype), list(p.shape)], separators=(',', ':')).encode())
+            h.update(p.detach().cpu().contiguous().numpy().tobytes())
+        result[group] = h.hexdigest()
+    return result
+
+
+def same_json(left, right):
+    # Plain dict equality would accept False for config 0, or a float step.
+    return json.dumps(left, sort_keys=True, allow_nan=False) == json.dumps(right, sort_keys=True, allow_nan=False)
+
+
+def pc_schedule(request):
+    from scripts import e14_confirmation, e14_lock
+
+    base, t = request['base'], request['trial']
+    if request.get('profile') or request.get('drill'):
+        raise ValueError('No calibration operations in PC')
+    if not (base['deadline'] - base['start'] == PC_SECONDS
+            and 0 < base['deadline'] - time.time() <= PC_SECONDS):
+        raise ValueError('Invalid PC deadline')
+    e14_lock.check_base(base)
+    jobs = list(e14_lock.jobs())
+    canonical = next((j for j in jobs if j['key'] == t.get('key')), None)
+    if canonical is None or not same_json(t, canonical):
+        raise ValueError('Trial drift')
+    group = [j for j in jobs if (j['seed'], j['endpoint']) == (t['seed'], t['endpoint'])]
+    schedule = e14_confirmation.checks(group)
+    return next(j for j in group if j['arm'] == 'prefix'), schedule[t['arm']]
+
+
 def run(request, pools, device, root):
     t, base = request['trial'], request['base']
     arm = t['arm']
-    if t != plan.job(t['size'], t['seed'], t['config'], arm):
-        raise ValueError('Trial drift')
-    drill = t['seed'] == 14900
-    model, opt, stream = fresh(t, pools, device)
+    pc = base.get('phase') == 'PC'
+    if pc:
+        prefix, (checks, saves) = pc_schedule(request)
+    else:
+        if t != plan.job(t['size'], t['seed'], t['config'], arm):
+            raise ValueError('Trial drift')
+        checks, saves = plan.checks(t)
+    drill = not pc and t['seed'] == 14900
     incoming = request.get('incoming')
+    if pc and t['start'] and not incoming:
+        raise ValueError('Missing parent or resume checkpoint')
+    model, opt, stream = fresh(t, pools, device)
+    extra = dict(shared=shared_hashes(model)) if pc else {}
     history = []
     initial = fingerprint(model, opt)
     if incoming:
         ident = incoming['identity']
-        origin = plan.job(t['size'],t['seed'],0,'prefix') if incoming['fork'] else t
-        if ident != dict(base=base, trial=origin, step=ident['step']):
+        origin = t
+        if incoming['fork']:
+            origin = prefix if pc else plan.job(t['size'], t['seed'], 0, 'prefix')
+        expected_identity = dict(base=base, trial=origin, step=ident['step'])
+        if ident != expected_identity or (pc and not same_json(ident, expected_identity)):
             raise ValueError('Wrong run, experiment, deadline or parent')
+        if pc and incoming['fork'] and not (ident['step'] == origin['end'] == t['start']):
+            raise ValueError('Nonterminal parent')
+        if pc and not incoming['fork'] and ident['step'] not in saves:
+            raise ValueError('Not a durable resume boundary')
         kwargs = dict(model=model, stream=stream, identity=ident, sha256=incoming['sha'])
         path = root / (incoming['sha'] + '.pt')
         if incoming['fork']:
@@ -103,16 +168,23 @@ def run(request, pools, device, root):
         else:
             history = state.restore(path, opt=opt, **kwargs)
             initial = incoming['initial']
-            expected = [s for s in plan.checks(t)[0] if s <= stream.step]
+            expected = [s for s in checks if s <= stream.step]
             if not drill and [h['step'] for h in history] != expected:
                 raise ValueError('Validation history gap')
     if stream.step < t['start'] or stream.step >= t['end']:
         raise ValueError('Missing parent or completed trial')
-    emit('ready', key=t['key'], step=stream.step, initial=initial)
-    checks, saves = plan.checks(t)
+    emit('ready', key=t['key'], step=stream.step, initial=initial, **extra)
+    measure = pc and torch.device(device).type == 'cuda'
+
+    def begin_interval():
+        if measure:
+            torch.cuda.synchronize(device)
+            torch.cuda.reset_peak_memory_stats(device)
+        return time.perf_counter()
+
     total_loss = 0.
     last = stream.step
-    begin = time.perf_counter()
+    begin = begin_interval()
     while stream.step < t['end']:
         if time.time() >= base['deadline']-180:
             raise TimeoutError('Immutable deadline')
@@ -127,12 +199,19 @@ def run(request, pools, device, root):
             else:
                 continue
         elif step in checks:
+            if measure:
+                torch.cuda.synchronize(device)
             now = time.perf_counter()
+            memory = {}
+            if pc:
+                memory['train_peak_bytes'] = torch.cuda.max_memory_allocated(device) if measure else 0
             # Verify real validation parity once per quality arm and size before relying on it.
             parity = not history and t['seed'] == plan.QUALITY and arm != 'prefix'
             metrics = e14_metrics.evaluate(model, pools['validation'], parity=parity)
+            if measure:
+                torch.cuda.synchronize(device)
             history.append(dict(step=step, train_loss=total_loss/(step-last), train_seconds=now-begin,
-                                validation_seconds=time.perf_counter()-now, parity=parity, **metrics))
+                                validation_seconds=time.perf_counter()-now, parity=parity, **memory, **metrics))
             emit('validation', key=t['key'], step=step, loss=metrics['loss'],
                  paired=metrics['paired'], all_four=metrics['all_four'])
             last, total_loss = step, 0.
@@ -143,11 +222,12 @@ def run(request, pools, device, root):
             path = root / f'{t["key"]}-{step}.pt'
             sha = state.save(path, model=model, opt=opt, stream=stream, history=history, identity=identity)
             publish(path, sha, identity, history, initial)
-            if arm == 'prefix' and step == t['end']:
+            if (pc or arm == 'prefix') and step == t['end']:
                 path.replace(root / (sha+'.pt'))
             else:
                 path.unlink()
-        begin = time.perf_counter()
+        if step < t['end']:
+            begin = begin_interval()
     emit('done', key=t['key'], initial=initial, terminal=fingerprint(model,opt))
 
 
@@ -156,7 +236,11 @@ def main():
     parser.add_argument('--request', required=True, type=json.loads)
     request = parser.parse_args().request
     base = request['base']
-    if not (0 < base['deadline']-time.time() <= 86400 and os.environ.get('CUBLAS_WORKSPACE_CONFIG') == ':4096:8'
+    pc = base.get('phase') == 'PC'
+    if pc and request.get('profile'):
+        raise ValueError('No calibration operations in PC')
+    if not (0 < base['deadline']-time.time() <= (PC_SECONDS if pc else 86400)
+            and os.environ.get('CUBLAS_WORKSPACE_CONFIG') == ':4096:8'
             and torch.cuda.device_count()==1 and torch.cuda.get_device_name()=='Tesla T4'):
         raise ValueError('Wrong environment or deadline')
     env = [str(torch.__version__), torch.version.cuda, transformers.__version__, sys.version.split()[0]]

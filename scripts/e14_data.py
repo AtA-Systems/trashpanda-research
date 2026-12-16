@@ -94,7 +94,8 @@ def check(cases, split, group, blocked, trained, *, strict_lookup=False):
     return ids
 
 
-def reserve(blocked, trained, counts=COUNTS, limit=100_000, *, strict_lookup=False, observer=None):
+def reserve(blocked, trained, counts=COUNTS, limit=100_000, *, strict_lookup=False,
+            observer=None, test_collector=None):
     used = set(blocked)
     streams = {name: random.Random(seed) for name, seed in SEEDS.items()}
     report = {}
@@ -130,6 +131,9 @@ def reserve(blocked, trained, counts=COUNTS, limit=100_000, *, strict_lookup=Fal
                 digest.update(canonical_bytes(cases) + b'\n')
                 if observer is not None and split in ('en', 'es', 'validation'):
                     observer(split, group, cases)
+                # Terminal scoring only; never forward test rows to the stream observer.
+                if test_collector is not None and split == 'test':
+                    test_collector(group, cases, tuple(identity in trained for identity in ids))
                 accepted += 1
             report[split][group] = dict(target=target, accepted=accepted, attempts=attempts,
                 sha256=digest.hexdigest(), exposed=exposed,

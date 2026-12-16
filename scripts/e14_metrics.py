@@ -1,4 +1,4 @@
-"""14A validation only. Cell masks use bit i for validation world i (LSB first)."""
+"""14A validation and shared cell arithmetic. Bit i denotes world i (LSB first)."""
 import math
 from statistics import mean
 
@@ -27,24 +27,33 @@ def _loss(model, validation):
     return value
 
 
-def _cell(outputs, answers, dst):
+def _cell(outputs, answers, dst, *, terminal=False):
     masks = dict.fromkeys(QUESTIONS, 0)
-    form = exhausted = 0
+    form, exhausted = masks.copy(), masks.copy()
     for j, ((text, done), gold) in enumerate(zip(outputs, answers, strict=True)):
+        question, bit = QUESTIONS[j % 4], 1 << (j // 4)
         if done:
-            exhausted += 1
+            exhausted[question] |= bit
             continue
         symbol, canonical = d13_data.parse(text, dst)
-        form += canonical
+        if canonical:
+            form[question] |= bit
         if symbol == gold:
-            masks[QUESTIONS[j % 4]] |= 1 << (j // 4)
+            masks[question] |= bit
     masks['paired'] = masks['a'] & masks['b']
     masks['all_four'] = masks['paired'] & masks['relevant'] & masks['irrelevant']
+
+    def bits(values):
+        width = 64 if terminal else 32
+        return {key: f'{mask:0{width}x}' for key, mask in values.items()}
+
     counts = {key: mask.bit_count() for key, mask in masks.items()}
     counts.update(a_relevant=(masks['a'] & masks['relevant']).bit_count(),
                   a_irrelevant=(masks['a'] & masks['irrelevant']).bit_count(),
-                  form=form, exhausted=exhausted,
-                  bits={key: f'{mask:032x}' for key, mask in masks.items()})
+                  form=sum(map(int.bit_count, form.values())),
+                  exhausted=sum(map(int.bit_count, exhausted.values())), bits=bits(masks))
+    if terminal:
+        counts.update(form_bits=bits(form), exhausted_bits=bits(exhausted))
     return counts
 
 
