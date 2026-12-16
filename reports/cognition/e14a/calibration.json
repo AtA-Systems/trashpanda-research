@@ -1,0 +1,1789 @@
+{
+  "expenses": {
+    "screen": {
+      "physical_updates": 192900,
+      "physical_rows": 4937856,
+      "physical_flops": 7560500510654464,
+      "logical_flops": 8687498854334464,
+      "checks": 813,
+      "train_seconds": 10280.929242381002,
+      "validation_seconds": 2373.323757576969
+    },
+    "sweep": {
+      "physical_updates": 221432,
+      "physical_rows": 14171648,
+      "physical_flops": 20423103945375744,
+      "logical_flops": 26058095663775744,
+      "checks": 1020,
+      "train_seconds": 14215.87585119592,
+      "validation_seconds": 3025.08052532508
+    },
+    "uncommitted_tail": {
+      "updates": 1415,
+      "rows": 90560,
+      "flops": 170213527388160
+    },
+    "all_publications": {
+      "count": 359,
+      "seconds": 7032.966620922089,
+      "payload_bytes": 26670343533
+    }
+  },
+  "elapsed_seconds": 38683.32337284088,
+  "remaining_at_release_seconds": 47716.67662715912,
+  "publication_seconds": 19.088984277164727,
+  "stage_seconds": {
+    "prefix": {
+      "step_seconds": 0.15018503000499986,
+      "eval_seconds": 0.2505088443751144
+    },
+    "S": {
+      "step_seconds": 0.028304712876245107,
+      "eval_seconds": 3.4822726948850082
+    },
+    "J": {
+      "step_seconds": 0.16389282315852274,
+      "eval_seconds": 3.912017583703649
+    },
+    "J0": {
+      "step_seconds": 0.15226235947345185,
+      "eval_seconds": 3.8013774643068765
+    },
+    "M": {
+      "step_seconds": 0.06877612918755606,
+      "eval_seconds": 2.2041792909512097
+    },
+    "M+": {
+      "step_seconds": 0.07150188090607067,
+      "eval_seconds": 2.229098935525436
+    }
+  },
+  "forecasts": [
+    {
+      "blocks": 5,
+      "overhead_seconds": 3600,
+      "phases": {
+        "P": {
+          "physical_updates": 112500,
+          "physical_rows": 7200000,
+          "logical_rows": 8000000,
+          "physical_flops": 18103401267200000,
+          "logical_flops": 20920897126400000,
+          "checks": 480,
+          "publications": 200,
+          "training_seconds": 11593.291314674061,
+          "validation_seconds": 1282.1535164561785,
+          "publication_seconds": 3817.7968554329454,
+          "startup_seconds": 1800
+        },
+        "C": {
+          "physical_updates": 192860,
+          "physical_rows": 12343040,
+          "logical_rows": 13143040,
+          "physical_flops": 18897583860613120,
+          "logical_flops": 21715079719813120,
+          "checks": 920,
+          "publications": 240,
+          "training_seconds": 13098.105126038266,
+          "validation_seconds": 2572.9024198263505,
+          "publication_seconds": 4581.356226519534,
+          "startup_seconds": 1800
+        }
+      },
+      "required_seconds": 49624,
+      "time_fits": false
+    },
+    {
+      "blocks": 10,
+      "overhead_seconds": 6600,
+      "phases": {
+        "P": {
+          "physical_updates": 225000,
+          "physical_rows": 14400000,
+          "logical_rows": 16000000,
+          "physical_flops": 36206802534400000,
+          "logical_flops": 41841794252800000,
+          "checks": 960,
+          "publications": 400,
+          "training_seconds": 23186.582629348122,
+          "validation_seconds": 2564.307032912357,
+          "publication_seconds": 7635.593710865891,
+          "startup_seconds": 3600
+        },
+        "C": {
+          "physical_updates": 385720,
+          "physical_rows": 24686080,
+          "logical_rows": 26286080,
+          "physical_flops": 37795167721226240,
+          "logical_flops": 43430159439626240,
+          "checks": 1840,
+          "publications": 480,
+          "training_seconds": 26196.210252076533,
+          "validation_seconds": 5145.804839652701,
+          "publication_seconds": 9162.712453039068,
+          "startup_seconds": 3600
+        }
+      },
+      "required_seconds": 98395,
+      "time_fits": false
+    },
+    {
+      "blocks": 20,
+      "overhead_seconds": 12600,
+      "phases": {
+        "P": {
+          "physical_updates": 450000,
+          "physical_rows": 28800000,
+          "logical_rows": 32000000,
+          "physical_flops": 72413605068800000,
+          "logical_flops": 83683588505600000,
+          "checks": 1920,
+          "publications": 800,
+          "training_seconds": 46373.165258696245,
+          "validation_seconds": 5128.614065824714,
+          "publication_seconds": 15271.187421731782,
+          "startup_seconds": 7200
+        },
+        "C": {
+          "physical_updates": 771440,
+          "physical_rows": 49372160,
+          "logical_rows": 52572160,
+          "physical_flops": 75590335442452480,
+          "logical_flops": 86860318879252480,
+          "checks": 3680,
+          "publications": 960,
+          "training_seconds": 52392.420504153066,
+          "validation_seconds": 10291.609679305402,
+          "publication_seconds": 18325.424906078137,
+          "startup_seconds": 7200
+        }
+      },
+      "required_seconds": 195937,
+      "time_fits": false
+    }
+  ],
+  "variation": {
+    "scope": "Descriptive and prospective only; no inference or decisions.",
+    "measured": {
+      "scope": "Selected validation only; two tuning seeds, not confirmation",
+      "size": 64,
+      "pools": "a71217f6993d315bfc77e15df85ba08eeec93f04a49bf1ae234d0505bc257b8b",
+      "selection": {
+        "S": {
+          "scores_out_of_2048": [
+            [
+              2026,
+              2022
+            ],
+            [
+              42,
+              14
+            ],
+            [
+              2023,
+              2020
+            ]
+          ],
+          "index": 0
+        },
+        "J": {
+          "scores_out_of_2048": [
+            [
+              11,
+              0
+            ],
+            [
+              20,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          "index": 1
+        },
+        "J0": {
+          "scores_out_of_2048": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "index": 1
+        },
+        "M": {
+          "scores_out_of_2048": [
+            [
+              12,
+              1
+            ],
+            [
+              71,
+              29
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          "index": 1
+        },
+        "M+": {
+          "scores_out_of_2048": [
+            [
+              1933,
+              1884
+            ],
+            [
+              573,
+              371
+            ],
+            [
+              103,
+              40
+            ]
+          ],
+          "index": 0
+        }
+      },
+      "labels": [
+        "J-S paired",
+        "J-S all-four",
+        "M-S paired",
+        "M-S all-four",
+        "M+-S paired",
+        "M+-S all-four"
+      ],
+      "seeds": [
+        14300,
+        14301
+      ],
+      "worlds_per_task": 128,
+      "seed_differences_pp": [
+        [
+          -99.12109375,
+          -100.0,
+          -99.51171875,
+          -100.0,
+          -9.9609375,
+          -14.16015625
+        ],
+        [
+          -96.77734375,
+          -97.4609375,
+          -91.40625,
+          -94.62890625,
+          0.87890625,
+          0.68359375
+        ]
+      ],
+      "mean_pp": [
+        -97.94921875,
+        -98.73046875,
+        -95.458984375,
+        -97.314453125,
+        -4.541015625,
+        -6.73828125
+      ],
+      "between_seed_sd_pp": [
+        1.6572815184059708,
+        1.7953883116064684,
+        5.7314319178206485,
+        3.797936813013683,
+        7.664927022627615,
+        10.496116283237814
+      ],
+      "conditional_world_se_pp": [
+        0.48739615893458454,
+        0.4670986614759528,
+        0.8999185914127233,
+        0.6923123835812843,
+        1.0640608192682957,
+        1.2238900942150042
+      ]
+    },
+    "seed_sd_floor_pp": 4,
+    "planning_seed_sd_pp": [
+      4.0,
+      4.0,
+      5.7314319178206485,
+      4.0,
+      7.664927022627615,
+      10.496116283237814
+    ],
+    "projected_world_se_pp": [
+      0.344641129106921,
+      0.3302886310128058,
+      0.6363385385037826,
+      0.4895387811297484,
+      0.7524046208995253,
+      0.865420985046472
+    ],
+    "scenarios": [
+      {
+        "seeds": 5,
+        "worlds_per_task": 256,
+        "bonf_t_half_width_pp": [
+          8.83733054984401,
+          8.824423817716317,
+          12.811428897842681,
+          8.996820271600756,
+          17.02443700577015,
+          23.15443035462838
+        ]
+      },
+      {
+        "seeds": 10,
+        "worlds_per_task": 256,
+        "bonf_t_half_width_pp": [
+          4.4105432027566955,
+          4.398096861313894,
+          6.462299344022885,
+          4.562991309833738,
+          8.538202064043448,
+          11.539658732704753
+        ]
+      },
+      {
+        "seeds": 20,
+        "worlds_per_task": 256,
+        "bonf_t_half_width_pp": [
+          2.8218083616329204,
+          2.806893387098951,
+          4.212334725105238,
+          3.001687974842014,
+          5.510408730999926,
+          7.364079633144942
+        ]
+      }
+    ],
+    "caveats": [
+      "Only two tuning seeds after validation selection: small n makes SD unstable; even the 4 pp floor may miss rare failures.",
+      "Assume conditional world SE scales with inverse square root of worlds per task; hold it fixed across seed counts and add seed and world variances.",
+      "Six-contrast Bonferroni t widths are planning scenarios, not confidence intervals. Decision-rule coverage is not established: small samples, ceiling effects and rare failures can cause undercoverage or degenerate bootstrap estimates."
+    ]
+  },
+  "stress": {
+    "seed": 14915,
+    "draws": 50000,
+    "parity": [
+      {
+        "blocks": 5,
+        "correlation": 0.0,
+        "six_pass": 0,
+        "any_unresolved": 50000,
+        "bounded_half_width_pp": 148.78388068373204
+      },
+      {
+        "blocks": 5,
+        "correlation": 0.9,
+        "six_pass": 0,
+        "any_unresolved": 50000,
+        "bounded_half_width_pp": 148.78388068373204
+      },
+      {
+        "blocks": 10,
+        "correlation": 0.0,
+        "six_pass": 0,
+        "any_unresolved": 50000,
+        "bounded_half_width_pp": 105.71360037680596
+      },
+      {
+        "blocks": 10,
+        "correlation": 0.9,
+        "six_pass": 119,
+        "any_unresolved": 49881,
+        "bounded_half_width_pp": 105.71360037680596
+      },
+      {
+        "blocks": 20,
+        "correlation": 0.0,
+        "six_pass": 0,
+        "any_unresolved": 50000,
+        "bounded_half_width_pp": 75.46341087762359
+      },
+      {
+        "blocks": 20,
+        "correlation": 0.9,
+        "six_pass": 953,
+        "any_unresolved": 49047,
+        "bounded_half_width_pp": 75.46341087762359
+      }
+    ]
+  },
+  "candidate_only": {
+    "main": [
+      {
+        "key": "P-b64-14000-0-prefix",
+        "endpoint": "P",
+        "seed": 14000,
+        "sampler_seed": 114000,
+        "size": 64,
+        "arm": "prefix",
+        "start": 0,
+        "end": 2500,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 563499171840000,
+        "standalone_flops": 563499171840000
+      },
+      {
+        "key": "P-b64-14000-0-S",
+        "endpoint": "P",
+        "seed": 14000,
+        "sampler_seed": 114000,
+        "size": 64,
+        "arm": "S",
+        "start": 2500,
+        "end": 5000,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 45647052800000,
+        "standalone_flops": 609146224640000
+      },
+      {
+        "key": "P-b64-14000-1-J",
+        "endpoint": "P",
+        "seed": 14000,
+        "sampler_seed": 114000,
+        "size": 64,
+        "arm": "J",
+        "start": 2500,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 610907914240000,
+        "standalone_flops": 1174407086080000
+      },
+      {
+        "key": "P-b64-14000-1-J0",
+        "endpoint": "P",
+        "seed": 14000,
+        "sampler_seed": 114000,
+        "size": 64,
+        "arm": "J0",
+        "start": 0,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 1200986030080000,
+        "standalone_flops": 1200986030080000
+      },
+      {
+        "key": "P-b64-14000-1-M",
+        "endpoint": "P",
+        "seed": 14000,
+        "sampler_seed": 114000,
+        "size": 64,
+        "arm": "M",
+        "start": 0,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 598178856960000,
+        "standalone_flops": 598178856960000
+      },
+      {
+        "key": "P-b64-14000-0-M+",
+        "endpoint": "P",
+        "seed": 14000,
+        "sampler_seed": 114000,
+        "size": 64,
+        "arm": "M+",
+        "start": 0,
+        "end": 5000,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 601461227520000,
+        "standalone_flops": 601461227520000
+      },
+      {
+        "key": "C-b64-14000-0-prefix",
+        "endpoint": "C",
+        "seed": 14000,
+        "sampler_seed": 114000,
+        "size": 64,
+        "arm": "prefix",
+        "start": 0,
+        "end": 2500,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 563499171840000,
+        "standalone_flops": 563499171840000
+      },
+      {
+        "key": "C-b64-14000-0-S",
+        "endpoint": "C",
+        "seed": 14000,
+        "sampler_seed": 114000,
+        "size": 64,
+        "arm": "S",
+        "start": 2500,
+        "end": 19228,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 305433559695360,
+        "standalone_flops": 868932731535360
+      },
+      {
+        "key": "C-b64-14000-1-J",
+        "endpoint": "C",
+        "seed": 14000,
+        "sampler_seed": 114000,
+        "size": 64,
+        "arm": "J",
+        "start": 2500,
+        "end": 3748,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 304965230788608,
+        "standalone_flops": 868464402628608
+      },
+      {
+        "key": "C-b64-14000-1-J0",
+        "endpoint": "C",
+        "seed": 14000,
+        "sampler_seed": 114000,
+        "size": 64,
+        "arm": "J0",
+        "start": 0,
+        "end": 3616,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 868553096953856,
+        "standalone_flops": 868553096953856
+      },
+      {
+        "key": "C-b64-14000-1-M",
+        "endpoint": "C",
+        "seed": 14000,
+        "sampler_seed": 114000,
+        "size": 64,
+        "arm": "M",
+        "start": 0,
+        "end": 7260,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 868555700305920,
+        "standalone_flops": 868555700305920
+      },
+      {
+        "key": "C-b64-14000-0-M+",
+        "endpoint": "C",
+        "seed": 14000,
+        "sampler_seed": 114000,
+        "size": 64,
+        "arm": "M+",
+        "start": 0,
+        "end": 7220,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 868510012538880,
+        "standalone_flops": 868510012538880
+      },
+      {
+        "key": "P-b64-14001-0-prefix",
+        "endpoint": "P",
+        "seed": 14001,
+        "sampler_seed": 114001,
+        "size": 64,
+        "arm": "prefix",
+        "start": 0,
+        "end": 2500,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 563499171840000,
+        "standalone_flops": 563499171840000
+      },
+      {
+        "key": "P-b64-14001-0-S",
+        "endpoint": "P",
+        "seed": 14001,
+        "sampler_seed": 114001,
+        "size": 64,
+        "arm": "S",
+        "start": 2500,
+        "end": 5000,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 45647052800000,
+        "standalone_flops": 609146224640000
+      },
+      {
+        "key": "P-b64-14001-1-J",
+        "endpoint": "P",
+        "seed": 14001,
+        "sampler_seed": 114001,
+        "size": 64,
+        "arm": "J",
+        "start": 2500,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 610907914240000,
+        "standalone_flops": 1174407086080000
+      },
+      {
+        "key": "P-b64-14001-1-J0",
+        "endpoint": "P",
+        "seed": 14001,
+        "sampler_seed": 114001,
+        "size": 64,
+        "arm": "J0",
+        "start": 0,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 1200986030080000,
+        "standalone_flops": 1200986030080000
+      },
+      {
+        "key": "P-b64-14001-1-M",
+        "endpoint": "P",
+        "seed": 14001,
+        "sampler_seed": 114001,
+        "size": 64,
+        "arm": "M",
+        "start": 0,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 598178856960000,
+        "standalone_flops": 598178856960000
+      },
+      {
+        "key": "P-b64-14001-0-M+",
+        "endpoint": "P",
+        "seed": 14001,
+        "sampler_seed": 114001,
+        "size": 64,
+        "arm": "M+",
+        "start": 0,
+        "end": 5000,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 601461227520000,
+        "standalone_flops": 601461227520000
+      },
+      {
+        "key": "C-b64-14001-0-prefix",
+        "endpoint": "C",
+        "seed": 14001,
+        "sampler_seed": 114001,
+        "size": 64,
+        "arm": "prefix",
+        "start": 0,
+        "end": 2500,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 563499171840000,
+        "standalone_flops": 563499171840000
+      },
+      {
+        "key": "C-b64-14001-0-S",
+        "endpoint": "C",
+        "seed": 14001,
+        "sampler_seed": 114001,
+        "size": 64,
+        "arm": "S",
+        "start": 2500,
+        "end": 19228,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 305433559695360,
+        "standalone_flops": 868932731535360
+      },
+      {
+        "key": "C-b64-14001-1-J",
+        "endpoint": "C",
+        "seed": 14001,
+        "sampler_seed": 114001,
+        "size": 64,
+        "arm": "J",
+        "start": 2500,
+        "end": 3748,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 304965230788608,
+        "standalone_flops": 868464402628608
+      },
+      {
+        "key": "C-b64-14001-1-J0",
+        "endpoint": "C",
+        "seed": 14001,
+        "sampler_seed": 114001,
+        "size": 64,
+        "arm": "J0",
+        "start": 0,
+        "end": 3616,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 868553096953856,
+        "standalone_flops": 868553096953856
+      },
+      {
+        "key": "C-b64-14001-1-M",
+        "endpoint": "C",
+        "seed": 14001,
+        "sampler_seed": 114001,
+        "size": 64,
+        "arm": "M",
+        "start": 0,
+        "end": 7260,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 868555700305920,
+        "standalone_flops": 868555700305920
+      },
+      {
+        "key": "C-b64-14001-0-M+",
+        "endpoint": "C",
+        "seed": 14001,
+        "sampler_seed": 114001,
+        "size": 64,
+        "arm": "M+",
+        "start": 0,
+        "end": 7220,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 868510012538880,
+        "standalone_flops": 868510012538880
+      },
+      {
+        "key": "P-b64-14002-0-prefix",
+        "endpoint": "P",
+        "seed": 14002,
+        "sampler_seed": 114002,
+        "size": 64,
+        "arm": "prefix",
+        "start": 0,
+        "end": 2500,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 563499171840000,
+        "standalone_flops": 563499171840000
+      },
+      {
+        "key": "P-b64-14002-0-S",
+        "endpoint": "P",
+        "seed": 14002,
+        "sampler_seed": 114002,
+        "size": 64,
+        "arm": "S",
+        "start": 2500,
+        "end": 5000,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 45647052800000,
+        "standalone_flops": 609146224640000
+      },
+      {
+        "key": "P-b64-14002-1-J",
+        "endpoint": "P",
+        "seed": 14002,
+        "sampler_seed": 114002,
+        "size": 64,
+        "arm": "J",
+        "start": 2500,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 610907914240000,
+        "standalone_flops": 1174407086080000
+      },
+      {
+        "key": "P-b64-14002-1-J0",
+        "endpoint": "P",
+        "seed": 14002,
+        "sampler_seed": 114002,
+        "size": 64,
+        "arm": "J0",
+        "start": 0,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 1200986030080000,
+        "standalone_flops": 1200986030080000
+      },
+      {
+        "key": "P-b64-14002-1-M",
+        "endpoint": "P",
+        "seed": 14002,
+        "sampler_seed": 114002,
+        "size": 64,
+        "arm": "M",
+        "start": 0,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 598178856960000,
+        "standalone_flops": 598178856960000
+      },
+      {
+        "key": "P-b64-14002-0-M+",
+        "endpoint": "P",
+        "seed": 14002,
+        "sampler_seed": 114002,
+        "size": 64,
+        "arm": "M+",
+        "start": 0,
+        "end": 5000,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 601461227520000,
+        "standalone_flops": 601461227520000
+      },
+      {
+        "key": "C-b64-14002-0-prefix",
+        "endpoint": "C",
+        "seed": 14002,
+        "sampler_seed": 114002,
+        "size": 64,
+        "arm": "prefix",
+        "start": 0,
+        "end": 2500,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 563499171840000,
+        "standalone_flops": 563499171840000
+      },
+      {
+        "key": "C-b64-14002-0-S",
+        "endpoint": "C",
+        "seed": 14002,
+        "sampler_seed": 114002,
+        "size": 64,
+        "arm": "S",
+        "start": 2500,
+        "end": 19228,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 305433559695360,
+        "standalone_flops": 868932731535360
+      },
+      {
+        "key": "C-b64-14002-1-J",
+        "endpoint": "C",
+        "seed": 14002,
+        "sampler_seed": 114002,
+        "size": 64,
+        "arm": "J",
+        "start": 2500,
+        "end": 3748,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 304965230788608,
+        "standalone_flops": 868464402628608
+      },
+      {
+        "key": "C-b64-14002-1-J0",
+        "endpoint": "C",
+        "seed": 14002,
+        "sampler_seed": 114002,
+        "size": 64,
+        "arm": "J0",
+        "start": 0,
+        "end": 3616,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 868553096953856,
+        "standalone_flops": 868553096953856
+      },
+      {
+        "key": "C-b64-14002-1-M",
+        "endpoint": "C",
+        "seed": 14002,
+        "sampler_seed": 114002,
+        "size": 64,
+        "arm": "M",
+        "start": 0,
+        "end": 7260,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 868555700305920,
+        "standalone_flops": 868555700305920
+      },
+      {
+        "key": "C-b64-14002-0-M+",
+        "endpoint": "C",
+        "seed": 14002,
+        "sampler_seed": 114002,
+        "size": 64,
+        "arm": "M+",
+        "start": 0,
+        "end": 7220,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 868510012538880,
+        "standalone_flops": 868510012538880
+      },
+      {
+        "key": "P-b64-14003-0-prefix",
+        "endpoint": "P",
+        "seed": 14003,
+        "sampler_seed": 114003,
+        "size": 64,
+        "arm": "prefix",
+        "start": 0,
+        "end": 2500,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 563499171840000,
+        "standalone_flops": 563499171840000
+      },
+      {
+        "key": "P-b64-14003-0-S",
+        "endpoint": "P",
+        "seed": 14003,
+        "sampler_seed": 114003,
+        "size": 64,
+        "arm": "S",
+        "start": 2500,
+        "end": 5000,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 45647052800000,
+        "standalone_flops": 609146224640000
+      },
+      {
+        "key": "P-b64-14003-1-J",
+        "endpoint": "P",
+        "seed": 14003,
+        "sampler_seed": 114003,
+        "size": 64,
+        "arm": "J",
+        "start": 2500,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 610907914240000,
+        "standalone_flops": 1174407086080000
+      },
+      {
+        "key": "P-b64-14003-1-J0",
+        "endpoint": "P",
+        "seed": 14003,
+        "sampler_seed": 114003,
+        "size": 64,
+        "arm": "J0",
+        "start": 0,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 1200986030080000,
+        "standalone_flops": 1200986030080000
+      },
+      {
+        "key": "P-b64-14003-1-M",
+        "endpoint": "P",
+        "seed": 14003,
+        "sampler_seed": 114003,
+        "size": 64,
+        "arm": "M",
+        "start": 0,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 598178856960000,
+        "standalone_flops": 598178856960000
+      },
+      {
+        "key": "P-b64-14003-0-M+",
+        "endpoint": "P",
+        "seed": 14003,
+        "sampler_seed": 114003,
+        "size": 64,
+        "arm": "M+",
+        "start": 0,
+        "end": 5000,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 601461227520000,
+        "standalone_flops": 601461227520000
+      },
+      {
+        "key": "C-b64-14003-0-prefix",
+        "endpoint": "C",
+        "seed": 14003,
+        "sampler_seed": 114003,
+        "size": 64,
+        "arm": "prefix",
+        "start": 0,
+        "end": 2500,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 563499171840000,
+        "standalone_flops": 563499171840000
+      },
+      {
+        "key": "C-b64-14003-0-S",
+        "endpoint": "C",
+        "seed": 14003,
+        "sampler_seed": 114003,
+        "size": 64,
+        "arm": "S",
+        "start": 2500,
+        "end": 19228,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 305433559695360,
+        "standalone_flops": 868932731535360
+      },
+      {
+        "key": "C-b64-14003-1-J",
+        "endpoint": "C",
+        "seed": 14003,
+        "sampler_seed": 114003,
+        "size": 64,
+        "arm": "J",
+        "start": 2500,
+        "end": 3748,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 304965230788608,
+        "standalone_flops": 868464402628608
+      },
+      {
+        "key": "C-b64-14003-1-J0",
+        "endpoint": "C",
+        "seed": 14003,
+        "sampler_seed": 114003,
+        "size": 64,
+        "arm": "J0",
+        "start": 0,
+        "end": 3616,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 868553096953856,
+        "standalone_flops": 868553096953856
+      },
+      {
+        "key": "C-b64-14003-1-M",
+        "endpoint": "C",
+        "seed": 14003,
+        "sampler_seed": 114003,
+        "size": 64,
+        "arm": "M",
+        "start": 0,
+        "end": 7260,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 868555700305920,
+        "standalone_flops": 868555700305920
+      },
+      {
+        "key": "C-b64-14003-0-M+",
+        "endpoint": "C",
+        "seed": 14003,
+        "sampler_seed": 114003,
+        "size": 64,
+        "arm": "M+",
+        "start": 0,
+        "end": 7220,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 868510012538880,
+        "standalone_flops": 868510012538880
+      },
+      {
+        "key": "P-b64-14004-0-prefix",
+        "endpoint": "P",
+        "seed": 14004,
+        "sampler_seed": 114004,
+        "size": 64,
+        "arm": "prefix",
+        "start": 0,
+        "end": 2500,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 563499171840000,
+        "standalone_flops": 563499171840000
+      },
+      {
+        "key": "P-b64-14004-0-S",
+        "endpoint": "P",
+        "seed": 14004,
+        "sampler_seed": 114004,
+        "size": 64,
+        "arm": "S",
+        "start": 2500,
+        "end": 5000,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 45647052800000,
+        "standalone_flops": 609146224640000
+      },
+      {
+        "key": "P-b64-14004-1-J",
+        "endpoint": "P",
+        "seed": 14004,
+        "sampler_seed": 114004,
+        "size": 64,
+        "arm": "J",
+        "start": 2500,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 610907914240000,
+        "standalone_flops": 1174407086080000
+      },
+      {
+        "key": "P-b64-14004-1-J0",
+        "endpoint": "P",
+        "seed": 14004,
+        "sampler_seed": 114004,
+        "size": 64,
+        "arm": "J0",
+        "start": 0,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 1200986030080000,
+        "standalone_flops": 1200986030080000
+      },
+      {
+        "key": "P-b64-14004-1-M",
+        "endpoint": "P",
+        "seed": 14004,
+        "sampler_seed": 114004,
+        "size": 64,
+        "arm": "M",
+        "start": 0,
+        "end": 5000,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 598178856960000,
+        "standalone_flops": 598178856960000
+      },
+      {
+        "key": "P-b64-14004-0-M+",
+        "endpoint": "P",
+        "seed": 14004,
+        "sampler_seed": 114004,
+        "size": 64,
+        "arm": "M+",
+        "start": 0,
+        "end": 5000,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 601461227520000,
+        "standalone_flops": 601461227520000
+      },
+      {
+        "key": "C-b64-14004-0-prefix",
+        "endpoint": "C",
+        "seed": 14004,
+        "sampler_seed": 114004,
+        "size": 64,
+        "arm": "prefix",
+        "start": 0,
+        "end": 2500,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 563499171840000,
+        "standalone_flops": 563499171840000
+      },
+      {
+        "key": "C-b64-14004-0-S",
+        "endpoint": "C",
+        "seed": 14004,
+        "sampler_seed": 114004,
+        "size": 64,
+        "arm": "S",
+        "start": 2500,
+        "end": 19228,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 305433559695360,
+        "standalone_flops": 868932731535360
+      },
+      {
+        "key": "C-b64-14004-1-J",
+        "endpoint": "C",
+        "seed": 14004,
+        "sampler_seed": 114004,
+        "size": 64,
+        "arm": "J",
+        "start": 2500,
+        "end": 3748,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 304965230788608,
+        "standalone_flops": 868464402628608
+      },
+      {
+        "key": "C-b64-14004-1-J0",
+        "endpoint": "C",
+        "seed": 14004,
+        "sampler_seed": 114004,
+        "size": 64,
+        "arm": "J0",
+        "start": 0,
+        "end": 3616,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 868553096953856,
+        "standalone_flops": 868553096953856
+      },
+      {
+        "key": "C-b64-14004-1-M",
+        "endpoint": "C",
+        "seed": 14004,
+        "sampler_seed": 114004,
+        "size": 64,
+        "arm": "M",
+        "start": 0,
+        "end": 7260,
+        "config": 1,
+        "recipe": [
+          0.0001,
+          0.0,
+          0.0
+        ],
+        "stage_flops": 868555700305920,
+        "standalone_flops": 868555700305920
+      },
+      {
+        "key": "C-b64-14004-0-M+",
+        "endpoint": "C",
+        "seed": 14004,
+        "sampler_seed": 114004,
+        "size": 64,
+        "arm": "M+",
+        "start": 0,
+        "end": 7220,
+        "config": 0,
+        "recipe": [
+          0.0003,
+          0.05,
+          0.01
+        ],
+        "stage_flops": 868510012538880,
+        "standalone_flops": 868510012538880
+      }
+    ],
+    "replacement": [
+      {
+        "key": "14D-15000",
+        "seed": 15000,
+        "parent_key": "C-b64-14000-0-S",
+        "parent_seed": 14000,
+        "role": "encoder",
+        "language": "en",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15001",
+        "seed": 15001,
+        "parent_key": "C-b64-14000-0-S",
+        "parent_seed": 14000,
+        "role": "encoder",
+        "language": "es",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15002",
+        "seed": 15002,
+        "parent_key": "C-b64-14000-0-S",
+        "parent_seed": 14000,
+        "role": "decoder",
+        "language": "en",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15003",
+        "seed": 15003,
+        "parent_key": "C-b64-14000-0-S",
+        "parent_seed": 14000,
+        "role": "decoder",
+        "language": "es",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15004",
+        "seed": 15004,
+        "parent_key": "C-b64-14001-0-S",
+        "parent_seed": 14001,
+        "role": "encoder",
+        "language": "en",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15005",
+        "seed": 15005,
+        "parent_key": "C-b64-14001-0-S",
+        "parent_seed": 14001,
+        "role": "encoder",
+        "language": "es",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15006",
+        "seed": 15006,
+        "parent_key": "C-b64-14001-0-S",
+        "parent_seed": 14001,
+        "role": "decoder",
+        "language": "en",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15007",
+        "seed": 15007,
+        "parent_key": "C-b64-14001-0-S",
+        "parent_seed": 14001,
+        "role": "decoder",
+        "language": "es",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15008",
+        "seed": 15008,
+        "parent_key": "C-b64-14002-0-S",
+        "parent_seed": 14002,
+        "role": "encoder",
+        "language": "en",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15009",
+        "seed": 15009,
+        "parent_key": "C-b64-14002-0-S",
+        "parent_seed": 14002,
+        "role": "encoder",
+        "language": "es",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15010",
+        "seed": 15010,
+        "parent_key": "C-b64-14002-0-S",
+        "parent_seed": 14002,
+        "role": "decoder",
+        "language": "en",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15011",
+        "seed": 15011,
+        "parent_key": "C-b64-14002-0-S",
+        "parent_seed": 14002,
+        "role": "decoder",
+        "language": "es",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15012",
+        "seed": 15012,
+        "parent_key": "C-b64-14003-0-S",
+        "parent_seed": 14003,
+        "role": "encoder",
+        "language": "en",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15013",
+        "seed": 15013,
+        "parent_key": "C-b64-14003-0-S",
+        "parent_seed": 14003,
+        "role": "encoder",
+        "language": "es",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15014",
+        "seed": 15014,
+        "parent_key": "C-b64-14003-0-S",
+        "parent_seed": 14003,
+        "role": "decoder",
+        "language": "en",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15015",
+        "seed": 15015,
+        "parent_key": "C-b64-14003-0-S",
+        "parent_seed": 14003,
+        "role": "decoder",
+        "language": "es",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15016",
+        "seed": 15016,
+        "parent_key": "C-b64-14004-0-S",
+        "parent_seed": 14004,
+        "role": "encoder",
+        "language": "en",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15017",
+        "seed": 15017,
+        "parent_key": "C-b64-14004-0-S",
+        "parent_seed": 14004,
+        "role": "encoder",
+        "language": "es",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15018",
+        "seed": 15018,
+        "parent_key": "C-b64-14004-0-S",
+        "parent_seed": 14004,
+        "role": "decoder",
+        "language": "en",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      },
+      {
+        "key": "14D-15019",
+        "seed": 15019,
+        "parent_key": "C-b64-14004-0-S",
+        "parent_seed": 14004,
+        "role": "decoder",
+        "language": "es",
+        "config": 0,
+        "size": 64,
+        "start": 2500,
+        "end": 19228,
+        "updates": 8364,
+        "rows": 535296
+      }
+    ]
+  }
+}
