@@ -113,6 +113,10 @@ Retain historical scoring overhead including profiling as a proxy; take no time 
 - One writer and an independent release monitor. Recover only from the last verified boundary; reconcile pending identical bytes first. Verify prior assignment released before replacement, bounded transient retries (at most three total with backoff), no repeated consent. Log replay cost. Protect 30 minutes for scoring/release: if fits are not sealed by then, stop incomplete without panel access. End compute at least 180 seconds before cutoff. Verify release and zero active billing.
 - After sealing, verify the common panel commitment. Use ten durable exclusive score claims (incumbent and replacement scopes × five parent keys), each bound to seal and panel before dispatch, plus worker-side replay protection. All incumbents first. Never repeat an unresolved claim, substitute a partial score or retry for quality. Archive signed/digested receipts, certificate inputs and masks, transitions, manifests, outcomes, recovery events and timing. Verify offline without panel access. Report failures and costs even if the milestone remains open.
 
+### Implementation status
+
+[Portable runner and evidence contract](cognition-e14f-runner.md) describes the synthetic CPU preflight, fit and score workers, claim barriers and offline verifier. It does not change the v2 job plan or decision thresholds. A live controller, operational audit, sign-off, freeze and authorization remain separate.
+
 ### Reproduce the design only
 
 From the recursive research checkout with its pinned dependencies:
