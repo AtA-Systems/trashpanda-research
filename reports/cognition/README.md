@@ -2,15 +2,21 @@
 
 [Current roadmap](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Roadmap) · [Research journal](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Journal)
 
-The Wiki links below explain the findings. Each evidence directory holds raw results, statistics, plans and run metadata. The original comparison report is retained here because its digest is part of the publication manifest.
+The Wiki links below explain the findings. Evidence directories include protocols, measurements and run metadata. The 14E–H release contains aggregate results, not private panels, per-world masks or checkpoints. The original comparison report is retained here because its digest is part of the publication manifest.
 
 **COG-MS-001 is complete** (prototype and comparison). The studies below are supplementary research, not evidence of readiness for `main`. COG-MS-002 opened with an evaluation of the original M1 checkpoints.
 
 ## Integrated language proof of concept
 
+**[COG-MS-002 · Complete within scope](ms2/)** — integrated bilingual generation and demonstrated single replacements, not reliable first-attempt manufacture. [Wiki decision](https://github.com/AtA-Systems/trashpanda/wiki/COG-MS-002-Results).
+
 - [12 · Language interface fidelity](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-012) · [Protocol and execution](../../docs/experiments/cognition-interface-execution.md) · [Evidence and replay](interface-fidelity/)
 - [13B2 · Fresh structured baseline](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013B2) · [Training and separate fixed-budget evaluation](query-roles-redo/)
 - [13D · Independent bilingual integration](https://github.com/AtA-Systems/trashpanda/wiki/COG-EXP-013D) · [Protocol](../../docs/experiments/cognition-d13.md) · [Evidence and replay](d13/)
+
+- [14A · Calibration](e14a/calibration.md) · [14B–D · Matched-resource comparisons and single swaps](e14pc/)
+- [14E · Encoder diagnostics and refits](e14e/) · [14F · Prospective replacement failure](e14f/results.md)
+- [14G · Slot interventions](e14g/) and [short repairs](e14g/repair.md) · [14H · Extended training and failed exact replay](e14h/)
 
 ## Interchangeable components
 

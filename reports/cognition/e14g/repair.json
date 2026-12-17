@@ -1,0 +1,2292 @@
+{
+  "arms": {
+    "continue-all": 3,
+    "continue-row": 3,
+    "reset-row": 3
+  },
+  "counts": {
+    "audited_cells": 304,
+    "original_passes": 17,
+    "originals": 20,
+    "presentations": 1179648,
+    "repaired": 18,
+    "repaired_passes": 9,
+    "unchanged_passes": 17,
+    "updates": 18432
+  },
+  "nomination": null,
+  "original_passes": {
+    "14D-15000": true,
+    "14D-15001": false,
+    "14D-15004": true,
+    "14D-15005": true,
+    "14D-15008": true,
+    "14D-15009": false,
+    "14D-15012": true,
+    "14D-15013": true,
+    "14D-15016": true,
+    "14D-15017": true,
+    "14F-refit-17100": true,
+    "14F-refit-17101": true,
+    "14F-refit-17104": true,
+    "14F-refit-17105": true,
+    "14F-refit-17108": false,
+    "14F-refit-17109": true,
+    "14F-refit-17112": true,
+    "14F-refit-17113": true,
+    "14F-refit-17116": true,
+    "14F-refit-17117": true
+  },
+  "results": [
+    {
+      "V": {
+        "certified": false,
+        "loss": 0.01725596492906334,
+        "max_slot_mse": 0.4106609523296356,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 33,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 63,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 31,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 65,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 36,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 60,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 37,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 59,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": true,
+      "job": {
+        "arm": "continue-row",
+        "case": "D0",
+        "deck": 118000,
+        "forced_slot": null,
+        "input": "14D-15001",
+        "key": "14G-18000-continue-row",
+        "peak": 0.003,
+        "reset_seed": null,
+        "stress": false,
+        "updates": 1024
+      },
+      "passed": false,
+      "screen_history": [
+        {
+          "certified": false,
+          "loss": 0.01709362207475351,
+          "max_slot_mse": 0.40681207180023193,
+          "step": 0,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.017112779067247175,
+          "max_slot_mse": 0.40680646896362305,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.017104383477999363,
+          "max_slot_mse": 0.40682217478752136,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.01710768646444194,
+          "max_slot_mse": 0.4068487882614136,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.017099552849686006,
+          "max_slot_mse": 0.4068644344806671,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": false,
+        "loss": 0.02550250361673534,
+        "max_slot_mse": 0.46088090538978577,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 38,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 58,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 35,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 61,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 34,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 62,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 34,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 62,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": true,
+      "job": {
+        "arm": "reset-row",
+        "case": "D0",
+        "deck": 118000,
+        "forced_slot": null,
+        "input": "14D-15001",
+        "key": "14G-18000-reset-row",
+        "peak": 0.003,
+        "reset_seed": 18000,
+        "stress": false,
+        "updates": 1024
+      },
+      "passed": false,
+      "screen_history": [
+        {
+          "certified": false,
+          "loss": 0.44353414699435234,
+          "max_slot_mse": 2.181875228881836,
+          "step": 0,
+          "wrong_validity": 256
+        },
+        {
+          "certified": false,
+          "loss": 0.06943840906023979,
+          "max_slot_mse": 0.7044087052345276,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.049050780944526196,
+          "max_slot_mse": 0.5946051478385925,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.047547939233481884,
+          "max_slot_mse": 0.5720328688621521,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.02493939734995365,
+          "max_slot_mse": 0.44923698902130127,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": false,
+        "loss": 0.017186584946102812,
+        "max_slot_mse": 0.41197749972343445,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 34,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 62,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 30,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 66,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 36,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 60,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 36,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 60,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": null,
+      "job": {
+        "arm": "continue-all",
+        "case": "D0",
+        "deck": 118000,
+        "forced_slot": null,
+        "input": "14D-15001",
+        "key": "14G-18000-continue-all",
+        "peak": 0.0003,
+        "reset_seed": null,
+        "stress": false,
+        "updates": 1024
+      },
+      "passed": false,
+      "screen_history": [
+        {
+          "certified": false,
+          "loss": 0.01709362207475351,
+          "max_slot_mse": 0.40681207180023193,
+          "step": 0,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.023658377351239324,
+          "max_slot_mse": 0.4087831974029541,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.01846595513052307,
+          "max_slot_mse": 0.40942949056625366,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.017692805515252985,
+          "max_slot_mse": 0.41099992394447327,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.016999170824419707,
+          "max_slot_mse": 0.40693196654319763,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": true,
+        "loss": 0.0002030330324487295,
+        "max_slot_mse": 0.00022405896743293852,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": true,
+      "job": {
+        "arm": "continue-row",
+        "case": "D0",
+        "deck": 118001,
+        "forced_slot": 1,
+        "input": "14D-15005",
+        "key": "14G-18001-continue-row",
+        "peak": 0.003,
+        "reset_seed": null,
+        "stress": true,
+        "updates": 1024
+      },
+      "passed": true,
+      "screen_history": [
+        {
+          "certified": true,
+          "loss": 0.00020348899670352694,
+          "max_slot_mse": 0.00021882072906009853,
+          "step": 0,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.0002083462786686141,
+          "max_slot_mse": 0.00025638489751145244,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.00020824970852117985,
+          "max_slot_mse": 0.0002510791819076985,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.00020736702208523639,
+          "max_slot_mse": 0.000244896044023335,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.00020739454703289084,
+          "max_slot_mse": 0.0002461656113155186,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": true,
+        "loss": 0.00020759032122441567,
+        "max_slot_mse": 0.0002503888390492648,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": true,
+      "job": {
+        "arm": "reset-row",
+        "case": "D0",
+        "deck": 118001,
+        "forced_slot": 1,
+        "input": "14D-15005",
+        "key": "14G-18001-reset-row",
+        "peak": 0.003,
+        "reset_seed": 18001,
+        "stress": true,
+        "updates": 1024
+      },
+      "passed": true,
+      "screen_history": [
+        {
+          "certified": false,
+          "loss": 0.3739108741283417,
+          "max_slot_mse": 1.5890371799468994,
+          "step": 0,
+          "wrong_validity": 256
+        },
+        {
+          "certified": true,
+          "loss": 0.0004731506560347043,
+          "max_slot_mse": 0.002646938432008028,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.00023023836547508836,
+          "max_slot_mse": 0.0003925533965229988,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.00021437390023493208,
+          "max_slot_mse": 0.00028139876667410135,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.00021167959494050592,
+          "max_slot_mse": 0.00027046201284974813,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": true,
+        "loss": 7.35386720407405e-05,
+        "max_slot_mse": 0.00017884834960568696,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": null,
+      "job": {
+        "arm": "continue-all",
+        "case": "D0",
+        "deck": 118001,
+        "forced_slot": 1,
+        "input": "14D-15005",
+        "key": "14G-18001-continue-all",
+        "peak": 0.0003,
+        "reset_seed": null,
+        "stress": true,
+        "updates": 1024
+      },
+      "passed": true,
+      "screen_history": [
+        {
+          "certified": true,
+          "loss": 0.00020348899670352694,
+          "max_slot_mse": 0.00021882072906009853,
+          "step": 0,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.004791920771822333,
+          "max_slot_mse": 0.0106928376480937,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.0007772589015075937,
+          "max_slot_mse": 0.0016190540045499802,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.0003526209693518467,
+          "max_slot_mse": 0.0009091377723962069,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 7.583565366076073e-05,
+          "max_slot_mse": 0.00019937523757107556,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": false,
+        "loss": 0.016076372679890483,
+        "max_slot_mse": 0.384267657995224,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 37,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 59,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 37,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 59,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 46,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 50,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 45,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 51,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": true,
+      "job": {
+        "arm": "continue-row",
+        "case": "D2",
+        "deck": 118002,
+        "forced_slot": null,
+        "input": "14D-15009",
+        "key": "14G-18002-continue-row",
+        "peak": 0.003,
+        "reset_seed": null,
+        "stress": false,
+        "updates": 1024
+      },
+      "passed": false,
+      "screen_history": [
+        {
+          "certified": false,
+          "loss": 0.016033967835028307,
+          "max_slot_mse": 0.38373059034347534,
+          "step": 0,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.016060193855082616,
+          "max_slot_mse": 0.3837814927101135,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.01606557850027457,
+          "max_slot_mse": 0.38384222984313965,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.01603175516356714,
+          "max_slot_mse": 0.38361847400665283,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.01603483558210428,
+          "max_slot_mse": 0.38370004296302795,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": false,
+        "loss": 0.016081942099845037,
+        "max_slot_mse": 0.38430872559547424,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 37,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 59,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 37,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 59,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 46,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 50,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 45,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 51,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": true,
+      "job": {
+        "arm": "reset-row",
+        "case": "D2",
+        "deck": 118002,
+        "forced_slot": null,
+        "input": "14D-15009",
+        "key": "14G-18002-reset-row",
+        "peak": 0.003,
+        "reset_seed": 18002,
+        "stress": false,
+        "updates": 1024
+      },
+      "passed": false,
+      "screen_history": [
+        {
+          "certified": false,
+          "loss": 0.6787569224834442,
+          "max_slot_mse": 2.199370861053467,
+          "step": 0,
+          "wrong_validity": 256
+        },
+        {
+          "certified": false,
+          "loss": 0.017253441066714004,
+          "max_slot_mse": 0.38506749272346497,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.016043307405197993,
+          "max_slot_mse": 0.38360100984573364,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.016035660559282405,
+          "max_slot_mse": 0.3835912346839905,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.016035961663874332,
+          "max_slot_mse": 0.3836502134799957,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": false,
+        "loss": 0.016018798005461576,
+        "max_slot_mse": 0.38382354378700256,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 35,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 61,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 36,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 60,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 46,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 50,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 45,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 51,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": null,
+      "job": {
+        "arm": "continue-all",
+        "case": "D2",
+        "deck": 118002,
+        "forced_slot": null,
+        "input": "14D-15009",
+        "key": "14G-18002-continue-all",
+        "peak": 0.0003,
+        "reset_seed": null,
+        "stress": false,
+        "updates": 1024
+      },
+      "passed": false,
+      "screen_history": [
+        {
+          "certified": false,
+          "loss": 0.016033967835028307,
+          "max_slot_mse": 0.38373059034347534,
+          "step": 0,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.01904737757286057,
+          "max_slot_mse": 0.39299261569976807,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.01686216241796501,
+          "max_slot_mse": 0.3896600902080536,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.016276042864774354,
+          "max_slot_mse": 0.38250452280044556,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.015995051404388505,
+          "max_slot_mse": 0.3846065104007721,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": true,
+        "loss": 0.00023484971825382672,
+        "max_slot_mse": 0.00040537540917284787,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": true,
+      "job": {
+        "arm": "continue-row",
+        "case": "D2",
+        "deck": 118003,
+        "forced_slot": 1,
+        "input": "14D-15013",
+        "key": "14G-18003-continue-row",
+        "peak": 0.003,
+        "reset_seed": null,
+        "stress": true,
+        "updates": 1024
+      },
+      "passed": true,
+      "screen_history": [
+        {
+          "certified": true,
+          "loss": 0.0002368700734223239,
+          "max_slot_mse": 0.0004283597518224269,
+          "step": 0,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.0002529666307964362,
+          "max_slot_mse": 0.0005654852720908821,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.00024272124574054033,
+          "max_slot_mse": 0.00046791991917416453,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.00024168209711206146,
+          "max_slot_mse": 0.0004843758943025023,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.0002398547003394924,
+          "max_slot_mse": 0.0004683990846388042,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": true,
+        "loss": 0.0002371255322941579,
+        "max_slot_mse": 0.00041147705633193254,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": true,
+      "job": {
+        "arm": "reset-row",
+        "case": "D2",
+        "deck": 118003,
+        "forced_slot": 1,
+        "input": "14D-15013",
+        "key": "14G-18003-reset-row",
+        "peak": 0.003,
+        "reset_seed": 18003,
+        "stress": true,
+        "updates": 1024
+      },
+      "passed": true,
+      "screen_history": [
+        {
+          "certified": false,
+          "loss": 0.3141785915941,
+          "max_slot_mse": 1.1765228509902954,
+          "step": 0,
+          "wrong_validity": 128
+        },
+        {
+          "certified": true,
+          "loss": 0.00040523919597035274,
+          "max_slot_mse": 0.0016255814116448164,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.0002433912559354212,
+          "max_slot_mse": 0.00047386251389980316,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.00024207524256780744,
+          "max_slot_mse": 0.0004752865934278816,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.0002416985298623331,
+          "max_slot_mse": 0.0004779718292411417,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": true,
+        "loss": 0.00012954315025126562,
+        "max_slot_mse": 0.0002905790170188993,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": null,
+      "job": {
+        "arm": "continue-all",
+        "case": "D2",
+        "deck": 118003,
+        "forced_slot": 1,
+        "input": "14D-15013",
+        "key": "14G-18003-continue-all",
+        "peak": 0.0003,
+        "reset_seed": null,
+        "stress": true,
+        "updates": 1024
+      },
+      "passed": true,
+      "screen_history": [
+        {
+          "certified": true,
+          "loss": 0.0002368700734223239,
+          "max_slot_mse": 0.0004283597518224269,
+          "step": 0,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.007030004053376615,
+          "max_slot_mse": 0.016489392146468163,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.0006874488753965124,
+          "max_slot_mse": 0.0020956341177225113,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.0005285568695398979,
+          "max_slot_mse": 0.0013864918146282434,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.0001349011654383503,
+          "max_slot_mse": 0.0003295346105005592,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": false,
+        "loss": 0.0015427793196067796,
+        "max_slot_mse": 0.038971781730651855,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 4,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 92,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 2,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 94,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 11,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 85,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 12,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 84,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": true,
+      "job": {
+        "arm": "continue-row",
+        "case": "F2",
+        "deck": 118004,
+        "forced_slot": null,
+        "input": "14F-refit-17108",
+        "key": "14G-18004-continue-row",
+        "peak": 0.003,
+        "reset_seed": null,
+        "stress": false,
+        "updates": 1024
+      },
+      "passed": false,
+      "screen_history": [
+        {
+          "certified": false,
+          "loss": 0.0015364767186838435,
+          "max_slot_mse": 0.03989896923303604,
+          "step": 0,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.0015379482802018174,
+          "max_slot_mse": 0.03988040238618851,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.0015398979876408703,
+          "max_slot_mse": 0.03991064429283142,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.001537063144496642,
+          "max_slot_mse": 0.0398588702082634,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.0015381900520878844,
+          "max_slot_mse": 0.039865024387836456,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": false,
+        "loss": 0.0015438115797223873,
+        "max_slot_mse": 0.0390281118452549,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 4,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 92,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 2,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 94,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 11,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 85,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 12,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 84,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": true,
+      "job": {
+        "arm": "reset-row",
+        "case": "F2",
+        "deck": 118004,
+        "forced_slot": null,
+        "input": "14F-refit-17108",
+        "key": "14G-18004-reset-row",
+        "peak": 0.003,
+        "reset_seed": 18004,
+        "stress": false,
+        "updates": 1024
+      },
+      "passed": false,
+      "screen_history": [
+        {
+          "certified": false,
+          "loss": 0.3069145604968071,
+          "max_slot_mse": 2.499782085418701,
+          "step": 0,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.0018105297458532732,
+          "max_slot_mse": 0.042753078043460846,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.0015527199548159842,
+          "max_slot_mse": 0.04006904736161232,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.0015410093637910904,
+          "max_slot_mse": 0.03994052857160568,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.0015393213643619674,
+          "max_slot_mse": 0.039923809468746185,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": false,
+        "loss": 0.0015382712290374911,
+        "max_slot_mse": 0.03928975760936737,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 3,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 93,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 2,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 94,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 12,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 84,
+          "still_wrong": 0
+        },
+        "late-es": {
+          "broken": 12,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 84,
+          "still_wrong": 0
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": null,
+      "job": {
+        "arm": "continue-all",
+        "case": "F2",
+        "deck": 118004,
+        "forced_slot": null,
+        "input": "14F-refit-17108",
+        "key": "14G-18004-continue-all",
+        "peak": 0.0003,
+        "reset_seed": null,
+        "stress": false,
+        "updates": 1024
+      },
+      "passed": false,
+      "screen_history": [
+        {
+          "certified": false,
+          "loss": 0.0015364767186838435,
+          "max_slot_mse": 0.03989896923303604,
+          "step": 0,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.005649694998282939,
+          "max_slot_mse": 0.03916772082448006,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.001637993342228583,
+          "max_slot_mse": 0.038693565875291824,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.001332205510152562,
+          "max_slot_mse": 0.029888100922107697,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": false,
+          "loss": 0.0014690198186144698,
+          "max_slot_mse": 0.03694816306233406,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": true,
+        "loss": 4.327151327743195e-05,
+        "max_slot_mse": 5.434168633655645e-05,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 95,
+          "still_wrong": 1
+        },
+        "late-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 95,
+          "still_wrong": 1
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": true,
+      "job": {
+        "arm": "continue-row",
+        "case": "F2",
+        "deck": 118005,
+        "forced_slot": 17,
+        "input": "14F-refit-17104",
+        "key": "14G-18005-continue-row",
+        "peak": 0.003,
+        "reset_seed": null,
+        "stress": true,
+        "updates": 1024
+      },
+      "passed": true,
+      "screen_history": [
+        {
+          "certified": true,
+          "loss": 4.3243157051620074e-05,
+          "max_slot_mse": 5.882856567041017e-05,
+          "step": 0,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 4.3420222027634736e-05,
+          "max_slot_mse": 5.882856567041017e-05,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 4.3270962123642676e-05,
+          "max_slot_mse": 5.882856567041017e-05,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 4.326867110648891e-05,
+          "max_slot_mse": 5.882856567041017e-05,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 4.3234257645963226e-05,
+          "max_slot_mse": 5.882856567041017e-05,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": true,
+        "loss": 5.1392811656114645e-05,
+        "max_slot_mse": 0.00010431272676214576,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 95,
+          "still_wrong": 1
+        },
+        "late-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 95,
+          "still_wrong": 1
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": true,
+      "job": {
+        "arm": "reset-row",
+        "case": "F2",
+        "deck": 118005,
+        "forced_slot": 17,
+        "input": "14F-refit-17104",
+        "key": "14G-18005-reset-row",
+        "peak": 0.003,
+        "reset_seed": 18005,
+        "stress": true,
+        "updates": 1024
+      },
+      "passed": true,
+      "screen_history": [
+        {
+          "certified": false,
+          "loss": 0.755732074379921,
+          "max_slot_mse": 3.129891872406006,
+          "step": 0,
+          "wrong_validity": 256
+        },
+        {
+          "certified": true,
+          "loss": 0.00015764260206196923,
+          "max_slot_mse": 0.0018439303385093808,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 6.67506837999099e-05,
+          "max_slot_mse": 0.0002945396990980953,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 5.443844293040456e-05,
+          "max_slot_mse": 0.00014873388863634318,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 5.109793801238993e-05,
+          "max_slot_mse": 0.00010930679854936898,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    },
+    {
+      "V": {
+        "certified": true,
+        "loss": 1.9217386579839513e-05,
+        "max_slot_mse": 4.54199944215361e-05,
+        "wrong_validity": 0
+      },
+      "cells": {
+        "early-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "early-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "late-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 95,
+          "still_wrong": 1
+        },
+        "late-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 95,
+          "still_wrong": 1
+        },
+        "one-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "one-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-en": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        },
+        "variables-es": {
+          "broken": 0,
+          "exhausted": 0,
+          "fixed": 0,
+          "form": 192,
+          "retained": 96,
+          "still_wrong": 0
+        }
+      },
+      "isolated": null,
+      "job": {
+        "arm": "continue-all",
+        "case": "F2",
+        "deck": 118005,
+        "forced_slot": 17,
+        "input": "14F-refit-17104",
+        "key": "14G-18005-continue-all",
+        "peak": 0.0003,
+        "reset_seed": null,
+        "stress": true,
+        "updates": 1024
+      },
+      "passed": true,
+      "screen_history": [
+        {
+          "certified": true,
+          "loss": 4.3243157051620074e-05,
+          "max_slot_mse": 5.882856567041017e-05,
+          "step": 0,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.0009510595555184409,
+          "max_slot_mse": 0.002872404409572482,
+          "step": 64,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 0.0002667688640940469,
+          "max_slot_mse": 0.0006746012950316072,
+          "step": 256,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 5.686495205736719e-05,
+          "max_slot_mse": 0.0001485583488829434,
+          "step": 512,
+          "wrong_validity": 0
+        },
+        {
+          "certified": true,
+          "loss": 1.9327368136146106e-05,
+          "max_slot_mse": 4.7241253923857585e-05,
+          "step": 1024,
+          "wrong_validity": 0
+        }
+      ]
+    }
+  ]
+}

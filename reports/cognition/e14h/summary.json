@@ -1,0 +1,3861 @@
+{
+  "status": "INVALID: exact replay failed; diagnostic only, no nomination",
+  "formal_error": "Terminal S mismatch",
+  "source": "ea844d8bcc558b6aa6ab9f96367afbd1cfd2674d",
+  "plan": "d15e78be940118256fcb3acf0080506dbbf05d4b9429b96b8c1cae9a971b7e83",
+  "freeze": "c4f3ed9474820f95bf3d6d6497f3cccb66b0fc82f0e31f95e8f5b139f6d9b0d6",
+  "fit_seal": "36b85029a9281284052a8f1b8551f1c92a84257bcb182509e210d1bc950b6b00",
+  "audit_digest": "4fc296edb90ef8f983d9e13da78abf965a04f8e202c330531c250d246584ddf1",
+  "timing": {
+    "start": "2026-12-17T20:26:00+00:00",
+    "seal": "2026-12-17T21:22:23+00:00",
+    "last_audit": "2026-12-17T21:25:21+00:00",
+    "release": "2026-12-17T21:25:26+00:00"
+  },
+  "same_weight_pre_extension_comparison": {
+    "14D-15001": {
+      "same_start_S": false,
+      "abs_loss_delta": 7.275957614183426e-12,
+      "max_slot_delta": 2.9802322387695312e-08
+    },
+    "14D-15009": {
+      "same_start_S": false,
+      "abs_loss_delta": 1.0913936421275139e-11,
+      "max_slot_delta": 5.960464477539063e-08
+    },
+    "14F-refit-17108": {
+      "same_start_S": false,
+      "abs_loss_delta": 1.0277290130034089e-10,
+      "max_slot_delta": 1.1568772606551647e-09
+    }
+  },
+  "results": [
+    {
+      "key": "14H-D0-keep-hold",
+      "source": "14D-15001",
+      "arm": "keep-hold",
+      "n0": {
+        "loss": 0.017093622067477554,
+        "peak": 0.40681207180023193,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 4.137581640861754e-06,
+        "peak": 1.906616671476513e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "reload": {
+        "loss": 4.137587211516802e-06,
+        "peak": 1.9066261302214116e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "V": {
+        "loss": 3.980648671131348e-06,
+        "peak": 1.5162787349254359e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 4,
+          "slot": 33
+        },
+        "valid_slots": 34,
+        "max_abs": 9.458744898438454e-11,
+        "max_fp32_steps": 225,
+        "mean_loss_delta": 5.5706550483591855e-12,
+        "peak_delta": 9.458744898438454e-11
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": 4608,
+        "first_sustained": 4608,
+        "confirmed_at": 5120,
+        "crossings": [
+          [
+            4352,
+            4608
+          ]
+        ],
+        "relapses": [],
+        "right_censored": false,
+        "through": 8364,
+        "terminal": true
+      },
+      "early_prefix": null,
+      "peak0": [
+        "late",
+        1
+      ],
+      "peak_final": [
+        "early",
+        1
+      ],
+      "integrates": true,
+      "breaks": 0,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": true
+    },
+    {
+      "key": "14H-D0-keep-cosine",
+      "source": "14D-15001",
+      "arm": "keep-cosine",
+      "n0": {
+        "loss": 0.017093622067477554,
+        "peak": 0.40681207180023193,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 1.832875500440423e-05,
+        "peak": 0.00010641320113791153,
+        "wrong": 0,
+        "passed": true
+      },
+      "reload": {
+        "loss": 1.8328723399463343e-05,
+        "peak": 0.00010641325206961483,
+        "wrong": 0,
+        "passed": true
+      },
+      "V": {
+        "loss": 1.883994173113024e-05,
+        "peak": 0.0001305866608163342,
+        "wrong": 0,
+        "passed": true
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 4,
+          "slot": 34
+        },
+        "valid_slots": 34,
+        "max_abs": 4.656612873077393e-10,
+        "max_fp32_steps": 256,
+        "mean_loss_delta": 3.1604940886609256e-11,
+        "peak_delta": 5.093170329928398e-11
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": 5632,
+        "first_sustained": 5632,
+        "confirmed_at": 6144,
+        "crossings": [
+          [
+            5376,
+            5632
+          ]
+        ],
+        "relapses": [],
+        "right_censored": false,
+        "through": 8364,
+        "terminal": true
+      },
+      "early_prefix": null,
+      "peak0": [
+        "late",
+        1
+      ],
+      "peak_final": [
+        "early",
+        1
+      ],
+      "integrates": true,
+      "breaks": 0,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": true
+    },
+    {
+      "key": "14H-D0-fresh-hold",
+      "source": "14D-15001",
+      "arm": "fresh-hold",
+      "n0": {
+        "loss": 0.017093622067477554,
+        "peak": 0.40681207180023193,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 4.671506303566275e-06,
+        "peak": 2.6764138965518214e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "reload": {
+        "loss": 4.6715110784134595e-06,
+        "peak": 2.6764184440253302e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "V": {
+        "loss": 4.460960781216272e-06,
+        "peak": 2.0566521925502457e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 4,
+          "slot": 34
+        },
+        "valid_slots": 34,
+        "max_abs": 1.0186340659856796e-10,
+        "max_fp32_steps": 199,
+        "mean_loss_delta": 4.774847184307873e-12,
+        "peak_delta": 4.547473508864641e-11
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": 4608,
+        "first_sustained": 4608,
+        "confirmed_at": 5120,
+        "crossings": [
+          [
+            4352,
+            4608
+          ]
+        ],
+        "relapses": [],
+        "right_censored": false,
+        "through": 8364,
+        "terminal": true
+      },
+      "early_prefix": null,
+      "peak0": [
+        "late",
+        1
+      ],
+      "peak_final": [
+        "late",
+        1
+      ],
+      "integrates": true,
+      "breaks": 0,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": true
+    },
+    {
+      "key": "14H-D0-fresh-cosine",
+      "source": "14D-15001",
+      "arm": "fresh-cosine",
+      "n0": {
+        "loss": 0.017093622067477554,
+        "peak": 0.40681207180023193,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 0.0003840776912511501,
+        "peak": 0.00923917256295681,
+        "wrong": 0,
+        "passed": false
+      },
+      "reload": {
+        "loss": 0.00038407763076975243,
+        "peak": 0.009239171631634235,
+        "wrong": 0,
+        "passed": false
+      },
+      "V": {
+        "loss": 0.0005509090437954001,
+        "peak": 0.013943440280854702,
+        "wrong": 0,
+        "passed": false
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 3,
+          "slot": 34
+        },
+        "valid_slots": 34,
+        "max_abs": 1.862645149230957e-09,
+        "max_fp32_steps": 134,
+        "mean_loss_delta": 6.048139766789973e-11,
+        "peak_delta": 9.313225746154785e-10
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": null,
+        "first_sustained": null,
+        "confirmed_at": null,
+        "crossings": [],
+        "relapses": [],
+        "right_censored": true,
+        "through": 8364,
+        "terminal": false
+      },
+      "early_prefix": null,
+      "peak0": [
+        "late",
+        1
+      ],
+      "peak_final": [
+        "late",
+        1
+      ],
+      "integrates": true,
+      "breaks": 3,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 2,
+          "fixed": 0,
+          "retained": 94,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 1,
+          "fixed": 0,
+          "retained": 95,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": false
+    },
+    {
+      "key": "14H-D0-early-hold",
+      "source": "14D-15001",
+      "arm": "early-hold",
+      "n0": {
+        "loss": 0.016326992743415758,
+        "peak": 0.3737684190273285,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 8.052896873778081e-06,
+        "peak": 4.041708234581165e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "reload": {
+        "loss": 8.052912221501174e-06,
+        "peak": 4.041707870783284e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "V": {
+        "loss": 8.552051667720661e-06,
+        "peak": 4.567155338008888e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 4,
+          "slot": 32
+        },
+        "valid_slots": 34,
+        "max_abs": 2.546585164964199e-10,
+        "max_fp32_steps": 134,
+        "mean_loss_delta": 1.5347723092418164e-11,
+        "peak_delta": 3.637978807091713e-12
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": 4352,
+        "first_sustained": 4352,
+        "confirmed_at": 4864,
+        "crossings": [
+          [
+            4182,
+            4352
+          ]
+        ],
+        "relapses": [],
+        "right_censored": false,
+        "through": 8364,
+        "terminal": true
+      },
+      "early_prefix": {
+        "first_pass": null,
+        "first_sustained": null,
+        "confirmed_at": null,
+        "crossings": [],
+        "relapses": [],
+        "right_censored": true,
+        "through": -256,
+        "terminal": false
+      },
+      "peak0": [
+        "late",
+        1
+      ],
+      "peak_final": [
+        "early",
+        1
+      ],
+      "integrates": true,
+      "breaks": 0,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": true
+    },
+    {
+      "key": "14H-D2-keep-hold",
+      "source": "14D-15009",
+      "arm": "keep-hold",
+      "n0": {
+        "loss": 0.016033967845942243,
+        "peak": 0.3837306499481201,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 1.8033362323421898e-06,
+        "peak": 4.643521606340073e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "reload": {
+        "loss": 1.803335123895522e-06,
+        "peak": 4.6435238800768275e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "V": {
+        "loss": 1.773157606521636e-06,
+        "peak": 4.6809695959382225e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 4,
+          "slot": 34
+        },
+        "valid_slots": 34,
+        "max_abs": 2.4101609596982598e-11,
+        "max_fp32_steps": 424,
+        "mean_loss_delta": 1.1084466677857563e-12,
+        "peak_delta": 2.2737367544323206e-12
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": 1024,
+        "first_sustained": 1024,
+        "confirmed_at": 1536,
+        "crossings": [
+          [
+            768,
+            1024
+          ]
+        ],
+        "relapses": [],
+        "right_censored": false,
+        "through": 8364,
+        "terminal": true
+      },
+      "early_prefix": null,
+      "peak0": [
+        "early",
+        1
+      ],
+      "peak_final": [
+        "early",
+        1
+      ],
+      "integrates": true,
+      "breaks": 2,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 1,
+          "fixed": 0,
+          "retained": 95,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 1,
+          "fixed": 0,
+          "retained": 95,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": true
+    },
+    {
+      "key": "14H-D2-keep-cosine",
+      "source": "14D-15009",
+      "arm": "keep-cosine",
+      "n0": {
+        "loss": 0.016033967845942243,
+        "peak": 0.3837306499481201,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 5.000363557883247e-06,
+        "peak": 1.355541007797001e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "reload": {
+        "loss": 5.000364353691111e-06,
+        "peak": 1.3555380974139553e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "V": {
+        "loss": 4.887421141575032e-06,
+        "peak": 1.3330780348042026e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 4,
+          "slot": 34
+        },
+        "valid_slots": 34,
+        "max_abs": 7.958078640513122e-11,
+        "max_fp32_steps": 175,
+        "mean_loss_delta": 7.958078640513122e-13,
+        "peak_delta": 2.9103830456733704e-11
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": 1024,
+        "first_sustained": 1024,
+        "confirmed_at": 1536,
+        "crossings": [
+          [
+            768,
+            1024
+          ]
+        ],
+        "relapses": [],
+        "right_censored": false,
+        "through": 8364,
+        "terminal": true
+      },
+      "early_prefix": null,
+      "peak0": [
+        "early",
+        1
+      ],
+      "peak_final": [
+        "early",
+        1
+      ],
+      "integrates": true,
+      "breaks": 2,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 1,
+          "fixed": 0,
+          "retained": 95,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 1,
+          "fixed": 0,
+          "retained": 95,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": true
+    },
+    {
+      "key": "14H-D2-fresh-hold",
+      "source": "14D-15009",
+      "arm": "fresh-hold",
+      "n0": {
+        "loss": 0.016033967845942243,
+        "peak": 0.3837306499481201,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 1.5502291574875926e-06,
+        "peak": 4.7330549932667054e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "reload": {
+        "loss": 1.55022954118067e-06,
+        "peak": 4.733081368613057e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "V": {
+        "loss": 1.5414049556738973e-06,
+        "peak": 4.895323854725575e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 4,
+          "slot": 34
+        },
+        "valid_slots": 34,
+        "max_abs": 4.18367562815547e-11,
+        "max_fp32_steps": 299,
+        "mean_loss_delta": 3.836930773104541e-13,
+        "peak_delta": 2.637534635141492e-11
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": 768,
+        "first_sustained": 768,
+        "confirmed_at": 1280,
+        "crossings": [
+          [
+            512,
+            768
+          ]
+        ],
+        "relapses": [],
+        "right_censored": false,
+        "through": 8364,
+        "terminal": true
+      },
+      "early_prefix": null,
+      "peak0": [
+        "early",
+        1
+      ],
+      "peak_final": [
+        "early",
+        1
+      ],
+      "integrates": true,
+      "breaks": 2,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 1,
+          "fixed": 0,
+          "retained": 95,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 1,
+          "fixed": 0,
+          "retained": 95,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": true
+    },
+    {
+      "key": "14H-D2-fresh-cosine",
+      "source": "14D-15009",
+      "arm": "fresh-cosine",
+      "n0": {
+        "loss": 0.016033967845942243,
+        "peak": 0.3837306499481201,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 4.197092437152605e-06,
+        "peak": 1.2967563634447288e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "reload": {
+        "loss": 4.197095108793292e-06,
+        "peak": 1.2967549992026761e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "V": {
+        "loss": 4.189787716768478e-06,
+        "peak": 1.3799130101688206e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 4,
+          "slot": 34
+        },
+        "valid_slots": 34,
+        "max_abs": 1.418811734765768e-10,
+        "max_fp32_steps": 185,
+        "mean_loss_delta": 2.6716406864579767e-12,
+        "peak_delta": 1.3642420526593924e-11
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": 1024,
+        "first_sustained": 1024,
+        "confirmed_at": 1536,
+        "crossings": [
+          [
+            768,
+            1024
+          ]
+        ],
+        "relapses": [],
+        "right_censored": false,
+        "through": 8364,
+        "terminal": true
+      },
+      "early_prefix": null,
+      "peak0": [
+        "early",
+        1
+      ],
+      "peak_final": [
+        "early",
+        1
+      ],
+      "integrates": true,
+      "breaks": 2,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 1,
+          "fixed": 0,
+          "retained": 95,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 1,
+          "fixed": 0,
+          "retained": 95,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": true
+    },
+    {
+      "key": "14H-D2-early-hold",
+      "source": "14D-15009",
+      "arm": "early-hold",
+      "n0": {
+        "loss": 5.577810952672735e-05,
+        "peak": 0.00012644600064959377,
+        "wrong": 0,
+        "passed": true
+      },
+      "fit": {
+        "loss": 1.3904031561651209e-06,
+        "peak": 3.233753432141384e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "reload": {
+        "loss": 1.3904007829523835e-06,
+        "peak": 3.2337479751731735e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "V": {
+        "loss": 1.3578466848684911e-06,
+        "peak": 3.191966243321076e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 4,
+          "slot": 34
+        },
+        "valid_slots": 34,
+        "max_abs": 1.5802470443304628e-11,
+        "max_fp32_steps": 216,
+        "mean_loss_delta": 2.3732127374387346e-12,
+        "peak_delta": 5.4569682106375694e-12
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": 0,
+        "first_sustained": 0,
+        "confirmed_at": 256,
+        "crossings": [],
+        "relapses": [],
+        "right_censored": false,
+        "through": 8364,
+        "terminal": true
+      },
+      "early_prefix": {
+        "first_pass": -1024,
+        "first_sustained": -1024,
+        "confirmed_at": -512,
+        "crossings": [
+          [
+            -1280,
+            -1024
+          ]
+        ],
+        "relapses": [],
+        "right_censored": false,
+        "through": -256,
+        "terminal": true
+      },
+      "peak0": [
+        "early",
+        1
+      ],
+      "peak_final": [
+        "early",
+        1
+      ],
+      "integrates": true,
+      "breaks": 2,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 1,
+          "fixed": 0,
+          "retained": 95,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 1,
+          "fixed": 0,
+          "retained": 95,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": true
+    },
+    {
+      "key": "14H-F2-keep-hold",
+      "source": "14F-refit-17108",
+      "arm": "keep-hold",
+      "n0": {
+        "loss": 0.0015364768214567448,
+        "peak": 0.03989896923303604,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 1.0889851523643301e-05,
+        "peak": 2.731178028625436e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "reload": {
+        "loss": 1.088984413399885e-05,
+        "peak": 2.7311767553328536e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "V": {
+        "loss": 1.1054105016228277e-05,
+        "peak": 2.0746532754856162e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 4,
+          "slot": 33
+        },
+        "valid_slots": 34,
+        "max_abs": 5.184119800105691e-11,
+        "max_fp32_steps": 144,
+        "mean_loss_delta": 7.389644451905042e-12,
+        "peak_delta": 1.2732925824820995e-11
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": 4864,
+        "first_sustained": 4864,
+        "confirmed_at": 5376,
+        "crossings": [
+          [
+            4608,
+            4864
+          ]
+        ],
+        "relapses": [],
+        "right_censored": false,
+        "through": 8364,
+        "terminal": true
+      },
+      "early_prefix": null,
+      "peak0": [
+        "early",
+        17
+      ],
+      "peak_final": [
+        "early",
+        4
+      ],
+      "integrates": true,
+      "breaks": 0,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": true,
+      "label34_share": [
+        {
+          "early": 0.9997069286060143,
+          "late": 0.9995137779936675
+        },
+        {
+          "early": 0.28797690609420706,
+          "late": 0.22977677292445295
+        }
+      ]
+    },
+    {
+      "key": "14H-F2-keep-cosine",
+      "source": "14F-refit-17108",
+      "arm": "keep-cosine",
+      "n0": {
+        "loss": 0.0015364768214567448,
+        "peak": 0.03989896923303604,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 0.0004840360311391123,
+        "peak": 0.013371924869716167,
+        "wrong": 0,
+        "passed": false
+      },
+      "reload": {
+        "loss": 0.00048403604546365386,
+        "peak": 0.013371924869716167,
+        "wrong": 0,
+        "passed": false
+      },
+      "V": {
+        "loss": 0.0006671265746263089,
+        "peak": 0.01778857596218586,
+        "wrong": 0,
+        "passed": false
+      },
+      "diff": {
+        "differing": {
+          "slot": 31,
+          "task_loss": 3
+        },
+        "valid_slots": 34,
+        "max_abs": 7.003109203651547e-11,
+        "max_fp32_steps": 120,
+        "mean_loss_delta": 1.432454155292362e-11,
+        "peak_delta": 0.0
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": null,
+        "first_sustained": null,
+        "confirmed_at": null,
+        "crossings": [],
+        "relapses": [],
+        "right_censored": true,
+        "through": 8364,
+        "terminal": false
+      },
+      "early_prefix": null,
+      "peak0": [
+        "early",
+        17
+      ],
+      "peak_final": [
+        "early",
+        17
+      ],
+      "integrates": false,
+      "breaks": 11,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 5,
+          "fixed": 0,
+          "retained": 91,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": false
+        },
+        "late-es": {
+          "broken": 6,
+          "fixed": 0,
+          "retained": 90,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": false
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": false,
+      "label34_share": [
+        {
+          "early": 0.9997069286060143,
+          "late": 0.9995137779936675
+        },
+        {
+          "early": 0.9995682072745857,
+          "late": 0.99934656180225
+        }
+      ]
+    },
+    {
+      "key": "14H-F2-fresh-hold",
+      "source": "14F-refit-17108",
+      "arm": "fresh-hold",
+      "n0": {
+        "loss": 0.0015364768214567448,
+        "peak": 0.03989896923303604,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 1.2655521572924044e-06,
+        "peak": 2.4893270165193826e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "reload": {
+        "loss": 1.2655526688831742e-06,
+        "peak": 2.489313374098856e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "V": {
+        "loss": 1.336427317255584e-06,
+        "peak": 2.5977121822506888e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 3,
+          "slot": 33
+        },
+        "valid_slots": 34,
+        "max_abs": 3.0468072509393096e-11,
+        "max_fp32_steps": 366,
+        "mean_loss_delta": 5.115907697472721e-13,
+        "peak_delta": 1.3642420526593924e-11
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": 1792,
+        "first_sustained": 1792,
+        "confirmed_at": 2304,
+        "crossings": [
+          [
+            1536,
+            1792
+          ]
+        ],
+        "relapses": [],
+        "right_censored": false,
+        "through": 8364,
+        "terminal": true
+      },
+      "early_prefix": null,
+      "peak0": [
+        "early",
+        17
+      ],
+      "peak_final": [
+        "early",
+        5
+      ],
+      "integrates": true,
+      "breaks": 0,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": true,
+      "label34_share": [
+        {
+          "early": 0.9997069286060143,
+          "late": 0.9995137779936675
+        },
+        {
+          "early": 0.4684740770800477,
+          "late": 0.3181351628501118
+        }
+      ]
+    },
+    {
+      "key": "14H-F2-fresh-cosine",
+      "source": "14F-refit-17108",
+      "arm": "fresh-cosine",
+      "n0": {
+        "loss": 0.0015364768214567448,
+        "peak": 0.03989896923303604,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 1.0386510211901623e-05,
+        "peak": 9.711556231195573e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "reload": {
+        "loss": 1.038651134877e-05,
+        "peak": 9.711527127365116e-06,
+        "wrong": 0,
+        "passed": true
+      },
+      "V": {
+        "loss": 1.0630882798068342e-05,
+        "peak": 1.0012150596594438e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 4,
+          "slot": 34
+        },
+        "valid_slots": 34,
+        "max_abs": 7.003109203651547e-11,
+        "max_fp32_steps": 87,
+        "mean_loss_delta": 1.1368683772161603e-12,
+        "peak_delta": 2.9103830456733704e-11
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": 2304,
+        "first_sustained": 2304,
+        "confirmed_at": 2816,
+        "crossings": [
+          [
+            2048,
+            2304
+          ]
+        ],
+        "relapses": [],
+        "right_censored": false,
+        "through": 8364,
+        "terminal": true
+      },
+      "early_prefix": null,
+      "peak0": [
+        "early",
+        17
+      ],
+      "peak_final": [
+        "late",
+        4
+      ],
+      "integrates": true,
+      "breaks": 0,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": true,
+      "label34_share": [
+        {
+          "early": 0.9997069286060143,
+          "late": 0.9995137779936675
+        },
+        {
+          "early": 0.5748578485385637,
+          "late": 0.43154602014068755
+        }
+      ]
+    },
+    {
+      "key": "14H-F2-early-hold",
+      "source": "14F-refit-17108",
+      "arm": "early-hold",
+      "n0": {
+        "loss": 0.0015261408989317715,
+        "peak": 0.03716471046209335,
+        "wrong": 0,
+        "passed": false
+      },
+      "fit": {
+        "loss": 1.0831271538336296e-05,
+        "peak": 1.4229266525944695e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "reload": {
+        "loss": 1.0831273584699375e-05,
+        "peak": 1.422931018169038e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "V": {
+        "loss": 1.1013677635673957e-05,
+        "peak": 1.3336262782104313e-05,
+        "wrong": 0,
+        "passed": true
+      },
+      "diff": {
+        "differing": {
+          "task_loss": 4,
+          "slot": 33
+        },
+        "valid_slots": 34,
+        "max_abs": 4.3655745685100555e-11,
+        "max_fp32_steps": 97,
+        "mean_loss_delta": 2.0463630789890885e-12,
+        "peak_delta": 4.3655745685100555e-11
+      },
+      "exact_replay": false,
+      "trajectory": {
+        "first_pass": 4182,
+        "first_sustained": 4182,
+        "confirmed_at": 4608,
+        "crossings": [
+          [
+            4096,
+            4182
+          ]
+        ],
+        "relapses": [],
+        "right_censored": false,
+        "through": 8364,
+        "terminal": true
+      },
+      "early_prefix": {
+        "first_pass": null,
+        "first_sustained": null,
+        "confirmed_at": null,
+        "crossings": [],
+        "relapses": [],
+        "right_censored": true,
+        "through": -256,
+        "terminal": false
+      },
+      "peak0": [
+        "early",
+        17
+      ],
+      "peak_final": [
+        "early",
+        1
+      ],
+      "integrates": true,
+      "breaks": 0,
+      "cells": {
+        "one-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "one-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "early-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "late-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-en": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        },
+        "variables-es": {
+          "broken": 0,
+          "fixed": 0,
+          "retained": 96,
+          "still_wrong": 0,
+          "form": 192,
+          "exhausted": 0,
+          "within_limits": true
+        }
+      },
+      "meets_numeric_limits_only": true,
+      "label34_share": [
+        {
+          "early": 0.9981459243532551,
+          "late": 0.9977919126995183
+        },
+        {
+          "early": 0.3288411331239231,
+          "late": 0.2770236038565146
+        }
+      ]
+    }
+  ],
+  "cpu_checks": {
+    "checked": 33,
+    "torch": "2.16.0+cpu",
+    "python": "3.13.18",
+    "runs": [
+      {
+        "job": "14H-D0-keep-hold",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": true,
+        "V": true,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 1.2005330063402653e-10,
+        "vs_audit": 1.509761204943061e-10,
+        "vs_V": 1.0550138540565968e-10
+      },
+      {
+        "job": "14H-D0-keep-cosine",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": true,
+        "V": true,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 9.949872037395835e-10,
+        "vs_audit": 9.89530235528946e-10,
+        "vs_V": 6.548361852765083e-10
+      },
+      {
+        "job": "14H-D0-fresh-hold",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": true,
+        "V": true,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 1.2369127944111824e-10,
+        "vs_audit": 1.4733814168721437e-10,
+        "vs_V": 7.003109203651547e-11
+      },
+      {
+        "job": "14H-D0-fresh-cosine",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": false,
+        "V": false,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 6.984919309616089e-09,
+        "vs_audit": 6.51925802230835e-09,
+        "vs_V": 3.725290298461914e-09
+      },
+      {
+        "job": "14H-D0-early-hold",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": true,
+        "V": true,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 4.1109160520136356e-10,
+        "vs_audit": 1.5643308870494366e-10,
+        "vs_V": 1.382431946694851e-10
+      },
+      {
+        "job": "14H-D2-keep-hold",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": true,
+        "V": true,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 4.382627594168298e-11,
+        "vs_audit": 4.75210981676355e-11,
+        "vs_V": 3.922195901395753e-11
+      },
+      {
+        "job": "14H-D2-keep-cosine",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": true,
+        "V": true,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 1.446096575818956e-10,
+        "vs_audit": 1.355147105641663e-10,
+        "vs_V": 6.411937647499144e-11
+      },
+      {
+        "job": "14H-D2-fresh-hold",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": true,
+        "V": true,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 6.662048690486699e-11,
+        "vs_audit": 5.206857167650014e-11,
+        "vs_V": 3.2514435588382185e-11
+      },
+      {
+        "job": "14H-D2-fresh-cosine",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": true,
+        "V": true,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 1.0913936421275139e-10,
+        "vs_audit": 1.2096279533579946e-10,
+        "vs_V": 6.45741238258779e-11
+      },
+      {
+        "job": "14H-D2-early-hold",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": true,
+        "V": true,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 3.285549610154703e-11,
+        "vs_audit": 4.229150363244116e-11,
+        "vs_V": 3.342393029015511e-11
+      },
+      {
+        "job": "14H-F2-keep-hold",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": true,
+        "V": true,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 7.09405867382884e-11,
+        "vs_audit": 8.003553375601768e-11,
+        "vs_V": 6.696154741803184e-11
+      },
+      {
+        "job": "14H-F2-keep-cosine",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": false,
+        "V": false,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 9.313225746154785e-10,
+        "vs_audit": 9.313225746154785e-10,
+        "vs_V": 1.862645149230957e-09
+      },
+      {
+        "job": "14H-F2-fresh-hold",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": true,
+        "V": true,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 6.275513442233205e-11,
+        "vs_audit": 5.3432813729159534e-11,
+        "vs_V": 5.7411853049416095e-11
+      },
+      {
+        "job": "14H-F2-fresh-cosine",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": true,
+        "V": true,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 1.382431946694851e-10,
+        "vs_audit": 1.2641976354643703e-10,
+        "vs_V": 8.36735125631094e-11
+      },
+      {
+        "job": "14H-F2-early-hold",
+        "variants": {
+          "True-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "True-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-no_grad-audit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-fit": {
+            "exact": true,
+            "delta": 0.0
+          },
+          "False-inference_mode-audit": {
+            "exact": true,
+            "delta": 0.0
+          }
+        },
+        "S": true,
+        "V": true,
+        "agrees_S": true,
+        "agrees_V": true,
+        "vs_fit": 9.231371222995222e-11,
+        "vs_audit": 1.0231815394945443e-10,
+        "vs_V": 1.5006662579253316e-10
+      }
+    ]
+  },
+  "validation_replay": [
+    {
+      "key": "14H-D0-keep-hold",
+      "elapsed": 79.59207153320312,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-D2-keep-hold",
+      "elapsed": 146.43233156204224,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 1,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 1,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-F2-keep-hold",
+      "elapsed": 212.3851227760315,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-D0-keep-cosine",
+      "elapsed": 278.6044509410858,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-D0-fresh-hold",
+      "elapsed": 336.59003591537476,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-D0-fresh-cosine",
+      "elapsed": 401.73614501953125,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 2,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 1,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-D0-early-hold",
+      "elapsed": 473.60466170310974,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-D2-keep-cosine",
+      "elapsed": 573.8108248710632,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 1,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 1,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-D2-fresh-hold",
+      "elapsed": 662.3493466377258,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 1,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 1,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-D2-fresh-cosine",
+      "elapsed": 725.9858951568604,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 1,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 1,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-D2-early-hold",
+      "elapsed": 790.3018612861633,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 1,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 1,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-F2-keep-cosine",
+      "elapsed": 854.9614064693451,
+      "cell_mismatch": 0,
+      "integrates": false,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 5,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 6,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-F2-fresh-hold",
+      "elapsed": 921.729768037796,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-F2-fresh-cosine",
+      "elapsed": 988.8831980228424,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    },
+    {
+      "key": "14H-F2-early-hold",
+      "elapsed": 1055.872076511383,
+      "cell_mismatch": 0,
+      "integrates": true,
+      "cells": [
+        {
+          "task": "one",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "one",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "early",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "late",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "en",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        },
+        {
+          "task": "variables",
+          "dst": "es",
+          "exact": true,
+          "broken": 0,
+          "form": 192
+        }
+      ]
+    }
+  ],
+  "finished_utc": "21:57:41"
+}

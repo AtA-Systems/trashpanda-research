@@ -1,0 +1,2892 @@
+{
+  "14D-15000": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  },
+  "14D-15001": {
+    "action": "repair",
+    "audit": "repair",
+    "counts": {
+      "broken": 138,
+      "donor_repaired": 138,
+      "fixed": 0,
+      "mask_repaired": 0,
+      "neighbor_repaired": 2,
+      "new_errors": 0,
+      "opposite_repaired": 1,
+      "repair_total": 0,
+      "repaired": 138,
+      "reproduced": 135,
+      "reverse_total": 136
+    },
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 34,
+          "donor_repaired": 34,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 1,
+          "new_errors": 0,
+          "opposite_repaired": 1,
+          "repair_total": 0,
+          "repaired": 34,
+          "reproduced": 33,
+          "reverse_total": 33
+        },
+        "es": {
+          "broken": 31,
+          "donor_repaired": 31,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 31,
+          "reproduced": 31,
+          "reverse_total": 31
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 36,
+          "donor_repaired": 36,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 36,
+          "reproduced": 35,
+          "reverse_total": 36
+        },
+        "es": {
+          "broken": 37,
+          "donor_repaired": 37,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 1,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 37,
+          "reproduced": 36,
+          "reverse_total": 36
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      }
+    },
+    "integration": false,
+    "localization": "localized",
+    "max_broken": 37,
+    "min_form": 192,
+    "probes": {
+      "early": {
+        "incumbent": {
+          "by_label": {
+            "l0": {
+              "mse": 0.00013973950990475714,
+              "n": 20
+            },
+            "l1": {
+              "mse": 0.00013505764945875853,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.00012266008707229048,
+              "n": 22
+            },
+            "l3": {
+              "mse": 0.00010856990411411971,
+              "n": 32
+            },
+            "l4": {
+              "mse": 0.0001333526015514508,
+              "n": 6
+            },
+            "l5": {
+              "mse": 0.0001121935565606691,
+              "n": 36
+            },
+            "l6": {
+              "mse": 0.00012343718844931573,
+              "n": 30
+            },
+            "l7": {
+              "mse": 0.00010909765114774927,
+              "n": 28
+            }
+          },
+          "contrast": {
+            "anchor": 0.0,
+            "cosine": null,
+            "n": 96,
+            "nonzero": 0,
+            "predicted": 0.11530856043100357,
+            "zero_predictions": 0
+          },
+          "entropy": 0.8630723841488361,
+          "head_mass": [
+            0.23202233016490936,
+            0.3557281792163849,
+            0.9624531269073486,
+            0.9800465106964111
+          ],
+          "mass": 0.6325625367462635,
+          "mse": 0.00011976833775406703,
+          "share": 0.0884188296754631
+        },
+        "refit": {
+          "by_label": {
+            "l0": {
+              "mse": 0.4111202359199524,
+              "n": 20
+            },
+            "l1": {
+              "mse": 0.40725812315940857,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.42401859164237976,
+              "n": 22
+            },
+            "l3": {
+              "mse": 0.3966899514198303,
+              "n": 32
+            },
+            "l4": {
+              "mse": 0.4269937574863434,
+              "n": 6
+            },
+            "l5": {
+              "mse": 0.4161721467971802,
+              "n": 36
+            },
+            "l6": {
+              "mse": 0.41103193163871765,
+              "n": 30
+            },
+            "l7": {
+              "mse": 0.4073859751224518,
+              "n": 28
+            }
+          },
+          "contrast": {
+            "anchor": 0.0,
+            "cosine": null,
+            "n": 96,
+            "nonzero": 0,
+            "predicted": 0.028736749663949013,
+            "zero_predictions": 0
+          },
+          "entropy": 1.1096587032079697,
+          "head_mass": [
+            0.9695870280265808,
+            0.9668148159980774,
+            0.004659748170524836,
+            0.9516210556030273
+          ],
+          "mass": 0.7231706619495526,
+          "mse": 0.4107159376144409,
+          "share": 0.9959130125148812
+        }
+      },
+      "late": {
+        "incumbent": {
+          "by_label": {
+            "l0": {
+              "mse": 0.00013232792844064534,
+              "n": 14
+            },
+            "l1": {
+              "mse": 0.0001320649025728926,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.00012199267803225666,
+              "n": 30
+            },
+            "l3": {
+              "mse": 0.00013625794963445514,
+              "n": 24
+            },
+            "l4": {
+              "mse": 0.00012195090675959364,
+              "n": 26
+            },
+            "l5": {
+              "mse": 0.0001211092239827849,
+              "n": 30
+            },
+            "l6": {
+              "mse": 0.0001145423375419341,
+              "n": 10
+            },
+            "l7": {
+              "mse": 0.00011800632637459785,
+              "n": 40
+            }
+          },
+          "contrast": {
+            "anchor": 11.77961254119873,
+            "cosine": 0.9998309016227722,
+            "n": 96,
+            "nonzero": 96,
+            "predicted": 11.730754852294922,
+            "zero_predictions": 0
+          },
+          "entropy": 0.8738225549459457,
+          "head_mass": [
+            0.2414878010749817,
+            0.3602849245071411,
+            0.9601332545280457,
+            0.9801681041717529
+          ],
+          "mass": 0.6355185210704803,
+          "mse": 0.0001241114950971678,
+          "share": 0.09160667573809422
+        },
+        "refit": {
+          "by_label": {
+            "l0": {
+              "mse": 0.4106746315956116,
+              "n": 14
+            },
+            "l1": {
+              "mse": 0.41442692279815674,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.3994028866291046,
+              "n": 30
+            },
+            "l3": {
+              "mse": 0.4062249958515167,
+              "n": 24
+            },
+            "l4": {
+              "mse": 0.41329044103622437,
+              "n": 26
+            },
+            "l5": {
+              "mse": 0.40400609374046326,
+              "n": 30
+            },
+            "l6": {
+              "mse": 0.404980331659317,
+              "n": 10
+            },
+            "l7": {
+              "mse": 0.40954509377479553,
+              "n": 40
+            }
+          },
+          "contrast": {
+            "anchor": 11.77961254119873,
+            "cosine": 0.9999678134918213,
+            "n": 96,
+            "nonzero": 96,
+            "predicted": 11.7443208694458,
+            "zero_predictions": 0
+          },
+          "entropy": 1.1101403683423996,
+          "head_mass": [
+            0.969318151473999,
+            0.9664406776428223,
+            0.004682909231632948,
+            0.9511401057243347
+          ],
+          "mass": 0.7228954610181972,
+          "mse": 0.4074893891811371,
+          "share": 0.9959619839041249
+        }
+      }
+    },
+    "slot": 1
+  },
+  "14D-15004": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  },
+  "14D-15005": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {
+      "broken": 0,
+      "donor_repaired": 0,
+      "fixed": 0,
+      "mask_repaired": 0,
+      "neighbor_repaired": 0,
+      "new_errors": 0,
+      "opposite_repaired": 0,
+      "repair_total": 0,
+      "repaired": 0,
+      "reproduced": 0,
+      "reverse_total": 0
+    },
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": "low-signal",
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {
+      "early": {
+        "incumbent": {
+          "by_label": {
+            "l0": {
+              "mse": 0.00010975289478665218,
+              "n": 20
+            },
+            "l1": {
+              "mse": 0.00010657058010110632,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.00010465818922966719,
+              "n": 22
+            },
+            "l3": {
+              "mse": 0.00013304452295415103,
+              "n": 32
+            },
+            "l4": {
+              "mse": 9.721247624838725e-05,
+              "n": 6
+            },
+            "l5": {
+              "mse": 0.00011531850759638473,
+              "n": 36
+            },
+            "l6": {
+              "mse": 0.00014152377843856812,
+              "n": 30
+            },
+            "l7": {
+              "mse": 0.0001367725053569302,
+              "n": 28
+            }
+          },
+          "contrast": {
+            "anchor": 0.0,
+            "cosine": null,
+            "n": 96,
+            "nonzero": 0,
+            "predicted": 0.031669940799474716,
+            "zero_predictions": 0
+          },
+          "entropy": 0.5341824274510145,
+          "head_mass": [
+            0.9919905066490173,
+            0.9834704399108887,
+            0.9994258284568787,
+            0.9302127957344055
+          ],
+          "mass": 0.9762748926877975,
+          "mse": 0.00012230894935783,
+          "share": 0.10958628297773589
+        },
+        "refit": {
+          "by_label": {
+            "l0": {
+              "mse": 0.00012614423758350313,
+              "n": 20
+            },
+            "l1": {
+              "mse": 0.0001452782889828086,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.0001390096585964784,
+              "n": 22
+            },
+            "l3": {
+              "mse": 0.00015040904690977186,
+              "n": 32
+            },
+            "l4": {
+              "mse": 0.000151030661072582,
+              "n": 6
+            },
+            "l5": {
+              "mse": 0.0001433059951523319,
+              "n": 36
+            },
+            "l6": {
+              "mse": 0.00015041012375149876,
+              "n": 30
+            },
+            "l7": {
+              "mse": 0.00012961335596628487,
+              "n": 28
+            }
+          },
+          "contrast": {
+            "anchor": 0.0,
+            "cosine": null,
+            "n": 96,
+            "nonzero": 0,
+            "predicted": 0.051982466131448746,
+            "zero_predictions": 0
+          },
+          "entropy": 1.3779886066913605,
+          "head_mass": [
+            0.9849069714546204,
+            0.8992362022399902,
+            0.9803776741027832,
+            0.0027651535347104073
+          ],
+          "mass": 0.716821500333026,
+          "mse": 0.00014174934767652303,
+          "share": 0.13949744392607652
+        }
+      },
+      "late": {
+        "incumbent": {
+          "by_label": {
+            "l0": {
+              "mse": 0.00013574224431067705,
+              "n": 14
+            },
+            "l1": {
+              "mse": 0.00011952830391237512,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.00011436066415626556,
+              "n": 30
+            },
+            "l3": {
+              "mse": 0.0001249729684786871,
+              "n": 24
+            },
+            "l4": {
+              "mse": 0.00012369260366540402,
+              "n": 26
+            },
+            "l5": {
+              "mse": 0.0001243904116563499,
+              "n": 30
+            },
+            "l6": {
+              "mse": 0.0001341056195087731,
+              "n": 10
+            },
+            "l7": {
+              "mse": 0.0001340171293122694,
+              "n": 40
+            }
+          },
+          "contrast": {
+            "anchor": 12.59992504119873,
+            "cosine": 0.9999780654907227,
+            "n": 96,
+            "nonzero": 96,
+            "predicted": 12.601691246032715,
+            "zero_predictions": 0
+          },
+          "entropy": 0.5325993206351995,
+          "head_mass": [
+            0.9917834401130676,
+            0.983093798160553,
+            0.9993847012519836,
+            0.9300598502159119
+          ],
+          "mass": 0.976080447435379,
+          "mse": 0.00012568508100230247,
+          "share": 0.11351882031917616
+        },
+        "refit": {
+          "by_label": {
+            "l0": {
+              "mse": 0.00011910442117368802,
+              "n": 14
+            },
+            "l1": {
+              "mse": 0.00014446291606873274,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.00011974875815212727,
+              "n": 30
+            },
+            "l3": {
+              "mse": 0.00015487488417420536,
+              "n": 24
+            },
+            "l4": {
+              "mse": 0.0001341173192486167,
+              "n": 26
+            },
+            "l5": {
+              "mse": 0.0001514248870080337,
+              "n": 30
+            },
+            "l6": {
+              "mse": 0.0001883665390778333,
+              "n": 10
+            },
+            "l7": {
+              "mse": 0.00013723119627684355,
+              "n": 40
+            }
+          },
+          "contrast": {
+            "anchor": 12.59992504119873,
+            "cosine": 0.999967098236084,
+            "n": 96,
+            "nonzero": 96,
+            "predicted": 12.585846900939941,
+            "zero_predictions": 0
+          },
+          "entropy": 1.377947747707367,
+          "head_mass": [
+            0.9850399494171143,
+            0.8991374969482422,
+            0.9805273413658142,
+            0.002759378170594573
+          ],
+          "mass": 0.7168660414754413,
+          "mse": 0.00014052064216230065,
+          "share": 0.13815190859165066
+        }
+      }
+    },
+    "slot": null
+  },
+  "14D-15008": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  },
+  "14D-15009": {
+    "action": "repair",
+    "audit": "repair",
+    "counts": {
+      "broken": 165,
+      "donor_repaired": 165,
+      "fixed": 0,
+      "mask_repaired": 0,
+      "neighbor_repaired": 0,
+      "new_errors": 2,
+      "opposite_repaired": 2,
+      "repair_total": 2,
+      "repaired": 165,
+      "reproduced": 162,
+      "reverse_total": 166
+    },
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 37,
+          "donor_repaired": 37,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 1,
+          "repair_total": 0,
+          "repaired": 37,
+          "reproduced": 36,
+          "reverse_total": 37
+        },
+        "es": {
+          "broken": 37,
+          "donor_repaired": 37,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 37,
+          "reproduced": 37,
+          "reverse_total": 38
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 46,
+          "donor_repaired": 46,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 1,
+          "opposite_repaired": 1,
+          "repair_total": 1,
+          "repaired": 46,
+          "reproduced": 45,
+          "reverse_total": 46
+        },
+        "es": {
+          "broken": 45,
+          "donor_repaired": 45,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 1,
+          "opposite_repaired": 0,
+          "repair_total": 1,
+          "repaired": 45,
+          "reproduced": 44,
+          "reverse_total": 45
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      }
+    },
+    "integration": false,
+    "localization": "localized",
+    "max_broken": 46,
+    "min_form": 192,
+    "probes": {
+      "early": {
+        "incumbent": {
+          "by_label": {
+            "l0": {
+              "mse": 0.00010729089990491048,
+              "n": 20
+            },
+            "l1": {
+              "mse": 0.00012775877257809043,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.00011418254871387035,
+              "n": 22
+            },
+            "l3": {
+              "mse": 9.766282164491713e-05,
+              "n": 32
+            },
+            "l4": {
+              "mse": 9.887599298963323e-05,
+              "n": 6
+            },
+            "l5": {
+              "mse": 0.00012099608284188434,
+              "n": 36
+            },
+            "l6": {
+              "mse": 0.0001254466624232009,
+              "n": 30
+            },
+            "l7": {
+              "mse": 0.00010517362534301355,
+              "n": 28
+            }
+          },
+          "contrast": {
+            "anchor": 0.0,
+            "cosine": null,
+            "n": 96,
+            "nonzero": 0,
+            "predicted": 0.03900614753365517,
+            "zero_predictions": 0
+          },
+          "entropy": 1.052326925098896,
+          "head_mass": [
+            0.0073774103075265884,
+            0.9969326853752136,
+            0.9581334590911865,
+            0.9973217844963074
+          ],
+          "mass": 0.7399413348175585,
+          "mse": 0.00011322956561343744,
+          "share": 0.12386215473980207
+        },
+        "refit": {
+          "by_label": {
+            "l0": {
+              "mse": 0.3631816804409027,
+              "n": 20
+            },
+            "l1": {
+              "mse": 0.3930550217628479,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.3916480839252472,
+              "n": 22
+            },
+            "l3": {
+              "mse": 0.38097336888313293,
+              "n": 32
+            },
+            "l4": {
+              "mse": 0.3766946792602539,
+              "n": 6
+            },
+            "l5": {
+              "mse": 0.3927668035030365,
+              "n": 36
+            },
+            "l6": {
+              "mse": 0.3950856029987335,
+              "n": 30
+            },
+            "l7": {
+              "mse": 0.370858371257782,
+              "n": 28
+            }
+          },
+          "contrast": {
+            "anchor": 0.0,
+            "cosine": null,
+            "n": 96,
+            "nonzero": 0,
+            "predicted": 0.05989312008023262,
+            "zero_predictions": 0
+          },
+          "entropy": 0.8947974517941475,
+          "head_mass": [
+            0.9896604418754578,
+            0.004920097533613443,
+            0.9918583035469055,
+            0.9975006580352783
+          ],
+          "mass": 0.7459848752478138,
+          "mse": 0.3842833936214447,
+          "share": 0.9963097181495897
+        }
+      },
+      "late": {
+        "incumbent": {
+          "by_label": {
+            "l0": {
+              "mse": 0.00012443773448467255,
+              "n": 14
+            },
+            "l1": {
+              "mse": 0.00013010507973376662,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.00011838212230941281,
+              "n": 30
+            },
+            "l3": {
+              "mse": 0.00014002433454152197,
+              "n": 24
+            },
+            "l4": {
+              "mse": 0.00010254330845782533,
+              "n": 26
+            },
+            "l5": {
+              "mse": 0.0001046679462888278,
+              "n": 30
+            },
+            "l6": {
+              "mse": 0.0001400572364218533,
+              "n": 10
+            },
+            "l7": {
+              "mse": 0.00011750388512155041,
+              "n": 40
+            }
+          },
+          "contrast": {
+            "anchor": 10.592926979064941,
+            "cosine": 0.999973475933075,
+            "n": 96,
+            "nonzero": 96,
+            "predicted": 10.601018905639648,
+            "zero_predictions": 0
+          },
+          "entropy": 1.0568594709038734,
+          "head_mass": [
+            0.007305065169930458,
+            0.996830940246582,
+            0.9569689631462097,
+            0.9972043633460999
+          ],
+          "mass": 0.7395773329772055,
+          "mse": 0.00011928624735446647,
+          "share": 0.13064924878778006
+        },
+        "refit": {
+          "by_label": {
+            "l0": {
+              "mse": 0.35740968585014343,
+              "n": 14
+            },
+            "l1": {
+              "mse": 0.39724302291870117,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.3926408886909485,
+              "n": 30
+            },
+            "l3": {
+              "mse": 0.37606239318847656,
+              "n": 24
+            },
+            "l4": {
+              "mse": 0.37534379959106445,
+              "n": 26
+            },
+            "l5": {
+              "mse": 0.37851518392562866,
+              "n": 30
+            },
+            "l6": {
+              "mse": 0.39855557680130005,
+              "n": 10
+            },
+            "l7": {
+              "mse": 0.3670859634876251,
+              "n": 40
+            }
+          },
+          "contrast": {
+            "anchor": 10.592926979064941,
+            "cosine": 0.9999580979347229,
+            "n": 96,
+            "nonzero": 96,
+            "predicted": 10.58292293548584,
+            "zero_predictions": 0
+          },
+          "entropy": 0.8935499861836433,
+          "head_mass": [
+            0.9894306063652039,
+            0.004919741302728653,
+            0.9916572570800781,
+            0.9974445700645447
+          ],
+          "mass": 0.7458630437031388,
+          "mse": 0.3788657486438751,
+          "share": 0.9962381922164085
+        }
+      }
+    },
+    "slot": 1
+  },
+  "14D-15012": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  },
+  "14D-15013": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {
+      "broken": 0,
+      "donor_repaired": 0,
+      "fixed": 0,
+      "mask_repaired": 0,
+      "neighbor_repaired": 0,
+      "new_errors": 0,
+      "opposite_repaired": 0,
+      "repair_total": 0,
+      "repaired": 0,
+      "reproduced": 0,
+      "reverse_total": 0
+    },
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": "low-signal",
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {
+      "early": {
+        "incumbent": {
+          "by_label": {
+            "l0": {
+              "mse": 0.00013026485976297408,
+              "n": 20
+            },
+            "l1": {
+              "mse": 0.0001595027861185372,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.0001483229425502941,
+              "n": 22
+            },
+            "l3": {
+              "mse": 0.00012658306513912976,
+              "n": 32
+            },
+            "l4": {
+              "mse": 0.00014498503878712654,
+              "n": 6
+            },
+            "l5": {
+              "mse": 0.000133370966068469,
+              "n": 36
+            },
+            "l6": {
+              "mse": 0.00013881042832508683,
+              "n": 30
+            },
+            "l7": {
+              "mse": 0.00012475192488636822,
+              "n": 28
+            }
+          },
+          "contrast": {
+            "anchor": 0.0,
+            "cosine": null,
+            "n": 96,
+            "nonzero": 0,
+            "predicted": 0.056863874197006226,
+            "zero_predictions": 0
+          },
+          "entropy": 1.9236054718494415,
+          "head_mass": [
+            0.047326091676950455,
+            0.0804685652256012,
+            0.9866320490837097,
+            0.9894972443580627
+          ],
+          "mass": 0.525980987586081,
+          "mse": 0.00013603510160464793,
+          "share": 0.11589464645095479
+        },
+        "refit": {
+          "by_label": {
+            "l0": {
+              "mse": 0.0001896955509437248,
+              "n": 20
+            },
+            "l1": {
+              "mse": 0.00023221074661705643,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.00025046663358807564,
+              "n": 22
+            },
+            "l3": {
+              "mse": 0.00020204269094392657,
+              "n": 32
+            },
+            "l4": {
+              "mse": 0.0002593244716990739,
+              "n": 6
+            },
+            "l5": {
+              "mse": 0.00024089956423267722,
+              "n": 36
+            },
+            "l6": {
+              "mse": 0.00022258094395510852,
+              "n": 30
+            },
+            "l7": {
+              "mse": 0.00023859705834183842,
+              "n": 28
+            }
+          },
+          "contrast": {
+            "anchor": 0.0,
+            "cosine": null,
+            "n": 96,
+            "nonzero": 0,
+            "predicted": 0.1044730618596077,
+            "zero_predictions": 0
+          },
+          "entropy": 1.6573964431881905,
+          "head_mass": [
+            0.9808197617530823,
+            0.9934715628623962,
+            0.12707363069057465,
+            0.3007372319698334
+          ],
+          "mass": 0.6005255468189716,
+          "mse": 0.0002267490344820544,
+          "share": 0.12254988295262513
+        }
+      },
+      "late": {
+        "incumbent": {
+          "by_label": {
+            "l0": {
+              "mse": 0.0001148327937698923,
+              "n": 14
+            },
+            "l1": {
+              "mse": 0.0001504749816376716,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.00014801142970100045,
+              "n": 30
+            },
+            "l3": {
+              "mse": 0.00012511784734670073,
+              "n": 24
+            },
+            "l4": {
+              "mse": 0.00012293212057556957,
+              "n": 26
+            },
+            "l5": {
+              "mse": 0.000125702892546542,
+              "n": 30
+            },
+            "l6": {
+              "mse": 0.00012637770851142704,
+              "n": 10
+            },
+            "l7": {
+              "mse": 0.00011766947864089161,
+              "n": 40
+            }
+          },
+          "contrast": {
+            "anchor": 11.781349182128906,
+            "cosine": 0.9999648928642273,
+            "n": 96,
+            "nonzero": 96,
+            "predicted": 11.805251121520996,
+            "zero_predictions": 0
+          },
+          "entropy": 1.922485113143921,
+          "head_mass": [
+            0.04784213379025459,
+            0.08040597289800644,
+            0.986828625202179,
+            0.9894611835479736
+          ],
+          "mass": 0.5261344788596034,
+          "mse": 0.0001286315527977422,
+          "share": 0.1111784421415191
+        },
+        "refit": {
+          "by_label": {
+            "l0": {
+              "mse": 0.00021916830155532807,
+              "n": 14
+            },
+            "l1": {
+              "mse": 0.00019637466175481677,
+              "n": 18
+            },
+            "l2": {
+              "mse": 0.00024303345708176494,
+              "n": 30
+            },
+            "l3": {
+              "mse": 0.00019858342420775443,
+              "n": 24
+            },
+            "l4": {
+              "mse": 0.00020354328444227576,
+              "n": 26
+            },
+            "l5": {
+              "mse": 0.0002497317618690431,
+              "n": 30
+            },
+            "l6": {
+              "mse": 0.00018265703693032265,
+              "n": 10
+            },
+            "l7": {
+              "mse": 0.0002221937320427969,
+              "n": 40
+            }
+          },
+          "contrast": {
+            "anchor": 11.781349182128906,
+            "cosine": 0.9999340176582336,
+            "n": 96,
+            "nonzero": 96,
+            "predicted": 11.789073944091797,
+            "zero_predictions": 0
+          },
+          "entropy": 1.6571400836110115,
+          "head_mass": [
+            0.980473518371582,
+            0.9932504296302795,
+            0.1271776258945465,
+            0.3030267059803009
+          ],
+          "mass": 0.6009820699691772,
+          "mse": 0.00021957555145490915,
+          "share": 0.11767721936104203
+        }
+      }
+    },
+    "slot": null
+  },
+  "14D-15016": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  },
+  "14D-15017": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  },
+  "14F-refit-17100": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  },
+  "14F-refit-17101": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  },
+  "14F-refit-17104": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {
+      "broken": 0,
+      "donor_repaired": 0,
+      "fixed": 0,
+      "mask_repaired": 0,
+      "neighbor_repaired": 0,
+      "new_errors": 0,
+      "opposite_repaired": 0,
+      "repair_total": 0,
+      "repaired": 0,
+      "reproduced": 0,
+      "reverse_total": 0
+    },
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": "low-signal",
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {
+      "early": {
+        "incumbent": {
+          "by_label": {
+            "l0": {
+              "mse": 3.092178303631954e-05,
+              "n": 24
+            },
+            "l1": {
+              "mse": 4.3112017010571435e-05,
+              "n": 24
+            },
+            "l2": {
+              "mse": 2.8266642402741127e-05,
+              "n": 16
+            },
+            "l3": {
+              "mse": 3.3430056646466255e-05,
+              "n": 30
+            },
+            "l4": {
+              "mse": 2.2989444914855994e-05,
+              "n": 14
+            },
+            "l5": {
+              "mse": 3.253550312365405e-05,
+              "n": 34
+            },
+            "l6": {
+              "mse": 3.380752605153248e-05,
+              "n": 34
+            },
+            "l7": {
+              "mse": 5.76136662857607e-05,
+              "n": 16
+            }
+          },
+          "contrast": {
+            "anchor": 0.0,
+            "cosine": null,
+            "n": 96,
+            "nonzero": 0,
+            "predicted": 0.037018656730651855,
+            "zero_predictions": 0
+          },
+          "entropy": 1.126686180010438,
+          "head_mass": [
+            1.1886964745855266e-09,
+            0.9837048649787903,
+            6.68528363682092e-18,
+            2.0299424529887869e-19
+          ],
+          "mass": 0.2459262165418717,
+          "mse": 3.505892163957469e-05,
+          "share": 0.025676935228745926
+        },
+        "refit": {
+          "by_label": {
+            "l0": {
+              "mse": 6.90337992637069e-06,
+              "n": 24
+            },
+            "l1": {
+              "mse": 7.782427928759716e-06,
+              "n": 24
+            },
+            "l2": {
+              "mse": 8.637129212729633e-06,
+              "n": 16
+            },
+            "l3": {
+              "mse": 5.620887350232806e-06,
+              "n": 30
+            },
+            "l4": {
+              "mse": 5.117694399814354e-06,
+              "n": 14
+            },
+            "l5": {
+              "mse": 6.418053089873865e-06,
+              "n": 34
+            },
+            "l6": {
+              "mse": 5.9089602473250125e-06,
+              "n": 34
+            },
+            "l7": {
+              "mse": 8.225794772442896e-06,
+              "n": 16
+            }
+          },
+          "contrast": {
+            "anchor": 0.0,
+            "cosine": null,
+            "n": 96,
+            "nonzero": 0,
+            "predicted": 0.010891913436353207,
+            "zero_predictions": 0
+          },
+          "entropy": 0.6603815667331219,
+          "head_mass": [
+            1.2365649126877543e-06,
+            1.624551708434563e-11,
+            1.0157970489797782e-16,
+            0.9941468834877014
+          ],
+          "mass": 0.24853703001721494,
+          "mse": 6.675306849501794e-06,
+          "share": 0.02115958517624097
+        }
+      },
+      "late": {
+        "incumbent": {
+          "by_label": {
+            "l0": {
+              "mse": 2.9872255254304036e-05,
+              "n": 26
+            },
+            "l1": {
+              "mse": 4.551077290670946e-05,
+              "n": 17
+            },
+            "l2": {
+              "mse": 2.5983517843997106e-05,
+              "n": 21
+            },
+            "l3": {
+              "mse": 3.0010553018655628e-05,
+              "n": 24
+            },
+            "l4": {
+              "mse": 2.5360523068229668e-05,
+              "n": 29
+            },
+            "l5": {
+              "mse": 3.1708092137705535e-05,
+              "n": 29
+            },
+            "l6": {
+              "mse": 3.131885387119837e-05,
+              "n": 18
+            },
+            "l7": {
+              "mse": 5.164309550309554e-05,
+              "n": 28
+            }
+          },
+          "contrast": {
+            "anchor": 11.092421531677246,
+            "cosine": 0.9999685287475586,
+            "n": 96,
+            "nonzero": 96,
+            "predicted": 11.070911407470703,
+            "zero_predictions": 0
+          },
+          "entropy": 1.1287908051162958,
+          "head_mass": [
+            1.2361617285350235e-09,
+            0.9834755063056946,
+            7.081404715740927e-18,
+            2.183518485726001e-19
+          ],
+          "mass": 0.24586887688546408,
+          "mse": 3.375523374415934e-05,
+          "share": 0.02456476948658153
+        },
+        "refit": {
+          "by_label": {
+            "l0": {
+              "mse": 7.915004061942454e-06,
+              "n": 26
+            },
+            "l1": {
+              "mse": 9.919003787217662e-06,
+              "n": 17
+            },
+            "l2": {
+              "mse": 6.621573447773699e-06,
+              "n": 21
+            },
+            "l3": {
+              "mse": 6.248395948205143e-06,
+              "n": 24
+            },
+            "l4": {
+              "mse": 6.2056501519691665e-06,
+              "n": 29
+            },
+            "l5": {
+              "mse": 6.271720849326812e-06,
+              "n": 29
+            },
+            "l6": {
+              "mse": 5.365343895391561e-06,
+              "n": 18
+            },
+            "l7": {
+              "mse": 8.96415895113023e-06,
+              "n": 28
+            }
+          },
+          "contrast": {
+            "anchor": 11.092421531677246,
+            "cosine": 0.9999937415122986,
+            "n": 96,
+            "nonzero": 96,
+            "predicted": 11.086196899414062,
+            "zero_predictions": 0
+          },
+          "entropy": 0.6607772642746568,
+          "head_mass": [
+            1.2717097206405015e-06,
+            1.572720252640547e-11,
+            1.0294706092030758e-16,
+            0.9944825172424316
+          ],
+          "mass": 0.2486209472419699,
+          "mse": 7.150229521357687e-06,
+          "share": 0.02273390507005232
+        }
+      }
+    },
+    "slot": null
+  },
+  "14F-refit-17105": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  },
+  "14F-refit-17108": {
+    "action": "repair",
+    "audit": "repair",
+    "counts": {
+      "broken": 29,
+      "donor_repaired": 29,
+      "fixed": 0,
+      "mask_repaired": 0,
+      "neighbor_repaired": 0,
+      "new_errors": 0,
+      "opposite_repaired": 0,
+      "repair_total": 0,
+      "repaired": 29,
+      "reproduced": 28,
+      "reverse_total": 28
+    },
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 4,
+          "donor_repaired": 4,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 4,
+          "reproduced": 4,
+          "reverse_total": 4
+        },
+        "es": {
+          "broken": 2,
+          "donor_repaired": 2,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 2,
+          "reproduced": 2,
+          "reverse_total": 2
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 11,
+          "donor_repaired": 11,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 11,
+          "reproduced": 11,
+          "reverse_total": 11
+        },
+        "es": {
+          "broken": 12,
+          "donor_repaired": 12,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 12,
+          "reproduced": 11,
+          "reverse_total": 11
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        },
+        "es": {
+          "broken": 0,
+          "donor_repaired": 0,
+          "fixed": 0,
+          "mask_repaired": 0,
+          "neighbor_repaired": 0,
+          "new_errors": 0,
+          "opposite_repaired": 0,
+          "repair_total": 0,
+          "repaired": 0,
+          "reproduced": 0,
+          "reverse_total": 0
+        }
+      }
+    },
+    "integration": false,
+    "localization": "localized",
+    "max_broken": 12,
+    "min_form": 192,
+    "probes": {
+      "early": {
+        "incumbent": {
+          "by_label": {
+            "l0": {
+              "mse": 5.008360676583834e-05,
+              "n": 24
+            },
+            "l1": {
+              "mse": 6.906344788148999e-05,
+              "n": 24
+            },
+            "l2": {
+              "mse": 5.828422581544146e-05,
+              "n": 16
+            },
+            "l3": {
+              "mse": 5.940012852079235e-05,
+              "n": 30
+            },
+            "l4": {
+              "mse": 7.739009015494958e-05,
+              "n": 14
+            },
+            "l5": {
+              "mse": 6.775493966415524e-05,
+              "n": 34
+            },
+            "l6": {
+              "mse": 6.0483842389658093e-05,
+              "n": 34
+            },
+            "l7": {
+              "mse": 0.00012728924048133194,
+              "n": 16
+            }
+          },
+          "contrast": {
+            "anchor": 0.0,
+            "cosine": null,
+            "n": 96,
+            "nonzero": 0,
+            "predicted": 0.06575017422437668,
+            "zero_predictions": 0
+          },
+          "entropy": 0.9561409093439579,
+          "head_mass": [
+            2.115350841638236e-18,
+            1.4592997921170081e-09,
+            0.2503577470779419,
+            0.9876042008399963
+          ],
+          "mass": 0.3094904873443095,
+          "mse": 6.799108086852357e-05,
+          "share": 0.06049037424027061
+        },
+        "refit": {
+          "by_label": {
+            "l0": {
+              "mse": 2.3760054318699986e-05,
+              "n": 24
+            },
+            "l1": {
+              "mse": 1.3241168744571041e-05,
+              "n": 24
+            },
+            "l2": {
+              "mse": 1.507391789346002e-05,
+              "n": 16
+            },
+            "l3": {
+              "mse": 0.14043906331062317,
+              "n": 30
+            },
+            "l4": {
+              "mse": 0.14104680716991425,
+              "n": 14
+            },
+            "l5": {
+              "mse": 1.7271342585445382e-05,
+              "n": 34
+            },
+            "l6": {
+              "mse": 2.0785466404049657e-05,
+              "n": 34
+            },
+            "l7": {
+              "mse": 2.2327983970171772e-05,
+              "n": 16
+            }
+          },
+          "contrast": {
+            "anchor": 0.0,
+            "cosine": null,
+            "n": 96,
+            "nonzero": 0,
+            "predicted": 0.027599245309829712,
+            "zero_predictions": 0
+          },
+          "entropy": 1.152965858578682,
+          "head_mass": [
+            1.0715084856627294e-24,
+            1.784567104942568e-18,
+            2.651255259418412e-19,
+            5.692747890861938e-07
+          ],
+          "mass": 1.4231869727206087e-07,
+          "mse": 0.032242752611637115,
+          "share": 0.9860724571114121
+        }
+      },
+      "late": {
+        "incumbent": {
+          "by_label": {
+            "l0": {
+              "mse": 5.422800313681364e-05,
+              "n": 26
+            },
+            "l1": {
+              "mse": 5.79968182137236e-05,
+              "n": 17
+            },
+            "l2": {
+              "mse": 5.684325151378289e-05,
+              "n": 21
+            },
+            "l3": {
+              "mse": 8.149338100338355e-05,
+              "n": 24
+            },
+            "l4": {
+              "mse": 8.160198922269046e-05,
+              "n": 29
+            },
+            "l5": {
+              "mse": 7.866379019105807e-05,
+              "n": 29
+            },
+            "l6": {
+              "mse": 6.257908535189927e-05,
+              "n": 18
+            },
+            "l7": {
+              "mse": 0.00012164064537500963,
+              "n": 28
+            }
+          },
+          "contrast": {
+            "anchor": 11.475646018981934,
+            "cosine": 0.9999428391456604,
+            "n": 96,
+            "nonzero": 96,
+            "predicted": 11.477069854736328,
+            "zero_predictions": 0
+          },
+          "entropy": 0.9562871064990759,
+          "head_mass": [
+            2.0683359635722532e-18,
+            1.4302189432768841e-09,
+            0.25039565563201904,
+            0.9878531098365784
+          ],
+          "mass": 0.3095621917247041,
+          "mse": 7.669526530662552e-05,
+          "share": 0.06739556428902214
+        },
+        "refit": {
+          "by_label": {
+            "l0": {
+              "mse": 2.0802061044378206e-05,
+              "n": 26
+            },
+            "l1": {
+              "mse": 1.3870065231458284e-05,
+              "n": 17
+            },
+            "l2": {
+              "mse": 1.307099864789052e-05,
+              "n": 21
+            },
+            "l3": {
+              "mse": 0.14341700077056885,
+              "n": 24
+            },
+            "l4": {
+              "mse": 0.13950490951538086,
+              "n": 29
+            },
+            "l5": {
+              "mse": 1.7597467376617715e-05,
+              "n": 29
+            },
+            "l6": {
+              "mse": 1.9236844309489243e-05,
+              "n": 18
+            },
+            "l7": {
+              "mse": 1.808872548281215e-05,
+              "n": 28
+            }
+          },
+          "contrast": {
+            "anchor": 11.475646018981934,
+            "cosine": 0.8475615978240967,
+            "n": 96,
+            "nonzero": 96,
+            "predicted": 9.771475791931152,
+            "zero_predictions": 0
+          },
+          "entropy": 1.159821629524231,
+          "head_mass": [
+            1.0284780954351862e-24,
+            2.005460931236332e-18,
+            2.3976409081278294e-19,
+            5.410858534560248e-07
+          ],
+          "mass": 1.352714633645675e-07,
+          "mse": 0.039010751992464066,
+          "share": 0.9884560404189519
+        }
+      }
+    },
+    "slot": 17
+  },
+  "14F-refit-17109": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  },
+  "14F-refit-17112": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 1,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 1,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  },
+  "14F-refit-17113": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  },
+  "14F-refit-17116": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  },
+  "14F-refit-17117": {
+    "action": "keep",
+    "audit": "keep",
+    "counts": {},
+    "detail": {
+      "early": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "late": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "one": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      },
+      "variables": {
+        "en": {
+          "broken": 0,
+          "fixed": 0
+        },
+        "es": {
+          "broken": 0,
+          "fixed": 0
+        }
+      }
+    },
+    "integration": true,
+    "localization": null,
+    "max_broken": 0,
+    "min_form": 192,
+    "probes": {},
+    "slot": null
+  }
+}

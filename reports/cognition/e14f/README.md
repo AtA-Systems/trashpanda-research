@@ -1,5 +1,7 @@
 # 14F v2 · CPU feasibility audit
 
+**Subsequent execution: [verified failure](results.md).** This page preserves the pre-run reservation record. [Aggregate outcomes](results.json) · [MS2 scope](../ms2/).
+
 **2026-12-17 UTC · Data gate: feasible.** The sampler filled all four tasks without changing seed, exposure policy, task arity or denominator. This is a reservation commitment, not an execution freeze, a trained model result or an MS2 decision. [Protocol](../../../docs/experiments/cognition-e14f.md) · [Aggregate commitments](reservation.json) · [Audit](../../../scripts/e14f_audit.py) · [Independent checker](../../../scripts/e14f_check.py)
 
 | Task | Accepted / proposals | Questions | Pre-13D training exposure: base / relevant / irrelevant |

@@ -1,6 +1,6 @@
 # Research backlog · Localized latent-slot failure
 
-**Open · logged locally 2026-12-17 · not an MS2 gate.** No public issue or formal roadmap identifier assigned. [14G](cognition-e14g.md) is the bounded engineering investigation; this thread asks why the failure arises and how to prevent it.
+**[COG-RQ-017](https://github.com/AtA-Systems/trashpanda/wiki/Cognition-Questions) · deferred at MS2 review, 2026-12-17.** This is separate from the engineering investigations. [14G](../../reports/cognition/e14g/) localized functional defects; [14H](../../reports/cognition/e14h/) provides diagnostic evidence of delayed convergence but failed exact replay. Neither establishes the training mechanism. Revisit if bounded training still leaves costly failures or scaling changes their frequency. A hybrid evolutionary search followed by gradient refinement remains a fallback, not an active experiment.
 
 **Question.** What makes particular output slots of independently trained encoders fail while neighboring slots and validity decisions remain accurate? Can failure be predicted before convergence, prevented without partner feedback, or repaired without disrupting other slots?
 
