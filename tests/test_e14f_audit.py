@@ -1,6 +1,7 @@
 """Synthetic fixtures and public digests only; no historical panels or real reservation."""
 from hashlib import sha256
 import json
+from pathlib import Path
 import random
 
 import pytest
@@ -70,6 +71,31 @@ def test_one_hop_never_draws_or_pads_an_edit(monkeypatch):
     used = set()
     rows, _ = audit.draw('one', random.Random(583), set(), set(), used, 3, 10)
     assert len(used) == 3 and [len(row) for row in rows] == [2]*3
+
+
+def test_public_commitment_and_exposure_denominators():
+    root = Path(__file__).resolve().parents[1]/'reports/cognition'
+    raw = (root/'e14f/reservation.json').read_bytes()
+    assert sha256(raw).hexdigest() == '9db9b3e2771b994e88bba5fea5508e258f524bfd49d52ef3afbe6ee335d7baa0'
+    evidence = json.loads(raw)
+    assert evidence['design_sha256'] == audit.PLAN == audit.e14_lock.digest(audit.e14f_design.design())
+    inv = evidence['inventory']
+    assert inv['history'] == json.loads((root/'e14a/support-v2.1.json').read_bytes())['history']
+    assert inv['export'] == dict(count=3072, sha256=audit.EXPORT)
+    assert inv['denied']['count'] == 17533 + 16896 + 89728
+    result = evidence['reservation']
+    assert evidence['feasible'] and evidence['commitment'] == audit.digest(result)
+    assert result['historical_collisions'] == 0 and result['facts']['count'] == 2560
+    cells = result['tasks']
+    assert set(cells) == set(audit.e14f_design.QUESTIONS)
+    assert all(t['accepted'] == 256 and 256 <= t['attempts'] <= 1_000_000 for t in cells.values())
+    for task in ('early', 'late'):
+        assert not any(cells[task]['exposed'].values())
+    assert cells['one']['exposed'] == {'base': 256}
+    strata = cells['variables']['edit_exposure']
+    assert sum(strata.values()) == 256
+    assert cells['variables']['exposed'] == dict(base=0, relevant=strata['both']+strata['relevant_only'],
+                                                irrelevant=strata['both']+strata['irrelevant_only'])
 
 
 def test_provenance_failure_precedes_sampling(tmp_path, monkeypatch):

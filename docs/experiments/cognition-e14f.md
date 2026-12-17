@@ -14,7 +14,7 @@ Keep the original width, depth, objective, incumbent training and decoder schedu
 
 ## 1 · Fresh evaluation is a hard prerequisite
 
-**Current status: blocked pending exclusion evidence.** First establish a verified membership source. Then perform the model-free reservation and independent replay. Only a passing audit permits an execution freeze. No panel has been drawn for this proposal.
+**2026-12-17 · [CPU feasibility audit passed](../../reports/cognition/e14f/README.md).** All tasks filled with the proposed seed and unchanged rules. An independent clean-source replay matched the aggregate commitments byte for byte. No new panel file was retained. The later one-time authorization for a blind historical ID export has been used; only the private ID projection may be used for membership replay. Inventory sign-off, runner verification, execution freeze and compute approval remain separate.
 
 **Change from v1 (`bc264a9`), before any reservation or fit:** retain all four tasks as gates. Require new **A/B pairs only** on one-hop; keep complete quartets on early, late and lookup. This changes the one-hop form denominator and removes its edit diagnostics, not its paired or swap thresholds. It is not an exact 14D replication. Early/late alone would test two kinds of branching, not retention across the MS2 task set. Making lookup optional would also remove the non-graph task. No choice of tasks or denominator may depend on observed feasibility or scores after approval.
 
@@ -120,7 +120,7 @@ From the recursive research checkout with its pinned dependencies:
 ```sh
 export PYTHONPATH=src:. OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 python -m scripts.e14f_design
-python -m pytest -q tests/test_e14f_design.py tests/test_e14e*.py tests/test_e14_d_decision.py tests/test_e14_swap.py
+python -m pytest -q tests/test_e14f*.py tests/test_e14e*.py tests/test_e14_d_decision.py tests/test_e14_swap.py
 ```
 
 This reconstructs the proposed job ledger, check/save positions, LR fingerprints and historical timing estimate. It does not certify split feasibility, build a test panel, train, score or authorize a run.

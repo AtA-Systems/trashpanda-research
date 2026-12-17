@@ -1,0 +1,153 @@
+{
+  "commitment": "ac9a9d2e97192ef7002e46cf1cbc2139978dd9272accff88885119f2991e280e",
+  "design_sha256": "e8ef36783407c849570fe17a96ab997282a87273ad646b58c924fe8aec237ea3",
+  "feasible": true,
+  "inventory": {
+    "denied": {
+      "count": 124157,
+      "sha256": "5a16ffb05909f1289be0f16a3352843cf0a04bb8d239eca22fde9930ddc4c3fc"
+    },
+    "export": {
+      "count": 3072,
+      "sha256": "8ca2f2f42186eeb7a654192d5d60c13210216efc8e8ac46661a867c91b6da032"
+    },
+    "history": {
+      "d13": {
+        "count": 16896,
+        "sha256": "e08f421b9041ca88e433e0b4c9cc4aaa21fa6b71e40038dc7bc6776c2ba7db57"
+      },
+      "scored": {
+        "count": 17533,
+        "sha256": "f8a46367d772f5e1dd4b0584b6c6e56d4068f63a6b34e36ba9c5dca0161fefd3"
+      },
+      "trained": {
+        "count": 76243,
+        "sha256": "c17c7269f958a6e0e2689f5f9feaceb2f0d89321c2f8c60e35ac353a9548de7e"
+      }
+    },
+    "pools_sha256": "a71217f6993d315bfc77e15df85ba08eeec93f04a49bf1ae234d0505bc257b8b",
+    "reservation_14a": {
+      "count": 89728,
+      "sha256": "5a5de7243f52a31664b4ca550f9f9f59bc9e63f40c810c3929798fc6c1826ffb"
+    },
+    "support": {
+      "one": {
+        "available": 1838,
+        "unseen": 19
+      },
+      "variables": {
+        "available": 7911,
+        "unseen": 967
+      }
+    },
+    "support_sha256": "18bdbf416332b8c40ae35cc5b770c2212d0e4ffb04318559603f4631070ff5f0"
+  },
+  "python": "3.13.18",
+  "reservation": {
+    "facts": {
+      "count": 2560,
+      "sha256": "572fdc4b4e5c247bede351a2ea5c1340b487f091ec1478c5b8ce1bb4a8df93b5"
+    },
+    "historical_collisions": 0,
+    "tasks": {
+      "early": {
+        "accepted": 256,
+        "attempts": 259,
+        "exposed": {
+          "base": 0,
+          "irrelevant": 0,
+          "relevant": 0
+        },
+        "exposure_sha256": "f1e4774c04efa5ad59e3881a6e6853fc7421179cd96d75d2148f24dcd3eb70c0",
+        "sha256": "8e495328cff466e0a8c5161ec35be23cb24a3860f716649affc31e0bc8519433",
+        "tokens": {
+          "en": {
+            "max_input": 32,
+            "max_target": 6,
+            "tokenizer": "58a8dba50f307bb3d90639de8c8963c1a307781802c54a0967112175b276b774"
+          },
+          "es": {
+            "max_input": 32,
+            "max_target": 6,
+            "tokenizer": "4534e1f3a4f686dcbf7c1b729b323081989df5322f0eadd07aed56b7d352aeb4"
+          }
+        }
+      },
+      "late": {
+        "accepted": 256,
+        "attempts": 257,
+        "exposed": {
+          "base": 0,
+          "irrelevant": 0,
+          "relevant": 0
+        },
+        "exposure_sha256": "f1e4774c04efa5ad59e3881a6e6853fc7421179cd96d75d2148f24dcd3eb70c0",
+        "sha256": "3e8c5eda65a7201eb7299d017f9f9d210c27ed587def54f1df2085c5a6e79dab",
+        "tokens": {
+          "en": {
+            "max_input": 32,
+            "max_target": 6,
+            "tokenizer": "58a8dba50f307bb3d90639de8c8963c1a307781802c54a0967112175b276b774"
+          },
+          "es": {
+            "max_input": 32,
+            "max_target": 6,
+            "tokenizer": "4534e1f3a4f686dcbf7c1b729b323081989df5322f0eadd07aed56b7d352aeb4"
+          }
+        }
+      },
+      "one": {
+        "accepted": 256,
+        "attempts": 1387,
+        "exposed": {
+          "base": 256
+        },
+        "exposure_sha256": "5218e9b8ccfd22aae8105054f9b268496c8822cb3d54ad4167aa351eaeef09b3",
+        "sha256": "1be0bbcb423eaf0f989bbc2ffa16a125877b72f6e7fd7490a0d641a5fd0852b7",
+        "tokens": {
+          "en": {
+            "max_input": 15,
+            "max_target": 6,
+            "tokenizer": "58a8dba50f307bb3d90639de8c8963c1a307781802c54a0967112175b276b774"
+          },
+          "es": {
+            "max_input": 15,
+            "max_target": 6,
+            "tokenizer": "4534e1f3a4f686dcbf7c1b729b323081989df5322f0eadd07aed56b7d352aeb4"
+          }
+        }
+      },
+      "variables": {
+        "accepted": 256,
+        "attempts": 37623,
+        "edit_exposure": {
+          "both": 224,
+          "irrelevant_only": 10,
+          "neither": 2,
+          "relevant_only": 20
+        },
+        "exposed": {
+          "base": 0,
+          "irrelevant": 234,
+          "relevant": 244
+        },
+        "exposure_sha256": "32f2ff724d0fdfc6bf761c8877f03c154f704605622d20919c4aaf05a7997781",
+        "sha256": "84e955e7b3804813440a1586d48cbd7a88812a2c3c7c2c37f07ac09882db3e4a",
+        "tokens": {
+          "en": {
+            "max_input": 17,
+            "max_target": 6,
+            "tokenizer": "58a8dba50f307bb3d90639de8c8963c1a307781802c54a0967112175b276b774"
+          },
+          "es": {
+            "max_input": 17,
+            "max_target": 6,
+            "tokenizer": "4534e1f3a4f686dcbf7c1b729b323081989df5322f0eadd07aed56b7d352aeb4"
+          }
+        }
+      }
+    }
+  },
+  "software": "f90a4261c8c8f9723967ab5fec7432af5340a151",
+  "study": "14F"
+}
