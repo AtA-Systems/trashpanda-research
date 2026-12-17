@@ -1,13 +1,15 @@
 """Design checks, not a 14F execution or scoring permit."""
 from collections import Counter
 
+import pytest
+
 from scripts import e14_lock, e14e_plan, e14f_design
 
 
 def test_proposal_is_disjoint_complete_and_first_attempt_only():
     plan = e14f_design.design()
     assert plan['status'] == 'proposal'
-    assert e14_lock.digest(plan) == '8ba8a9d21f9aaf615746febc1ed8c4c848767089abd456415043bb703fc60eab'
+    assert e14_lock.digest(plan) == 'e8ef36783407c849570fe17a96ab997282a87273ad646b58c924fe8aec237ea3'
     jobs = plan['jobs']
     earlier = {t['seed'] for t in e14_lock.jobs() + e14_lock.refits() + e14e_plan.trials()}
     seen = set()
@@ -28,7 +30,69 @@ def test_proposal_is_disjoint_complete_and_first_attempt_only():
             assert t['routes'] == parent['routes'] != t['deck']
             assert t['updates'] == (parent['end']-parent['start'])//2 == 8364
             assert t['schedule'] == ('stable' if t['role'] == 'encoder' else 'cosine')
-    assert plan['totals'] == dict(updates=263420, presentations=16858880, saves=360, checks=1860)
+    assert all(t['schedule'] == 'cosine' for t in jobs[:10])
+    assert plan['totals'] == dict(updates=263420, presentations=16858880, saves=110, checks=245,
+                                  questions=3584, path_outcomes=376320)
+    for t in jobs:
+        marks = [t['start'], *plan['schedules'][t['stage']]['saves']]
+        assert marks == sorted(set(marks))
+        assert max(b-a for a, b in zip(marks, marks[1:])) <= {'S': 4000, 'prefix': 625, 'refit': 6000}[t['stage']]
+        if t['stage'] == 'refit':
+            assert all(m % 4 == 0 for m in marks)
+
+
+def test_one_hop_has_no_padding_or_fictitious_edits():
+    plan = e14f_design.design()
+    questions = plan['panel']['questions_per_world']
+    assert questions == dict(one=2, early=4, late=4, variables=4)
+    assert sum(questions.values()) * 256 * 21 * 5 == plan['totals']['path_outcomes']
+    for g, count in questions.items():
+        threshold = plan['panel']['form_minimum'][g]
+        assert 100*(threshold-1) < 99*5*256*count <= 100*threshold
+
+
+def test_certificate_miss_even_with_perfect_swaps_and_gate_priority():
+    inputs = dict(valid=True, incumbents_ok=True, swaps_ok=True, certificates=[True]*10)
+    assert e14f_design.verdict(**inputs) == 'pass'
+    inputs['certificates'][0] = False
+    assert e14f_design.verdict(**inputs) == 'fail'
+    inputs['incumbents_ok'] = False
+    assert e14f_design.verdict(**inputs) == 'inconclusive'
+    inputs['certificates'].pop()
+    assert e14f_design.verdict(**inputs) == 'invalid/incomplete'
+
+
+@pytest.mark.parametrize('index', [10, 11, 12, 13])
+def test_seal_to_partner_and_certificate_join(index):
+    job = e14f_design.design()['jobs'][index]
+    name = f"{job['role']}-fresh-{job['language']}"
+    identity = dict(job=job['key'], parent=job['parent'], parent_sha='1'*64, checkpoint_sha='2'*64,
+                    anchor_sha='3'*64, tokenizer_sha='4'*64, component_sha='5'*64,
+                    manifest_sha='6'*64, validation_slice_sha='7'*64)
+    cert = dict(identity, measurements='fixture') if job['role'] == 'encoder' else None
+    sealed = dict(identity, certificate_sha=e14_lock.digest(cert) if cert else None)
+    hashes = {name: '5'*64, name+'-tokenizer': '4'*64, 'anchor': '3'*64}
+    score = dict(parent=job['parent'], parent_sha='1'*64, partner_hashes=hashes,
+                 manifest_sha='6'*64, refit_checkpoints={name: '2'*64})
+    check = e14f_design.check_refit_link
+    check(job, sealed, score, cert)
+    for field in hashes:
+        with pytest.raises(ValueError):
+            check(job, sealed, dict(score, partner_hashes=hashes | {field: 'f'*64}), cert)
+    for change in (dict(parent_sha='a'*64), dict(manifest_sha='f'*64),
+                   dict(refit_checkpoints={name: 'c'*64})):
+        with pytest.raises(ValueError):
+            check(job, sealed, score | change, cert)
+    if cert:
+        with pytest.raises(ValueError):
+            check(job, sealed, score, dict(cert, measurements='edited'))
+        for field in identity:
+            other = cert | {field: 'b'*64}
+            with pytest.raises(ValueError):
+                check(job, dict(sealed, certificate_sha=e14_lock.digest(other)), score, other)
+    else:
+        with pytest.raises(ValueError):
+            check(job, sealed, score, identity)
 
 
 def test_stable_uses_absolute_route_clock_and_strict_certificate():
@@ -48,8 +112,12 @@ def test_stable_uses_absolute_route_clock_and_strict_certificate():
 
 def test_t4_analogue_counts_scoped_work_once():
     costs = e14f_design.forecast()
-    assert all(x > 0 for x in costs['seconds'].values())
-    assert round(sum(costs['seconds'].values())/3600, 3) == costs['scenario_hours'] == 3.704
+    assert costs['allowance_seconds'] == dict(cold_start=300, prefix_drill=120, certificates=100,
+                                            additional_cold_parent_restores=320)
+    assert costs['removed_seconds'] == dict(checks=1139.22, saves=2334.25)
+    seconds = (sum(costs['historical_seconds'].values()) - sum(costs['removed_seconds'].values())
+               + sum(costs['allowance_seconds'].values()))
+    assert round(seconds/3600, 3) == costs['scenario_hours'] == 2.968
     assert costs['scenario_hours'] < costs['proposed_cap_hours'] == 5
 
 
@@ -62,7 +130,8 @@ def test_proposed_integer_boundaries_match_inherited_14d_gates():
     for criterion, allowed, violation in [
         ('individual breaks', 12, 'fail'), ('total breaks', 25, 'fail'),
         ('cross-language gap', 25, 'inconclusive'), ('structured misses', 38, 'inconclusive'),
-        ('paired gap', 64, 'inconclusive'), ('form misses', 51, 'fail'),
+        ('paired gap', 64, 'inconclusive'), ('swap paired gap', 64, 'fail'),
+        ('form misses', 51, 'fail'), ('incumbent form misses', 51, 'inconclusive'),
     ]:
         for total in (allowed, allowed + 1):
             record, main, swaps = scores()
@@ -79,9 +148,14 @@ def test_proposed_integer_boundaries_match_inherited_14d_gates():
                     incumbent['en-es'] = cell(FULL >> n)
                 elif criterion == 'paired gap':
                     incumbent['en-es'] = incumbent['en-en'] = cell(FULL >> n)
-                elif criterion == 'form misses':
-                    extra[path]['form_bits']['a'] = f'{FULL >> n:064x}'
-                    extra[path]['form'] -= n
+                elif criterion == 'swap paired gap':
+                    # Share ten misses per parent so at most three are new breaks.
+                    incumbent['en-es'] = incumbent['en-en'] = cell(FULL >> 10)
+                    extra[path] = cell(FULL >> n)
+                elif criterion.endswith('form misses'):
+                    row = incumbent['en-es'] if criterion.startswith('incumbent') else extra[path]
+                    row['form_bits']['a'] = f'{FULL >> n:064x}'
+                    row['form'] -= n
                 else:
                     extra[path] = cell(FULL >> n)
             result = e14_d_decision.analyze(record, main, swaps)
